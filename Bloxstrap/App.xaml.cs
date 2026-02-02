@@ -13,27 +13,27 @@ namespace Bloxstrap
     /// </summary>
     public partial class App : Application
     {
-        // TODO: move the rest of these to StaticContent.cs at some point
-#if QA_BUILD
-        public const string ProjectName = "Corestrap-QA";
-#else
-        public const string ProjectName = "Corestrap";
-#endif
-        public const string ProjectOwner = "Selvoxel Software";
-        public const string ProjectRepository = "selvoxel/corestrap";
+        public const string ProjectName = "Funkstrap";
+        public const string ProjectOwner = "Dawndreamer Studios";
+        public const string ProjectRepository = "DawndreamerStudios/funkstrap";
+        public const string ProjectDownloadLink = "https://corestrap.app";
+        public const string ProjectHelpLink = "https://corestrap.app/wiki/help/";
+        public const string ProjectSupportLink = "https://github.com/DawndreamerStudios/funkstrap/issues/new";
 
         public const string RobloxPlayerAppName = "RobloxPlayerBeta";
         public const string RobloxStudioAppName = "RobloxStudioBeta";
 
         // simple shorthand for extremely frequently used and long string - this goes under HKCU
         // old subkey name is kept for compatibility purposes
-        public const string UninstallKey = $@"Software\Microsoft\Windows\CurrentVersion\Uninstall\Bloxstrap";
+        public const string UninstallKey = $@"Software\Microsoft\Windows\CurrentVersion\Uninstall\Funkstrap";
 
         public static LaunchSettings LaunchSettings { get; private set; } = null!;
 
         public static BuildMetadataAttribute BuildMetadata = Assembly.GetExecutingAssembly().GetCustomAttribute<BuildMetadataAttribute>()!;
 
         public static string Version = Assembly.GetExecutingAssembly().GetName().Version!.ToString()[..^2];
+
+        public static string BLOX_Version = (Assembly.GetEntryAssembly() ?? Assembly.GetExecutingAssembly()).GetCustomAttributes<AssemblyMetadataAttribute>().FirstOrDefault(a => a.Key == "BLOX_Version")?.Value ?? "unknown";
 
         public static Bootstrapper? Bootstrapper { get; set; } = null!;
 
@@ -70,7 +70,8 @@ namespace Bloxstrap
         private static string? _webUrl = null;
         public static string WebUrl
         {
-            get {
+            get
+            {
                 if (_webUrl != null)
                     return _webUrl;
 
@@ -80,7 +81,7 @@ namespace Bloxstrap
                 return url;
             }
         }
-        
+
         public static void Terminate(ErrorCode exitCode = ErrorCode.ERROR_SUCCESS)
         {
             int exitCodeNum = (int)exitCode;
@@ -125,8 +126,6 @@ namespace Bloxstrap
                 return;
 
             _showingExceptionDialog = true;
-
-            SendLog();
 
             if (Bootstrapper?.Dialog != null)
             {
@@ -182,39 +181,6 @@ namespace Bloxstrap
             }
 
             return null;
-        }
-
-        public static async void SendStat(string key, string value)
-        {
-            if (!Settings.Prop.EnableAnalytics)
-                return;
-
-            try
-            {
-                await HttpClient.GetAsync($"https://{WebUrl}/metrics/post?key={key}&value={value}");
-            }
-            catch (Exception ex)
-            {
-                Logger.WriteException("App::SendStat", ex);
-            }
-        }
-
-        public static async void SendLog()
-        {
-            if (!Settings.Prop.EnableAnalytics || !CanSendLogs())
-                return;
-
-            try
-            {
-                await HttpClient.PostAsync(
-                    $"https://{WebUrl}/metrics/post-exception", 
-                    new StringContent(Logger.AsDocument)
-                );
-            }
-            catch (Exception ex)
-            {
-                Logger.WriteException("App::SendLog", ex);
-            }
         }
 
         public static void AssertWindowsOSVersion()
@@ -284,7 +250,7 @@ namespace Bloxstrap
             using var uninstallKey = Registry.CurrentUser.OpenSubKey(UninstallKey);
             string? installLocation = null;
             bool fixInstallLocation = false;
-            
+
             if (uninstallKey?.GetValue("InstallLocation") is string value)
             {
                 if (Directory.Exists(value))
@@ -354,7 +320,7 @@ namespace Bloxstrap
                 Paths.Initialize(installLocation);
 
                 Logger.WriteLine(LOG_IDENT, "Entering main logic");
-                
+
                 // v2.12.0 --- this is immensely dumb and i'm sorry
                 // the auto updater will expect the old version to already be present at the path
                 // but the old version is at Bloxstrap.exe and the new version will look for Corestrap.exe

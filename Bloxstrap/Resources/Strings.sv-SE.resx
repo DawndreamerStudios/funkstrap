@@ -59,46 +59,46 @@
             : using a System.ComponentModel.TypeConverter
             : and then encoded with base64 encoding.
     -->
-  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
     <xsd:element name="root" msdata:IsDataSet="true">
       <xsd:complexType>
         <xsd:choice maxOccurs="unbounded">
           <xsd:element name="metadata">
             <xsd:complexType>
               <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
               </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string" />
-              <xsd:attribute name="type" type="xsd:string" />
-              <xsd:attribute name="mimetype" type="xsd:string" />
-              <xsd:attribute ref="xml:space" />
+              <xsd:attribute name="name" use="required" type="xsd:string"/>
+              <xsd:attribute name="type" type="xsd:string"/>
+              <xsd:attribute name="mimetype" type="xsd:string"/>
+              <xsd:attribute ref="xml:space"/>
             </xsd:complexType>
           </xsd:element>
           <xsd:element name="assembly">
             <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string" />
-              <xsd:attribute name="name" type="xsd:string" />
+              <xsd:attribute name="alias" type="xsd:string"/>
+              <xsd:attribute name="name" type="xsd:string"/>
             </xsd:complexType>
           </xsd:element>
           <xsd:element name="data">
             <xsd:complexType>
               <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
               </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
-              <xsd:attribute ref="xml:space" />
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
+              <xsd:attribute ref="xml:space"/>
             </xsd:complexType>
           </xsd:element>
           <xsd:element name="resheader">
             <xsd:complexType>
               <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
               </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" />
+              <xsd:attribute name="name" type="xsd:string" use="required"/>
             </xsd:complexType>
           </xsd:element>
         </xsd:choice>
@@ -291,7 +291,7 @@ Klicka för mer information</value>
 Om det inte är fallet, vänligen rapportera detta fel genom en [GitHub-issue]({1}) tillsammans med loggfilen.</value>
   </data>
   <data name="Dialog.Exception.Title" xml:space="preserve">
-    <value>Corestrapsundantag</value>
+    <value>Bloxstrapsundantag</value>
   </data>
   <data name="Common.Custom" xml:space="preserve">
     <value>Egen</value>
@@ -603,7 +603,7 @@ Om du väljer "Nej" ignoreras denna varning och installationen fortsätter.</val
     <value>Inställningar sparade!</value>
   </data>
   <data name="Menu.Title" xml:space="preserve">
-    <value>Corestrapinställningar</value>
+    <value>Bloxstrapinställningar</value>
   </data>
   <data name="Dialog.LanguageSelector.Header" xml:space="preserve">
     <value>Välj föredraget språk</value>
@@ -644,7 +644,7 @@ Om du väljer "Nej" ignoreras denna varning och installationen fortsätter.</val
     <value>Systemstandard</value>
   </data>
   <data name="Installer.Title" xml:space="preserve">
-    <value>Corestrap-installationsguiden</value>
+    <value>Bloxstrap-installationsguiden</value>
   </data>
   <data name="Installer.Welcome.Title" xml:space="preserve">
     <value>Välkommen</value>
@@ -734,6 +734,18 @@ Corestrap installerades vid "{1}".</value>
   <data name="Uninstaller.Uninstall" xml:space="preserve">
     <value>Avinstallera</value>
   </data>
+  <data name="LaunchMenu.LaunchRoblox" xml:space="preserve">
+    <value>Starta Roblox</value>
+  </data>
+  <data name="LaunchMenu.ConfigureSettings" xml:space="preserve">
+    <value>Konfigurera inställningar</value>
+  </data>
+  <data name="LaunchMenu.Wiki.Title" xml:space="preserve">
+    <value>Har du ett problem?</value>
+  </data>
+  <data name="LaunchMenu.Wiki.Description" xml:space="preserve">
+    <value>Se wikin för hjälp</value>
+  </data>
   <data name="Bootstrapper.WebView2NotFound" xml:space="preserve">
     <value>Du har för närvarande inte WebView2 installerat. Vissa Roblox funktioner kommer inte att fungera korrekt utan det, såsom skrivbordsappen. Vill du installera det nu?</value>
   </data>
@@ -741,7 +753,7 @@ Corestrap installerades vid "{1}".</value>
     <value>Corestrap kunde inte skapa genvägar på skrivbordet och för Start-menyn. Försök att skapa dem senare genom inställningarna.</value>
   </data>
   <data name="Dialog.Exception.Info.2.Alt" xml:space="preserve">
-    <value>Kolla [Corestrap-wikin]({0}) först för att se om detta problem redan har en fix.
+    <value>Kolla [Bloxstrap-wikin]({0}) först för att se om detta problem redan har en fix.
 
 Om det inte är fallet, vänligen rapportera detta fel till de ansvariga för denna fork. Rapportera inte detta vid Corestraps GitHub-issues, eftersom detta är en inofficiell version av Corestrap.</value>
     <comment>"fork" in general means "a variation of" or "a different version of". You can alternatively write the first sentence as "...to the maintainers of this version."</comment>
@@ -842,7 +854,7 @@ Varje person här ordnas efter hur mycket de har donerat.</value>
   <data name="Installer.Install.CannotOverwrite" xml:space="preserve">
     <value>Corestrap har installerats på den här platsen tidigare och är fortfarande installerad här, men installationsprogrammet kan inte skriva över den gamla programfilen. 
 
-Ta manuellt bort Corestrap.exe från installationsplatsen eller försök starta om ditt system och pröva att försöka installera Corestrap igen.</value>
+Ta manuellt bort Funkstrap.exe från installationsplatsen eller försök starta om ditt system och pröva att försöka installera Corestrap igen.</value>
   </data>
   <data name="Common.NotAvailable" xml:space="preserve">
     <value>Inte tillgänglig</value>
@@ -880,15 +892,6 @@ Ta manuellt bort Corestrap.exe från installationsplatsen eller försök starta 
   <data name="Menu.Bloxstrap.Description" xml:space="preserve">
     <value>Konfigurera alternativ relaterade till Corestraps beteende i sig.</value>
   </data>
-  <data name="Menu.Bloxstrap.Analytics.Title" xml:space="preserve">
-    <value>Skicka telemetri</value>
-  </data>
-  <data name="Menu.Bloxstrap.Analytics.Description" xml:space="preserve">
-    <value>Det är anonymt och inget ont. För att se vad vi samlar in och varför, se vår [integritetspolicy]({0}).</value>
-  </data>
-  <data name="Common.Analytics" xml:space="preserve">
-    <value>Telemetri</value>
-  </data>
   <data name="Dialog.Exception.Report" xml:space="preserve">
     <value>Gör en rapport</value>
   </data>
@@ -914,6 +917,9 @@ Vill du aktivera testläge?</value>
     <value>Ikoner</value>
     <comment>Name of the folder that gets created according to the "create shortcut icons" option. Ensure that it is a valid folder name.</comment>
   </data>
+  <data name="LaunchMenu.LaunchRobloxStudio" xml:space="preserve">
+    <value>Starta Roblox Studio</value>
+  </data>
   <data name="Dialog.Exception.Version" xml:space="preserve">
     <value>Version {0}</value>
   </data>
@@ -932,7 +938,7 @@ Var vänlig och stäng applikationer som kan använda Roblox filer, och starta s
   </data>
   <data name="Common.Export" xml:space="preserve">
     <value>Exportera</value>
-    <comment>Currently used under the "Corestrap" settings tab for the button to export diagnostic data</comment>
+    <comment>Currently used under the "Bloxstrap" settings tab for the button to export diagnostic data</comment>
   </data>
   <data name="Menu.Bloxstrap.ExportData.Title" xml:space="preserve">
     <value>Exportera diagnostiskdata</value>
@@ -941,7 +947,7 @@ Var vänlig och stäng applikationer som kan använda Roblox filer, och starta s
     <value>Samla in information om eventuella fel som uppstår.</value>
   </data>
   <data name="Menu.Bloxstrap.ExportData.ExportConfig" xml:space="preserve">
-    <value>Corestrap-konfiguration</value>
+    <value>Bloxstrap-konfiguration</value>
     <comment>Label that appears next to a checkbox</comment>
   </data>
   <data name="Menu.Bloxstrap.ExportData.ExportLogs" xml:space="preserve">
@@ -1173,6 +1179,9 @@ Använder {1} istället.</value>
   </data>
   <data name="Bootstrapper.Status.ShuttingDown" xml:space="preserve">
     <value>Stänger ner {product}</value>
+  </data>
+  <data name="LaunchMenu.BloxstrapWiki" xml:space="preserve">
+    <value>Bloxstrap-wikin</value>
   </data>
   <data name="LaunchMenu.RobloxCommunity" xml:space="preserve">
     <value>Roblox-communityn</value>

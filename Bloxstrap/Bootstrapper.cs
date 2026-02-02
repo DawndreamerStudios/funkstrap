@@ -371,9 +371,6 @@ namespace Bloxstrap
                 App.Logger.WriteLine(LOG_IDENT, $"Got channel as {channel}");
 
                 Deployment.Channel = channel;
-
-                if (!Deployment.IsDefaultChannel)
-                    App.SendStat("robloxChannel", channel);
             }
             else
             {
@@ -681,7 +678,8 @@ namespace Bloxstrap
                 { 
                     ProcessId = _appPid, 
                     LogFile = logFileName, 
-                    AutoclosePids = autoclosePids
+                    AutoclosePids = autoclosePids,
+                    RobloxDirectory = _latestVersionDirectory
                 };
 
                 string watcherDataArg = Convert.ToBase64String(Encoding.UTF8.GetBytes(JsonSerializer.Serialize(watcherData)));
@@ -804,7 +802,7 @@ namespace Bloxstrap
             try
             {
 #if DEBUG_UPDATER
-                string downloadLocation = Path.Combine(Paths.TempUpdates, "Bloxstrap.exe");
+                string downloadLocation = Path.Combine(Paths.TempUpdates, "Funkstrap.exe");
 
                 Directory.CreateDirectory(Paths.TempUpdates);
 
@@ -1262,6 +1260,23 @@ namespace Bloxstrap
 
             SetStatus(Strings.Bootstrapper_Status_ApplyingModifications);
 
+            if (App.Settings.Prop.EnableActivityTracking && App.Settings.Prop.UseWindowControl) {
+                var idsPath = Path.Combine(_latestVersionDirectory, "content\\bloxstrap");
+
+                // make sure it exists
+                Directory.CreateDirectory(idsPath);
+
+                var directory = new DirectoryInfo(idsPath);
+                
+                // clear
+                foreach(FileInfo file in directory.GetFiles()) file.Delete();
+                foreach (DirectoryInfo subDirectory in directory.GetDirectories()) subDirectory.Delete(true);
+            
+                System.Drawing.Bitmap enabledBitmap = new System.Drawing.Bitmap(1, 1);
+                enabledBitmap.SetPixel(0, 0, System.Drawing.Color.White);
+                enabledBitmap.Save(Path.Combine(idsPath, $"enabled.png"), System.Drawing.Imaging.ImageFormat.Png);
+            }
+
             App.Logger.WriteLine(LOG_IDENT, $"Finished checking file mods");
 
             if (!success)
@@ -1376,8 +1391,6 @@ namespace Bloxstrap
 
                     if (ex.GetType() == typeof(ChecksumFailedException))
                     {
-                        App.SendStat("packageDownloadState", "httpFail");
-
                         Frontend.ShowConnectivityDialog(
                             Strings.Dialog_Connectivity_UnableToDownload,
                             String.Format(Strings.Dialog_Connectivity_UnableToDownloadReason, "[https://corestrap.app/wiki/help/corestrap-cannot-download-roblox/](https://corestrap.app/wiki/help/corestrap-cannot-download-roblox/)"),

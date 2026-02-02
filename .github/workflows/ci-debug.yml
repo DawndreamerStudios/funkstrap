@@ -1,5 +1,8 @@
 name: CI (Debug)
-on: [push, pull_request]
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
 
 jobs:
   build:
@@ -26,5 +29,5 @@ jobs:
     - name: Upload Artifact
       uses: actions/upload-artifact@v7
       with:
-        name: Corestrap (Debug) (${{ github.sha }})
+        name: Funkstrap (Debug) (${{ github.sha }})
         path: .\Bloxstrap\bin\Debug\net6.0-windows\win-x64\publish\*

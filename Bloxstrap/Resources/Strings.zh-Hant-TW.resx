@@ -306,10 +306,10 @@
     <value>僞Byfron（2023）</value>
   </data>
   <data name="Enums.BootstrapperStyle.ClassicFluentDialog" xml:space="preserve">
-    <value>Corestrap（經典）</value>
+    <value>Bloxstrap（經典）</value>
   </data>
   <data name="Enums.BootstrapperStyle.FluentAeroDialog" xml:space="preserve">
-    <value>Corestrap（透明）</value>
+    <value>Bloxstrap（透明）</value>
   </data>
   <data name="Enums.BootstrapperStyle.LegacyDialog2008" xml:space="preserve">
     <value>經典（2008 - 2011）</value>
@@ -363,7 +363,7 @@
     <value>Corestrap 已經更新至 v{0}</value>
   </data>
   <data name="InstallChecker.VersionDifferentThanInstalled" xml:space="preserve">
-    <value>你目前運行的Corestrap版本和你目前已安裝的版本不同。請問你要升級目前已安裝的版本嗎？</value>
+    <value>你目前運行的Bloxstrap版本和你目前已安裝的版本不同。請問你要升級目前已安裝的版本嗎？</value>
   </data>
   <data name="Menu.About.Contributors" xml:space="preserve">
     <value>貢獻者</value>
@@ -372,7 +372,7 @@
     <value>代碼</value>
   </data>
   <data name="Menu.About.Contributors.Description" xml:space="preserve">
-    <value>以下是對Corestrap有顯著貢獻的人，幫助它成為現在的樣子。</value>
+    <value>以下是對Bloxstrap有顯著貢獻的人，幫助它成為現在的樣子。</value>
   </data>
   <data name="Menu.About.Contributors.FeatureIdeas" xml:space="preserve">
     <value>功能建議</value>
@@ -445,13 +445,13 @@
     <value>標題</value>
   </data>
   <data name="Menu.Appearance.Description" xml:space="preserve">
-    <value>設定Corestrap的主題。</value>
+    <value>設定Bloxstrap的主題。</value>
   </data>
   <data name="Menu.Appearance.Global.Theme.Title" xml:space="preserve">
     <value>全局主題</value>
   </data>
   <data name="Menu.Appearance.Icon.Description" xml:space="preserve">
-    <value>選擇Corestrap的圖示。</value>
+    <value>選擇Bloxstrap的圖示。</value>
   </data>
   <data name="Menu.Appearance.Icon.Title" xml:space="preserve">
     <value>圖標</value>
@@ -472,7 +472,7 @@
     <value>Corestrap 在啟動 Roblox 時會自動進行檢查目前版本並且更新（如果有的話）。</value>
   </data>
   <data name="Menu.Behaviour.AutoUpdate.Title" xml:space="preserve">
-    <value>自動更新Corestrap</value>
+    <value>自動更新Bloxstrap</value>
   </data>
   <data name="Menu.Behaviour.ConfirmLaunches.Description" xml:space="preserve">
     <value>防止因意外啟動另一個Roblox程式而導致當前運行的程式被關閉。</value>
@@ -499,10 +499,10 @@
     <value>圖標文件</value>
   </data>
   <data name="Menu.InstallLocation.CantInstall" xml:space="preserve">
-    <value>Corestrap無法在此處資料夾安裝，請選擇在其他位置安裝，或點擊“重設”按鈕來使用其預設安裝路徑。</value>
+    <value>Bloxstrap無法在此處資料夾安裝，請選擇在其他位置安裝，或點擊“重設”按鈕來使用其預設安裝路徑。</value>
   </data>
   <data name="Menu.InstallLocation.NotEmpty" xml:space="preserve">
-    <value>您所選擇用來安裝Corestrap的資料夾已經存在而且還有其他檔案。強烈建議將Corestrap安裝到自己的獨立資料夾中。
+    <value>您所選擇用來安裝Bloxstrap的資料夾已經存在而且還有其他檔案。強烈建議將Bloxstrap安裝到自己的獨立資料夾中。
 
 建議更改為以下路徑：
 {0}
@@ -515,7 +515,7 @@
     <value>你必須設置一個安裝路徑</value>
   </data>
   <data name="Menu.InstallLocation.NoWritePerms" xml:space="preserve">
-    <value>Corestrap對您選擇的安裝路徑沒有寫入權限，請選擇其他路徑。</value>
+    <value>Bloxstrap對您選擇的安裝路徑沒有寫入權限，請選擇其他路徑。</value>
   </data>
   <data name="Menu.Integrations.ActivityTracking" xml:space="preserve">
     <value>活動追蹤</value>
@@ -615,7 +615,7 @@
     <value>語言</value>
   </data>
   <data name="Menu.Appearance.Language.Description" xml:space="preserve">
-    <value>重新啟動Corestrap以讓變更生效。</value>
+    <value>重新啟動Bloxstrap以讓變更生效。</value>
   </data>
   <data name="Dialog.Connectivity.UnableToDownload" xml:space="preserve">
     <value>Corestrap 無法下載 Roblox</value>
@@ -632,7 +632,7 @@
     <comment>Shown in the open file dialog, where the file type selection dropdown is, e.g. "JSON files (*.json)"</comment>
   </data>
   <data name="Logger.NoWriteMode" xml:space="preserve">
-    <value>這次啟動的日誌文件沒有被寫入因為Corestrap未能寫入至在'{0}'的文件夾</value>
+    <value>這次啟動的日誌文件沒有被寫入因為Bloxstrap未能寫入至在'{0}'的文件夾</value>
   </data>
   <data name="Common.Default" xml:space="preserve">
     <value>預設</value>
@@ -854,7 +854,7 @@ Corestrap 安裝位置為「{1}」。</value>
   <data name="Installer.Install.CannotOverwrite" xml:space="preserve">
     <value>Corestrap 之前已安裝到此位置並且仍然存在，但安裝程式無法覆蓋舊的可執行文件。
 
-請手動刪除安裝位置中的 Corestrap.exe，或者嘗試重啟系統，然後再嘗試重新安裝。</value>
+請手動刪除安裝位置中的 Funkstrap.exe，或者嘗試重啟系統，然後再嘗試重新安裝。</value>
   </data>
   <data name="Common.NotAvailable" xml:space="preserve">
     <value>無法使用</value>
@@ -892,15 +892,6 @@ Corestrap 安裝位置為「{1}」。</value>
   </data>
   <data name="Menu.Bloxstrap.Description" xml:space="preserve">
     <value>調整 Corestrap 自身行為相關的選項。</value>
-  </data>
-  <data name="Menu.Bloxstrap.Analytics.Title" xml:space="preserve">
-    <value>允許 Corestrap 對數據進行分析</value>
-  </data>
-  <data name="Menu.Bloxstrap.Analytics.Description" xml:space="preserve">
-    <value>這是匿名的，絕對沒有像政府一樣幹走您的個人資料。我們收集的內容和其原因，請參考我們的[隱私政策]({0})。</value>
-  </data>
-  <data name="Common.Analytics" xml:space="preserve">
-    <value>數據分析</value>
   </data>
   <data name="Dialog.Exception.Report" xml:space="preserve">
     <value>回報問題</value>
@@ -948,7 +939,7 @@ Corestrap 安裝位置為「{1}」。</value>
   </data>
   <data name="Common.Export" xml:space="preserve">
     <value>導出</value>
-    <comment>Currently used under the "Corestrap" settings tab for the button to export diagnostic data</comment>
+    <comment>Currently used under the "Bloxstrap" settings tab for the button to export diagnostic data</comment>
   </data>
   <data name="Menu.Bloxstrap.ExportData.Title" xml:space="preserve">
     <value>導出診斷數據</value>

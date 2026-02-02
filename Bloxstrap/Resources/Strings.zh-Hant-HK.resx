@@ -291,7 +291,7 @@
 如果沒有，請透過 [GitHub Issue]({1}) 提交此異常報告，並附上日誌檔案。</value>
   </data>
   <data name="Dialog.Exception.Title" xml:space="preserve">
-    <value>Corestrap異常</value>
+    <value>Bloxstrap異常</value>
   </data>
   <data name="Common.Custom" xml:space="preserve">
     <value>自訂義</value>
@@ -618,7 +618,7 @@
     <value>需要重新啓動才能讓變更生效。</value>
   </data>
   <data name="Dialog.Connectivity.UnableToDownload" xml:space="preserve">
-    <value>Corestrap未能下載Roblox</value>
+    <value>Bloxstrap未能下載Roblox</value>
   </data>
   <data name="Dialog.Connectivity.UnableToDownloadReason" xml:space="preserve">
     <value>目前無法下載Roblox。請閱讀此頁面以獲取更多資訊：{0}</value>
@@ -854,7 +854,7 @@ Corestrap 的安裝位置為「{1}」。</value>
   <data name="Installer.Install.CannotOverwrite" xml:space="preserve">
     <value>Corestrap 之前已安裝到此位置並且仍然存在，但安裝程式無法覆蓋舊的可執行檔。
 
-請從安裝路徑手動刪除 Corestrap.exe 或嘗試重新啓動系統，然後重試安裝。</value>
+請從安裝路徑手動刪除 Funkstrap.exe 或嘗試重新啓動系統，然後重試安裝。</value>
   </data>
   <data name="Common.NotAvailable" xml:space="preserve">
     <value>無法使用</value>
@@ -891,15 +891,6 @@ Corestrap 的安裝位置為「{1}」。</value>
   </data>
   <data name="Menu.Bloxstrap.Description" xml:space="preserve">
     <value>配置與 Corestrap 行為本身相關的選項。</value>
-  </data>
-  <data name="Menu.Bloxstrap.Analytics.Title" xml:space="preserve">
-    <value>啓用分析傳送</value>
-  </data>
-  <data name="Menu.Bloxstrap.Analytics.Description" xml:space="preserve">
-    <value>這是匿名的，沒有什麼邪惡的，真的。如需深入了解我們收集的內容及其原因，請參閱我們的[隱私權政策]({0})。</value>
-  </data>
-  <data name="Common.Analytics" xml:space="preserve">
-    <value>分析</value>
   </data>
   <data name="Dialog.Exception.Report" xml:space="preserve">
     <value>報告問題</value>
@@ -947,7 +938,7 @@ Corestrap 的安裝位置為「{1}」。</value>
   </data>
   <data name="Common.Export" xml:space="preserve">
     <value>匯出</value>
-    <comment>Currently used under the "Corestrap" settings tab for the button to export diagnostic data</comment>
+    <comment>Currently used under the "Bloxstrap" settings tab for the button to export diagnostic data</comment>
   </data>
   <data name="Menu.Bloxstrap.ExportData.Title" xml:space="preserve">
     <value>匯出診斷數據</value>

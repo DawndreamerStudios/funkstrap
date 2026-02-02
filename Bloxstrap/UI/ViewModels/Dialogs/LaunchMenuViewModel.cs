@@ -9,6 +9,8 @@ namespace Bloxstrap.UI.ViewModels.Installer
     internal class LaunchMenuViewModel : NotifyPropertyChangedViewModel
     {
         public int MaxNews => 2;
+        public string Version => string.Format(Strings.Menu_About_Version, App.Version);
+        public string Blox_Version => string.Format("(Corestrap {0})", App.BLOX_Version);
 
         public Visibility NewsPanelVisible { get; set; }
 
@@ -17,8 +19,6 @@ namespace Bloxstrap.UI.ViewModels.Installer
         public List<NewsItem> _newsfeed { get; set; } = new();
 
         public event EventHandler<NextAction>? CloseWindowRequest;
-
-        public string Version => string.Format(Strings.Menu_About_Version, App.Version);
 
         public List<NewsItem> Newsfeed
         {

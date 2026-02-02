@@ -597,7 +597,7 @@
   <data name="Menu.Integrations.Title" xml:space="preserve">
     <value>附属功能</value>
   </data>
-  <data name="Menu.MoreInfo" xml:space="preserve">
+                                    <data name="Menu.MoreInfo" xml:space="preserve">
     <value>点击以获取有关此选项的更多信息。</value>
   </data>
   <data name="Menu.Save" xml:space="preserve">
@@ -865,9 +865,9 @@ Corestrap 的安装根目录为「{1}」。</value>
     <value>由于 Roblox 需要安装或更新，Corestrap 目前无法继续执行。</value>
   </data>
   <data name="Installer.Install.CannotOverwrite" xml:space="preserve">
-    <value>Corestrap 此前已安装到此位置，且安装文件仍然存在；但安装程序无法覆盖旧的可执行文件。
+    <value>Funkstrap 此前已安装到此位置，且安装文件仍然存在；但安装程序无法覆盖旧的可执行文件。
 
-请从安装启动器的根目录 手动删除 “Corestrap.exe” 或尝试 重新启动系统，最后再重试安装 Corestrap。</value>
+请从安装启动器的根目录 手动删除 “Funkstrap.exe” 或尝试 重新启动系统，最后再重试安装 Funkstrap。</value>
   </data>
   <data name="Common.NotAvailable" xml:space="preserve">
     <value>暂不可用</value>
@@ -907,15 +907,6 @@ Corestrap 的安装根目录为「{1}」。</value>
   </data>
   <data name="Menu.Bloxstrap.Description" xml:space="preserve">
     <value>您可以在此处配置 Corestrap 本身行为相关的选项。</value>
-  </data>
-  <data name="Menu.Bloxstrap.Analytics.Title" xml:space="preserve">
-    <value>允许发送分析数据</value>
-  </data>
-  <data name="Menu.Bloxstrap.Analytics.Description" xml:space="preserve">
-    <value>Corestrap 承诺所有收集的数据都是匿名无害的。若要了解我们为什么而收集；请参阅我们的 [隐私政策]({0})。</value>
-  </data>
-  <data name="Common.Analytics" xml:space="preserve">
-    <value>分析数据</value>
   </data>
   <data name="Dialog.Exception.Report" xml:space="preserve">
     <value>提交报告</value>
@@ -965,7 +956,7 @@ Corestrap 的安装根目录为「{1}」。</value>
   </data>
   <data name="Common.Export" xml:space="preserve">
     <value>导出</value>
-    <comment>Currently used under the "Corestrap" settings tab for the button to export diagnostic data</comment>
+    <comment>Currently used under the "Bloxstrap" settings tab for the button to export diagnostic data</comment>
   </data>
   <data name="Menu.Bloxstrap.ExportData.Title" xml:space="preserve">
     <value>导出诊断数据</value>

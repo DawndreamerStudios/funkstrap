@@ -1,5 +1,8 @@
 name: CI (Release)
-on: [push, pull_request]
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
 
 jobs:
   build:
@@ -9,29 +12,29 @@ jobs:
       artifact-id: ${{ steps.upload-artifact.outputs.artifact-id }}
 
     steps:
-    - uses: actions/checkout@v6
-      with:
-        submodules: true
+      - uses: actions/checkout@v6
+        with:
+          submodules: true
 
-    - uses: actions/setup-dotnet@v5
-      with:
-        dotnet-version: '6.0.x'
+      - uses: actions/setup-dotnet@v5
+        with:
+          dotnet-version: "6.0.x"
 
-    - name: Restore dependencies
-      run: dotnet restore
+      - name: Restore dependencies
+        run: dotnet restore
 
-    - name: Build
-      run: dotnet build -c Release --no-restore
+      - name: Build
+        run: dotnet build -c Release --no-restore
 
-    - name: Publish
-      run: dotnet publish -p:PublishSingleFile=true -p:CommitHash=${{ github.sha }} -p:CommitRef=${{ github.ref_type }}/${{ github.ref_name }} -r win-x64 -c Release --self-contained false .\Bloxstrap\Bloxstrap.csproj
+      - name: Publish
+        run: dotnet publish -p:PublishSingleFile=true -p:CommitHash=${{ github.sha }} -p:CommitRef=${{ github.ref_type }}/${{ github.ref_name }} -r win-x64 -c Release --self-contained false .\Bloxstrap\Bloxstrap.csproj
 
-    - name: Upload Artifact
-      id: upload-artifact
-      uses: actions/upload-artifact@v7
-      with:
-        name: Corestrap (Release) (${{ github.sha }})
-        path: .\Bloxstrap\bin\Release\net6.0-windows\win-x64\publish\*
+      - name: Upload Artifact
+        id: upload-artifact
+        uses: actions/upload-artifact@v7
+        with:
+          name: Funkstrap (Release) (${{ github.sha }})
+          path: .\Bloxstrap\bin\Release\net6.0-windows\win-x64\publish\*
 
   release:
     needs: build
@@ -42,24 +45,24 @@ jobs:
       - name: Sign and download artifact
         uses: signpath/github-action-submit-signing-request@v2.0
         with:
-          api-token: '${{ secrets.SIGNPATH_API_TOKEN }}'
-          organization-id: '107b3de5-057b-42fc-a985-3546e4261775'
-          project-slug: 'bloxstrap'
-          signing-policy-slug: 'release-signing'
-          artifact-configuration-slug: 'github-ci'
-          github-artifact-id: '${{ needs.build.outputs.artifact-id }}'
+          api-token: "${{ secrets.SIGNPATH_API_TOKEN }}"
+          organization-id: "107b3de5-057b-42fc-a985-3546e4261775"
+          project-slug: "bloxstrap"
+          signing-policy-slug: "release-signing"
+          artifact-configuration-slug: "github-ci"
+          github-artifact-id: "${{ needs.build.outputs.artifact-id }}"
           wait-for-completion: true
-          output-artifact-directory: 'release'
+          output-artifact-directory: "release"
 
       - name: Rename binaries
-        run: mv release/Corestrap.exe Corestrap-${{ github.ref_name }}.exe
+        run: mv release/Funkstrap.exe Funkstrap-${{ github.ref_name }}.exe
 
       - name: Create release
         uses: softprops/action-gh-release@v2
         with:
           draft: true
-          files: Corestrap-${{ github.ref_name }}.exe
-          name: Corestrap ${{ github.ref_name }}
+          files: Funkstrap-${{ github.ref_name }}.exe
+          name: Funkstrap ${{ github.ref_name }}
 
   release-test:
     needs: build
@@ -70,21 +73,21 @@ jobs:
       - name: Sign and download artifact
         uses: signpath/github-action-submit-signing-request@v2.0
         with:
-          api-token: '${{ secrets.SIGNPATH_API_TOKEN }}'
-          organization-id: '107b3de5-057b-42fc-a985-3546e4261775'
-          project-slug: 'bloxstrap'
-          signing-policy-slug: 'release-signing'
-          artifact-configuration-slug: 'github-ci'
-          github-artifact-id: '${{ needs.build.outputs.artifact-id }}'
+          api-token: "${{ secrets.SIGNPATH_API_TOKEN }}"
+          organization-id: "107b3de5-057b-42fc-a985-3546e4261775"
+          project-slug: "bloxstrap"
+          signing-policy-slug: "release-signing"
+          artifact-configuration-slug: "github-ci"
+          github-artifact-id: "${{ needs.build.outputs.artifact-id }}"
           wait-for-completion: true
-          output-artifact-directory: 'release'
+          output-artifact-directory: "release"
 
       - name: Rename binaries
-        run: mv release/Corestrap.exe Corestrap-${{ github.ref_name }}.exe
+        run: mv release/Funkstrap.exe Funkstrap-${{ github.ref_name }}.exe
 
       - name: Create release
         uses: softprops/action-gh-release@v2
         with:
           draft: true
-          files: Corestrap-${{ github.ref_name }}.exe
-          name: Corestrap ${{ github.ref_name }}
+          files: Funkstrap-${{ github.ref_name }}.exe
+          name: Funkstrap ${{ github.ref_name }}

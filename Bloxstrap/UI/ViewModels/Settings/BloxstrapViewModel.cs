@@ -40,10 +40,10 @@ namespace Bloxstrap.UI.ViewModels.Settings
         {
             string timestamp = DateTime.UtcNow.ToString("yyyyMMdd'T'HHmmss'Z'");
 
-            var dialog = new SaveFileDialog 
-            { 
-                FileName = $"corestrap-export-{timestamp}.zip",
-                Filter = $"{Strings.FileTypes_ZipArchive}|*.zip" 
+            var dialog = new SaveFileDialog
+            {
+                FileName = $"funkstrap-export-{timestamp}.zip",
+                Filter = $"{Strings.FileTypes_ZipArchive}|*.zip"
             };
 
             if (dialog.ShowDialog() != true)

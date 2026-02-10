@@ -7,7 +7,7 @@
     xmlns:local="clr-namespace:Bloxstrap.UI.Elements.Bootstrapper"
     xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
     xmlns:ui="http://schemas.lepo.co/wpfui/2022/xaml"
-    Title="Corestrap"
+    Title="Funkstrap"
     Width="800"
     Height="450"
     MinWidth="150"
@@ -21,12 +21,13 @@
     WindowStartupLocation="CenterScreen"
     mc:Ignorable="d">
     <Window.TaskbarItemInfo>
-        <TaskbarItemInfo ProgressState="{Binding Path=TaskbarProgressState}" ProgressValue="{Binding Path=TaskbarProgressValue}" />
+        <TaskbarItemInfo ProgressState="{Binding Path=TaskbarProgressState}"
+                ProgressValue="{Binding Path=TaskbarProgressValue}"/>
     </Window.TaskbarItemInfo>
     <Window.Resources>
         <ResourceDictionary>
             <ResourceDictionary.MergedDictionaries>
-                <ui:ThemesDictionary Theme="Dark" />
+                <ui:ThemesDictionary Theme="Dark"/>
             </ResourceDictionary.MergedDictionaries>
         </ResourceDictionary>
     </Window.Resources>
@@ -34,22 +35,23 @@
     <Grid>
         <Grid>
             <Grid.RowDefinitions>
-                <RowDefinition Height="Auto" />
-                <RowDefinition Height="*" />
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
             </Grid.RowDefinitions>
 
             <ui:TitleBar
                 x:Name="RootTitleBar"
-                Title="Corestrap"
+                Title="Funkstrap"
                 Grid.Row="0"
                 Padding="8"
                 Panel.ZIndex="1001"
                 CanMaximize="False"
                 ShowClose="False"
                 ShowMaximize="False"
-                ShowMinimize="False" />
+                ShowMinimize="False"/>
 
-            <Grid x:Name="ElementGrid" Grid.Row="1" />
+            <Grid x:Name="ElementGrid"
+                    Grid.Row="1"/>
         </Grid>
     </Grid>
 </base:WpfUiWindow>

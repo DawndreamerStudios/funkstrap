@@ -7,14 +7,17 @@
     <UseWPF>true</UseWPF>
     <UseWindowsForms>True</UseWindowsForms>
     <ApplicationIcon>App.ico</ApplicationIcon>
-    <Version>1.0.1</Version>
-    <FileVersion>1.0.1</FileVersion>
+    <Version>1.0.2</Version>
+    <FileVersion>1.0.2</FileVersion>
     <BLOX_Version>2.12.0</BLOX_Version>
     <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
     <ApplicationManifest>app.manifest</ApplicationManifest>
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
     <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
-    <AssemblyName>Corestrap</AssemblyName>
+    <AssemblyTitle>Funkstrap</AssemblyTitle>
+    <Product>Funkstrap</Product>
+    <Company>Dawndreamer Studios</Company>
+    <ApplicationTitle>Funkstrap</ApplicationTitle>
   </PropertyGroup>
 
   <ItemGroup>

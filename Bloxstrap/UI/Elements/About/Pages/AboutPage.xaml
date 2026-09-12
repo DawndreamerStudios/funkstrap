@@ -184,10 +184,10 @@
             </Grid.ColumnDefinitions>
 
             <controls:Expander Grid.Column="0"
-                    Margin="0,0,4,0"
-                    HeaderIcon="Code24"
-                    HeaderText="{x:Static resources:Strings.Menu_About_ContributorsFork}"
-                    IsExpanded="True">
+                               Margin="0,0,4,0"
+                               HeaderIcon="Code24"
+                               HeaderText="{x:Static resources:Strings.Menu_About_ContributorsFork}"
+                               IsExpanded="True">
                 <StackPanel>
                     <controls:MarkdownTextBlock MarkdownText="Studio Members"/>
                     <controls:MarkdownTextBlock MarkdownText="[Minz](https://github.com/Adrigamer278)"/>
@@ -198,6 +198,7 @@
                     <controls:MarkdownTextBlock MarkdownText=""/>
                     <controls:MarkdownTextBlock MarkdownText="External Contributors"/>
                     <controls:MarkdownTextBlock MarkdownText="[RunaHehe](https://github.com/RunaHehe)"/>
+                    <controls:MarkdownTextBlock MarkdownText="[XackOne](https://www.roblox.com/users/399615773/profile)"/>
                 </StackPanel>
             </controls:Expander>
 

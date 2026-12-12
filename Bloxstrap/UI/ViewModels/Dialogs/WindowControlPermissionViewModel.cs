@@ -6,7 +6,7 @@ namespace Bloxstrap.UI.ViewModels.Dialogs;
 
 internal class WindowControlPermissionViewModel : NotifyPropertyChangedViewModel
 {
-    private readonly ActivityWatcher _activityWatcher;
+    private readonly long universeId;
 
     public List<ActivityData>? GameHistory { get; private set; }
 
@@ -20,10 +20,9 @@ internal class WindowControlPermissionViewModel : NotifyPropertyChangedViewModel
         
     public EventHandler? RequestCloseEvent;
 
-    public WindowControlPermissionViewModel(ActivityWatcher activityWatcher)
+    public WindowControlPermissionViewModel(long universeId)
     {
-        _activityWatcher = activityWatcher;
-
+        this.universeId = universeId;
         LoadData();
     }
 
@@ -33,10 +32,10 @@ internal class WindowControlPermissionViewModel : NotifyPropertyChangedViewModel
         OnPropertyChanged(nameof(LoadState));
 
         List<ActivityData> thingy = new();
-        UniverseDetails? universe = UniverseDetails.LoadFromCache(_activityWatcher.Data.UniverseId);
+        UniverseDetails? universe = UniverseDetails.LoadFromCache(universeId);
         if (universe == null)
-            await UniverseDetails.FetchSingle(_activityWatcher.Data.UniverseId);
-        universe = UniverseDetails.LoadFromCache(_activityWatcher.Data.UniverseId);
+            await UniverseDetails.FetchSingle(universeId);
+        universe = UniverseDetails.LoadFromCache(universeId);
 
         ActivityData data = new ActivityData();
         data.UniverseDetails = universe;

@@ -1,6 +1,6 @@
 namespace Bloxstrap.Models.BloxstrapRPC;
 
-public class WindowNotification
+public class DesktopNotification
 {
     [JsonPropertyName("title")]
     public string? Title { get; set; }

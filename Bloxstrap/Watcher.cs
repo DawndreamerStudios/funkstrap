@@ -1,9 +1,5 @@
 ﻿using Bloxstrap.AppData;
 using Bloxstrap.Integrations;
-using Bloxstrap.Models;
-
-using System.Windows;
-using Microsoft.Win32;
 
 namespace Bloxstrap
 {
@@ -25,6 +21,10 @@ namespace Bloxstrap
 
         public readonly WindowController? WindowController;
 
+        public readonly DesktopController? DesktopController;
+
+        public const string EXPOSED_DATA_DIR = "content\\bloxstrap";
+
         public Watcher()
         {
             const string LOG_IDENT = "Watcher";
@@ -37,7 +37,7 @@ namespace Bloxstrap
 
             string? watcherDataArg = App.LaunchSettings.WatcherFlag.Data;
 
-            if (String.IsNullOrEmpty(watcherDataArg))
+            if (string.IsNullOrEmpty(watcherDataArg))
             {
 //#if DEBUG
                 RobloxPlayerData playerData = new();
@@ -46,25 +46,6 @@ namespace Bloxstrap
                     throw new ApplicationException("Roblox player is not been installed");
 
                 using var gameClientProcess = Process.Start(path);
-
-                if (App.Settings.Prop.EnableActivityTracking && App.Settings.Prop.UseWindowControl)
-                {
-                    var idsPath = Path.Combine(playerData.Directory, "content\\bloxstrap");
-
-                    // make sure it exists
-                    Directory.CreateDirectory(idsPath);
-
-                    var directory = new DirectoryInfo(idsPath);
-
-                    // clear
-                    foreach (FileInfo file in directory.GetFiles()) file.Delete();
-                    foreach (DirectoryInfo subDirectory in directory.GetDirectories()) subDirectory.Delete(true);
-
-                    System.Drawing.Bitmap enabledBitmap = new System.Drawing.Bitmap(1, 1);
-                    enabledBitmap.SetPixel(0, 0, System.Drawing.Color.White);
-                    enabledBitmap.Save(Path.Combine(idsPath, $"enabled.png"), System.Drawing.Imaging.ImageFormat.Png);
-                }
-
                 _watcherData = new() { ProcessId = gameClientProcess.Id, RobloxDirectory = playerData.Directory};
 //#else
                 //throw new Exception("Watcher data not specified");
@@ -83,6 +64,24 @@ namespace Bloxstrap
 
             if (App.Settings.Prop.EnableActivityTracking)
             {
+                if (robloxPath != null)
+                {
+                    var idsPath = Path.Combine(robloxPath, EXPOSED_DATA_DIR);
+
+                    // make sure it exists
+                    Directory.CreateDirectory(idsPath);
+
+                    var directory = new DirectoryInfo(idsPath);
+
+                    // clear
+                    foreach (FileInfo file in directory.GetFiles()) file.Delete();
+                    foreach (DirectoryInfo subDirectory in directory.GetDirectories()) subDirectory.Delete(true);
+
+                    System.Drawing.Bitmap enabledBitmap = new System.Drawing.Bitmap(1, 1);
+                    enabledBitmap.SetPixel(0, 0, System.Drawing.Color.White);
+                    enabledBitmap.Save(Path.Combine(idsPath, $"enabled.png"), System.Drawing.Imaging.ImageFormat.Png);
+                }
+
                 ActivityWatcher = new(this, _watcherData.LogFile);
 
                 if (App.Settings.Prop.UseDisableAppPatch)
@@ -100,6 +99,8 @@ namespace Bloxstrap
 
                 if (App.Settings.Prop.UseWindowControl) 
                     WindowController = new(ActivityWatcher);
+
+                DesktopController = new(ActivityWatcher);
             }
 
             _notifyIcon = new(this);
@@ -162,6 +163,14 @@ namespace Bloxstrap
             _notifyIcon?.Dispose();
             RichPresence?.Dispose();
             WindowController?.Dispose();
+            DesktopController?.Dispose();
+
+            if (robloxPath != null)
+            {
+                var idsPath = Path.Combine(robloxPath, EXPOSED_DATA_DIR);
+                if (Directory.Exists(idsPath))
+                    Directory.Delete(idsPath, true);
+            }
 
             GC.SuppressFinalize(this);
         }

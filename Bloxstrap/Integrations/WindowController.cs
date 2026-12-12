@@ -19,14 +19,10 @@ namespace Bloxstrap.Integrations
         };
 
         private readonly ActivityWatcher _activityWatcher; // activity watcher
-        private UI.Elements.ContextMenu.MenuContainer? _menuContainer;
         private IntPtr _currentWindow; // roblox's hwnd
         private long _windowLong = 0x00000000; // roblox's default windowlong
         private bool _foundWindow = false; // basically hwnd != 0
         private bool enabled = false; // its true if legacy mode is enabled or if startwindow is called
-        private bool _changedWallpaper = false;
-        private bool? userHasDesktopIconsVisible = null; // Does the user has the desktop icons visible? (WINDOWS SETTING)
-        private List<string> filesToClear = new();
 
         public const uint WM_SETTEXT = 0x000C; // set window title message
         public const int GWL_EXSTYLE = -20; // set new extended window style
@@ -37,9 +33,6 @@ namespace Bloxstrap.Integrations
         public const long WS_BORDER = 0x00800000L;       // standard window border
         public const long WS_CAPTION = 0x00C00000L;     // title bar + border
         private const int GWL_STYLE = -16;
-        private const int SW_HIDE = 0;
-        private const int SW_SHOW = 5;
-        private const int SW_SHOWNA = 8;
         private const long WS_THICKFRAME = 0x00040000L; // resizable frame
         private const long WS_SYSMENU = 0x00080000L;
         private const long WS_MINIMIZEBOX = 0x00020000L;
@@ -112,15 +105,11 @@ namespace Bloxstrap.Integrations
         private uint _lastWindowCaptionColor = 0x000000;
         private uint _lastWindowBorderColor = 0x000000;
         private uint _lastTransparencyMode = 0x00000001;
-        private ulong _lastWallpaperSet = 0;
 
         private int _startingX = 0;
         private int _startingY = 0;
         private int _startingWidth = 0;
         private int _startingHeight = 0;
-
-        private bool curUniverseAllowed = false;
-        private long lastUniverseThatRequested = 0;
 
         private Theme appTheme = Theme.Default;
         private const int S_OK = 0;
@@ -128,13 +117,10 @@ namespace Bloxstrap.Integrations
         public WindowController(ActivityWatcher activityWatcher)
         {
             _activityWatcher = activityWatcher;
-            _activityWatcher.OnRPCMessage += (_, message) => OnMessage(message);
-            _activityWatcher.OnGameLeave += (_, _) => { 
-                lastUniverseThatRequested = 0;
+            _activityWatcher.OnSDKMessage += (_, message) => OnMessage(message);
+            _activityWatcher.OnGameLeave += (_, _) => {
                 stopWindow();
-                clearFileCache();
             };
-            _activityWatcher.OnGameJoin += (_, _) => updateExposedPerms();
 
             _lastSCWidth = defaultScreenWidth;
             _lastSCHeight = defaultScreenHeight;
@@ -144,75 +130,6 @@ namespace Bloxstrap.Integrations
             _foundWindow = !(_currentWindow == IntPtr.Zero);
 
             if (_foundWindow) { onWindowFound(); }
-
-            updateExposedPerms();
-        }
-
-        public void requestPermission(long universeId = -1)
-        {
-            if (universeId == -1) { universeId = _activityWatcher.Data.UniverseId; }
-            if (App.Settings.Prop.WindowAllowedUniverses.Contains(universeId)) { return; } // already has perms
-            if (App.Settings.Prop.WindowBlacklistedUniverses.Contains(universeId)) { return; } // already has been denied perms
-            if (lastUniverseThatRequested == universeId) { return; }
-            lastUniverseThatRequested = universeId;
-
-            if (_menuContainer == null)
-                _menuContainer = _activityWatcher.watcher._notifyIcon?._menuContainer;
-
-            if (_menuContainer != null)
-            {
-                System.Windows.Application.Current.Dispatcher.Invoke(delegate
-                {
-                    _menuContainer.ShowWindowPermissionWindow();
-                });
-            }
-
-        }
-
-        public void clearFileCache()
-        {
-            foreach (string filePath in filesToClear)
-                if (File.Exists(filePath))
-                    File.Delete(filePath);
-
-            filesToClear.Clear();
-        }
-
-        public void updateExposedPerms()
-        { // so other universes dont see other places allowed perms (basically remove all pngs and then add the universe one)
-            if (Watcher.robloxPath == null) { return; }
-
-            var idsPath = Path.Combine(Watcher.robloxPath, "content\\bloxstrap");
-            if (Directory.Exists(idsPath))
-            {
-                var directory = new DirectoryInfo(idsPath);
-                // clear
-                foreach (FileInfo file in directory.GetFiles()) if (file.Name != "enabled.png") file.Delete();
-            }
-            else { Directory.CreateDirectory(idsPath); }
-
-            var currentUniverse = _activityWatcher.Data.UniverseId;
-
-            curUniverseAllowed = App.Settings.Prop.WindowAllowAll || isGameAllowed(currentUniverse);
-            if (!curUniverseAllowed) { return; }
-
-            // current
-            System.Drawing.Bitmap bitmap = new System.Drawing.Bitmap(6, 1);
-            bitmap.SetPixel(0, 0, App.Settings.Prop.MoveWindowAllowed ? System.Drawing.Color.White : System.Drawing.Color.Transparent);
-            bitmap.SetPixel(1, 0, App.Settings.Prop.TitleControlAllowed ? System.Drawing.Color.White : System.Drawing.Color.Transparent);
-            bitmap.SetPixel(2, 0, App.Settings.Prop.WindowTransparencyAllowed ? System.Drawing.Color.White : System.Drawing.Color.Transparent);
-            bitmap.SetPixel(3, 0, App.Settings.Prop.CanGameChangeColor ? System.Drawing.Color.White : System.Drawing.Color.Transparent);
-            bitmap.SetPixel(4, 0, App.Settings.Prop.WallpaperControlEnabled ? System.Drawing.Color.White : System.Drawing.Color.Transparent);
-            bitmap.SetPixel(5, 0, App.Settings.Prop.DesktopControlEnabled ? System.Drawing.Color.White : System.Drawing.Color.Transparent);
-            
-            bitmap.Save(Path.Combine(idsPath, $"{currentUniverse}.png"), System.Drawing.Imaging.ImageFormat.Png);
-        }
-
-        public bool isGameAllowed(long universeId = -1)
-        {
-            if (universeId == -1) { universeId = _activityWatcher.Data.UniverseId; }
-
-            return App.Settings.Prop.WindowAllowedUniverses.Contains(universeId);
         }
 
         public void updateState(bool state)
@@ -327,9 +244,6 @@ namespace Bloxstrap.Integrations
 
             SendMessage(_currentWindow, WM_SETTEXT, IntPtr.Zero, "Roblox");
 
-            ResetDesktopVisibility();
-            ResetWallpaper();
-
             //reset window color
             if (App.Settings.Prop.CanGameChangeColor)
             {
@@ -368,19 +282,14 @@ namespace Bloxstrap.Integrations
 
             if (_currentWindow == IntPtr.Zero) { return; }
 
-            if (!curUniverseAllowed && (message.Command != "RequestWindowPermission" || lastUniverseThatRequested == _activityWatcher.Data.UniverseId) && !ALLOWED_GLOBALLY.Contains(message.Command)) {
-                App.Logger.WriteLine(LOG_IDENT, "Dropping command:" + message.Command);
+            if (!_activityWatcher.isUniverseAllowed && !ALLOWED_GLOBALLY.Contains(message.Command)) {
+                //App.Logger.WriteLine(LOG_IDENT, "Dropping command:" + message.Command);    
                 return;
             }
-
+            
             // NOTE: if a command has multiple aliases, use the first one that shows up, the others are just for compatibility and may be removed in the future
             switch (message.Command)
             {
-                case "RequestWindowPermission":
-                    {
-                        requestPermission();
-                        break;
-                    }
                 case "StartWindow":
                     {
                         if (enabled) { return; }
@@ -523,118 +432,6 @@ namespace Bloxstrap.Integrations
 
                         break;
                     }
-                case "CacheWallpaper":
-                    {
-                        if (!App.Settings.Prop.WallpaperControlEnabled) { break; }
-
-                        ulong? wpAssetId = Deserialize<ulong>(message);
-
-                        if (wpAssetId == null || wpAssetId <= 0)
-                        {
-                            App.Logger.WriteLine(LOG_IDENT, "Wallpaper asset id is null or not a valid number");
-                            return;
-                        } 
-
-                        try
-                        {
-                            RobloxAPI.getImage((ulong)wpAssetId).ContinueWith((task) =>
-                                {
-                                    if (task.IsCompletedSuccessfully)
-                                    {
-                                        if (!filesToClear.Contains(task.Result))
-                                            filesToClear.Add(task.Result);
-                                    }
-                                    else
-                                    {
-                                        App.Logger.WriteLine(LOG_IDENT, $"Failed to get asset for wallpaper: {task.Exception?.Message}");
-                                    }
-                                });;
-                        } catch (Exception) { }
-                        break;
-                    }
-                case "SetWallpaper":
-                    {
-                        if (!App.Settings.Prop.WallpaperControlEnabled) { break; }
-
-                        WallpaperMessage? wallpaperData = Deserialize<WallpaperMessage>(message);
-
-                        if (wallpaperData is null)
-                        {
-                            App.Logger.WriteLine(LOG_IDENT, "WallpaperData returned null or is not a valid format");
-                            return;
-                        }
-
-                        if (wallpaperData.AssetId == null || wallpaperData.AssetId <= 0 || wallpaperData.Reset == true) // ik it's unsigned but like let me alone bro
-                        {
-                            ResetWallpaper();
-                            return;
-                        }
-
-                        _changedWallpaper = true;
-                        _lastWallpaperSet = (ulong)wallpaperData.AssetId;
-
-                        App.Logger.WriteLine(LOG_IDENT, $"Changing wallpaper to {wallpaperData.AssetId}");
-
-                        try
-                        {
-                            RobloxAPI.getImage(_lastWallpaperSet).ContinueWith((task) =>
-                            {
-                                if (task.IsCompletedSuccessfully)
-                                {
-                                    if (!filesToClear.Contains(task.Result))
-                                        filesToClear.Add(task.Result);
-
-                                    // cehck if we didn't take too long
-                                    if (_changedWallpaper && _lastWallpaperSet == (ulong)wallpaperData.AssetId)
-                                        WallpaperController.SetWallpaper(task.Result, wallpaperData.Style);
-                                }
-                                else
-                                {
-                                    App.Logger.WriteLine(LOG_IDENT, $"Failed to get asset for wallpaper: {task.Exception?.Message}");
-                                }
-                            });
-                        } catch (Exception e)
-                        {
-                            App.Logger.WriteLine(LOG_IDENT, $"Failed to set wallpaper: {e.Message}");
-                        }
-                        break;
-                    }
-                case "SetDesktopVisibility":
-                    {
-                        if (!App.Settings.Prop.DesktopControlEnabled) { break; }
-                        DesktopVisibilityMessage? desktopData = Deserialize<DesktopVisibilityMessage>(message);
-
-                        if (desktopData is null)
-                        {
-                            App.Logger.WriteLine(LOG_IDENT, "Failed to parse message! (JSON deserialization returned null)");
-                            return;
-                        }
-
-                        if (desktopData.Taskbar != null)
-                            SetTaskbarVisibility(desktopData.Taskbar.Value);
-
-                        if (desktopData.DesktopIcons != null)
-                            SetDesktopIconsVisibility(desktopData.DesktopIcons.Value);
-
-                        break;
-                    }
-                case "SendNotification":
-                    {
-                        WindowNotification? notifData = Deserialize<WindowNotification>(message);
-
-                        if (notifData is null)
-                        {
-                            App.Logger.WriteLine(LOG_IDENT, "Failed to parse message! (JSON deserialization returned null)");
-                            return;
-                        }
-
-                        _activityWatcher.watcher._notifyIcon?.ShowAlert(
-                            notifData.Title ?? "",
-                            notifData.Caption ?? "",
-                            notifData.Duration ?? 5,
-                            null);
-                        break;
-                    }
                 case "SetWindowColor":
                     {
                         if (!App.Settings.Prop.CanGameChangeColor) { return; }
@@ -676,93 +473,13 @@ namespace Bloxstrap.Integrations
             }
         }
 
-        private void SetTaskbarVisibility(bool visible)
-        {
-            IntPtr taskbar = FindWindow("Shell_TrayWnd", null);
-
-            if (taskbar != IntPtr.Zero)
-                ShowWindow(taskbar, visible ? SW_SHOW : SW_HIDE);
-
-            IntPtr secondary = IntPtr.Zero;
-
-            while ((secondary = FindWindowEx(IntPtr.Zero, secondary, "Shell_SecondaryTrayWnd", null)) != IntPtr.Zero)
-            {
-                ShowWindow(secondary, visible ? SW_SHOW : SW_HIDE);
-            }
-        }
-
-        private void SetDesktopIconsVisibility(bool visible)
-        {
-            // If the user has the icons already disabled, ignore
-            if (userHasDesktopIconsVisible == false) { return; }
-
-            IntPtr desktopWnd;
-
-            IntPtr progman = FindWindow("Progman", null);
-            desktopWnd = FindWindowEx(progman, IntPtr.Zero, "SHELLDLL_DefView", null);
-
-            if (desktopWnd == IntPtr.Zero)
-            {
-                IntPtr workerw = IntPtr.Zero;
-
-                do
-                {
-                    workerw = FindWindowEx(IntPtr.Zero, workerw, "WorkerW", null);
-                    desktopWnd = FindWindowEx(workerw, IntPtr.Zero, "SHELLDLL_DefView", null);
-                }
-                while (workerw != IntPtr.Zero && desktopWnd == IntPtr.Zero);
-            }
-
-            if (desktopWnd != IntPtr.Zero)
-            {
-                // icon stuff
-                IntPtr listView = FindWindowEx(desktopWnd, IntPtr.Zero, "SysListView32", "FolderView");
-
-                if (listView != IntPtr.Zero)
-                {
-                    if (userHasDesktopIconsVisible == null)
-                        userHasDesktopIconsVisible = IsWindowVisible(listView);
-
-                    if (userHasDesktopIconsVisible == true)
-                    {
-                        ShowWindow(listView, visible ? SW_SHOWNA : SW_HIDE);
-                    }
-                }
-                    
-            }
-        }
-
-        private void ResetDesktopVisibility()
-        {
-            SetTaskbarVisibility(true);
-            SetDesktopIconsVisibility(true);
-        }
-
-        private void ResetWallpaper()
-        {
-            if (_changedWallpaper)
-            {
-                WallpaperController.ResetWallpaper();
-                _changedWallpaper = false;
-            }
-        }
         public void Dispose()
         {
             stopWindow();
-
-            if (Watcher.robloxPath != null)
-            {
-                var idsPath = Path.Combine(Watcher.robloxPath, "content\\bloxstrap");
-                if (Directory.Exists(idsPath))
-                    Directory.Delete(idsPath, true);
-            }
-
-            clearFileCache();
-
             GC.SuppressFinalize(this);
         }
 
-        private IntPtr FindWindow(string title = "Roblox")
+        private static IntPtr FindWindow(string title = "Roblox")
         {
             // In a try/catch block as getting a process that doesn't throws an exception for some reason
             try
@@ -858,22 +575,5 @@ namespace Bloxstrap.Integrations
 
         [DllImport("user32.dll")]
         private static extern bool UpdateWindow(IntPtr hWnd);
-
-        [DllImport("user32.dll", CharSet = CharSet.Auto)]
-        private static extern IntPtr FindWindow(string lpClassName, string? lpWindowName);
-
-        [DllImport("user32.dll", CharSet = CharSet.Auto)]
-        private static extern IntPtr FindWindowEx(
-            IntPtr parentHandle,
-            IntPtr childAfter,
-            string className,
-            string? windowTitle
-        );
-
-        [DllImport("user32.dll")]
-        private static extern bool ShowWindow(IntPtr hWnd, int nCmdShow);
-
-        [DllImport("user32.dll")]
-        private static extern bool IsWindowVisible(IntPtr hWnd);
     }
 }

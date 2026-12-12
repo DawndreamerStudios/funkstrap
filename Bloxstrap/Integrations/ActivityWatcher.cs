@@ -1,4 +1,4 @@
-namespace Bloxstrap.Integrations
+﻿namespace Bloxstrap.Integrations
 {
     public class ActivityWatcher : IDisposable
     {
@@ -33,7 +33,7 @@ namespace Bloxstrap.Integrations
         public event EventHandler? OnGameLeave;
         public event EventHandler? OnLogOpen;
         public event EventHandler? OnAppClose;
-        public event EventHandler<Message>? OnRPCMessage;
+        public event EventHandler<Message>? OnSDKMessage;
 
         public Watcher watcher = null!;
 
@@ -53,11 +53,54 @@ namespace Bloxstrap.Integrations
         public int windowLogDelay = 250;
         public int delay = 1000;
 
+        public bool isUniverseAllowed = false;
+        private long lastUniverseThatRequested = 0;
+
         public ActivityWatcher(Watcher watch, string? logFile = null)
         {
             watcher = watch;
-            if (!String.IsNullOrEmpty(logFile))
+            if (!string.IsNullOrEmpty(logFile))
                 LogLocation = logFile;
+
+            OnSDKMessage += (_, message) =>
+            {
+                const string LOG_IDENT = "ActivityWatcher::OnSDKMessage";
+                switch (message.Command)
+                {
+                    case "SetLaunchData": {
+                        string? data;
+
+                        try
+                        {
+                            data = message.Data.Deserialize<string>();
+                        }
+                        catch (Exception)
+                        {
+                            App.Logger.WriteLine(LOG_IDENT, "Failed to parse message! (JSON deserialization threw an exception)");
+                            return;
+                        }
+
+                        if (data is null)
+                        {
+                            App.Logger.WriteLine(LOG_IDENT, "Failed to parse message! (JSON deserialization returned null)");
+                            return;
+                        }
+
+                        if (data.Length > 200)
+                        {
+                            App.Logger.WriteLine(LOG_IDENT, "Data cannot be longer than 200 characters");
+                            return;
+                        }
+
+                        Data.RPCLaunchData = data;
+                        break;
+                    }
+                    case "RequestWindowPermission": {
+                        RequestPermissionForUniverse();
+                        break;
+                    }
+                }
+            };
         }
 
         public async void Start()
@@ -80,7 +123,7 @@ namespace Bloxstrap.Integrations
             
             FileInfo logFileInfo;
 
-            if (String.IsNullOrEmpty(LogLocation))
+            if (string.IsNullOrEmpty(LogLocation))
             {
                 string logDirectory = Path.Combine(Paths.LocalAppData, "Roblox\\logs");
 
@@ -284,6 +327,8 @@ namespace Bloxstrap.Integrations
                     InGame = true;
                     Data.TimeJoined = DateTime.Now;
 
+                    UpdateExposedData();
+
                     OnGameJoin?.Invoke(this, EventArgs.Empty);
                 }
             }
@@ -300,6 +345,8 @@ namespace Bloxstrap.Integrations
 
                     InGame = false;
                     Data = new();
+
+                    lastUniverseThatRequested = 0;
 
                     OnGameLeave?.Invoke(this, EventArgs.Empty);
                 }
@@ -359,37 +406,62 @@ namespace Bloxstrap.Integrations
                         return;
                     }
 
-                    if (message.Command == "SetLaunchData")
-                    {
-                        string? data;
-
-                        try
-                        {
-                            data = message.Data.Deserialize<string>();
-                        }
-                        catch (Exception)
-                        {
-                            App.Logger.WriteLine(LOG_IDENT, "Failed to parse message! (JSON deserialization threw an exception)");
-                            return;
-                        }
-
-                        if (data is null)
-                        {
-                            App.Logger.WriteLine(LOG_IDENT, "Failed to parse message! (JSON deserialization returned null)");
-                            return;
-                        }
-
-                        if (data.Length > 200)
-                        {
-                            App.Logger.WriteLine(LOG_IDENT, "Data cannot be longer than 200 characters");
-                            return;
-                        }
-
-                        Data.RPCLaunchData = data;
-                    }
-
-                    OnRPCMessage?.Invoke(this, message);
+                    OnSDKMessage?.Invoke(this, message);
                 }
+            }
+        }
+
+        public bool IsUniverseAllowed(long universeId = -1)
+        {
+            if (universeId == -1) { universeId = Data.UniverseId; }
+            return App.Settings.Prop.WindowAllowedUniverses.Contains(universeId);
+        }
+
+        public void UpdateExposedData() // so other universes dont see other places allowed perms (basically remove all pngs and then add the universe one)
+        {
+            if (Watcher.robloxPath == null) { return; }
+
+            var idsPath = Path.Combine(Watcher.robloxPath, Watcher.EXPOSED_DATA_DIR);
+            if (Directory.Exists(idsPath))
+            {
+                var directory = new DirectoryInfo(idsPath);
+                // clear
+                foreach (FileInfo file in directory.GetFiles()) if (file.Name != "enabled.png") file.Delete();
+            }
+            else { Directory.CreateDirectory(idsPath); }
+
+            var currentUniverse = Data.UniverseId;
+
+            isUniverseAllowed = App.Settings.Prop.WindowAllowAll || IsUniverseAllowed(currentUniverse);
+            if (!isUniverseAllowed) { return; }
+
+            // exposed data for current universe
+            System.Drawing.Bitmap bitmap = new System.Drawing.Bitmap(6, 1);
+            bitmap.SetPixel(0, 0, App.Settings.Prop.MoveWindowAllowed ? System.Drawing.Color.White : System.Drawing.Color.Transparent);
+            bitmap.SetPixel(1, 0, App.Settings.Prop.TitleControlAllowed ? System.Drawing.Color.White : System.Drawing.Color.Transparent);
+            bitmap.SetPixel(2, 0, App.Settings.Prop.WindowTransparencyAllowed ? System.Drawing.Color.White : System.Drawing.Color.Transparent);
+            bitmap.SetPixel(3, 0, App.Settings.Prop.CanGameChangeColor ? System.Drawing.Color.White : System.Drawing.Color.Transparent);
+            bitmap.SetPixel(4, 0, App.Settings.Prop.WallpaperControlEnabled ? System.Drawing.Color.White : System.Drawing.Color.Transparent);
+            bitmap.SetPixel(5, 0, App.Settings.Prop.DesktopControlEnabled ? System.Drawing.Color.White : System.Drawing.Color.Transparent);
+            
+            bitmap.Save(Path.Combine(idsPath, $"{currentUniverse}.png"), System.Drawing.Imaging.ImageFormat.Png);
+        }
+
+        public void RequestPermissionForUniverse(long universeId = -1)
+        {
+            if (universeId == -1) { universeId = Data.UniverseId; }
+            if (App.Settings.Prop.WindowAllowedUniverses.Contains(universeId)) { return; } // already has perms
+            if (App.Settings.Prop.WindowBlacklistedUniverses.Contains(universeId)) { return; } // already has been denied perms
+            if (lastUniverseThatRequested == universeId) { return; }
+            lastUniverseThatRequested = universeId;
+
+            var menuContainer = watcher._notifyIcon?._menuContainer;
+            if (menuContainer != null)
+            {
+                System.Windows.Application.Current.Dispatcher.Invoke(delegate
+                {
+                    menuContainer.ShowWindowPermissionWindow();
+                });
             }
         }
 

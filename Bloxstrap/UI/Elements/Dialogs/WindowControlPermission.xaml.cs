@@ -19,7 +19,7 @@ public partial class WindowControlPermission
     public WindowControlPermission(ActivityWatcher activityWatcher)
     {
         _activityWatcher = activityWatcher;
-        viewModel = new WindowControlPermissionViewModel(activityWatcher);
+        viewModel = new WindowControlPermissionViewModel(activityWatcher.Data.UniverseId);
 
         viewModel.RequestCloseEvent += (_, _) => Close();
 
@@ -35,10 +35,7 @@ public partial class WindowControlPermission
             WindowAllowedUniverses.Add(_activityWatcher.Data.UniverseId);
             App.Settings.Save();
 
-            if (_activityWatcher.watcher.WindowController != null)
-            {
-                _activityWatcher.watcher.WindowController.updateExposedPerms();
-            }
+            _activityWatcher.UpdateExposedData();
         }
         Close();
     }

@@ -269,9 +269,6 @@ Kattintson további információért</value>
   <data name="ContextMenu.ServerInformation.Type" xml:space="preserve">
     <value>Típus</value>
   </data>
-  <data name="Dialog.AddFastFlag.Title" xml:space="preserve">
-    <value>Fast Flag hozzáadása</value>
-  </data>
   <data name="Dialog.Connectivity.MoreInfo" xml:space="preserve">
     <value>További információ:</value>
   </data>
@@ -488,87 +485,6 @@ Szeretné frissíteni a jelenleg telepített verzióját?</value>
   <data name="Menu.Behaviour.Title" xml:space="preserve">
     <value>Indító</value>
   </data>
-  <data name="Menu.FastFlagEditor.AddNew" xml:space="preserve">
-    <value>Új hozzáadása</value>
-  </data>
-  <data name="Menu.FastFlagEditor.AlreadyExists" xml:space="preserve">
-    <value>Erre a flag névre már létezik bejegyzés.</value>
-  </data>
-  <data name="Menu.FastFlagEditor.Back" xml:space="preserve">
-    <value>Vissza</value>
-  </data>
-  <data name="Menu.FastFlagEditor.BannerText" xml:space="preserve">
-    <value>Ennek helytelen használata instabilitáshoz vagy váratlan dolgok bekövetkezéséhez vezethet.</value>
-    <comment>The element that this string is rendered in *cannot be wrapped* and may be truncated when displayed if too long. If so, try and paraphrase a shortened version.</comment>
-  </data>
-  <data name="Menu.FastFlagEditor.BannerTitle" xml:space="preserve">
-    <value>Óvatosan használja.</value>
-  </data>
-  <data name="Menu.FastFlagEditor.ConflictingImport" xml:space="preserve">
-    <value>Az importálni kívánt flag-ek némelyikének már vannak beállított értékei. Szeretné felülírni a jelenlegi értékeiket az importálás során meghatározottakkal?
-
-{0} ellentmondásos flag definíció van:
-{1}</value>
-    <comment>{0} is a number, {1} is a comma-separated list</comment>
-  </data>
-  <data name="Menu.FastFlagEditor.DeleteSelected" xml:space="preserve">
-    <value>Kijelölt(ek) törlése</value>
-  </data>
-  <data name="Menu.FastFlagEditor.Description" xml:space="preserve">
-    <value>Kezelje a saját Fast Flag-jeit. a szerkesztéshez dupla kattintson egy oszlopot.</value>
-  </data>
-  <data name="Menu.FastFlagEditor.ExportJson" xml:space="preserve">
-    <value>JSON exportálása</value>
-  </data>
-  <data name="Menu.FastFlagEditor.InvalidCharacter" xml:space="preserve">
-    <value>A(z) '{0}' nem érvényes, mivel a nevek csak betűt, számot és aláhúzásokat tartalmazhatnak</value>
-  </data>
-  <data name="Menu.FastFlagEditor.InvalidJSON" xml:space="preserve">
-    <value>A JSON amit beillesztett nem érvényes. Nézze át még egyszer és próbálja újra.
-
-További információ:
-{0}</value>
-    <comment>{0} is an exception message</comment>
-  </data>
-  <data name="Menu.FastFlagEditor.InvalidPrefix" xml:space="preserve">
-    <value>A(z) '{0}' nem érvényes, mivel a nevek csak FFlag, DFInt, stb-vel kezdődhetnek</value>
-  </data>
-  <data name="Menu.FastFlagEditor.JsonCopiedToClipboard" xml:space="preserve">
-    <value>Kimásolva a vágólapra.</value>
-  </data>
-  <data name="Menu.FastFlagEditor.LargeConfig" xml:space="preserve">
-    <value>Úgy tűnik, hogy egy nagyon nagy beállítást importálsz. Csak olyan beállítást importáljon, amit ön teljesen tudja, hogy mit csinál. NE importáljon be vakon az olyan beállításokat, amit mások készítettek. Ha továbblép, nagy eséllyel instabilitással és váratlan változásokkal fog szembesülni.
-
-Biztosan folytatja?</value>
-  </data>
-  <data name="Menu.FastFlagEditor.Search" xml:space="preserve">
-    <value>Keresés</value>
-  </data>
-  <data name="Menu.FastFlagEditor.ShowPresetFlags" xml:space="preserve">
-    <value>Előre beállított flag-ek mutatása</value>
-  </data>
-  <data name="Menu.FastFlagEditor.Title" xml:space="preserve">
-    <value>Fast Flag Szerkesztő</value>
-  </data>
-  <data name="Menu.FastFlags.Description" xml:space="preserve">
-    <value>Vezérelheti a Roblox motor egyes paramétereinek és funkcióinak konfigurálását.</value>
-  </data>
-  <data name="Menu.FastFlags.Editor.Description" xml:space="preserve">
-    <value>Kezelje a saját Fast Flag-jeit. Óvatosan használd.</value>
-    <comment>Title is Menu.FastFlagEditor.Title</comment>
-  </data>
-  <data name="Menu.FastFlags.Presets.D3DExclusiveFullscreenInfo" xml:space="preserve">
-    <value>A Direct3D [kizárólagos teljes képernyő]({0}) az Alt+Enter billentyűkombináció használatával alapértelmezés szerint engedélyezve van.</value>
-  </data>
-  <data name="Menu.FastFlags.Presets.FixDisplayScaling.Description" xml:space="preserve">
-    <value>A Roblox csökkenti a renderelési minőséget attól függően, hogy a kijelző hogyan van méretezve a Windows-ban.</value>
-  </data>
-  <data name="Menu.FastFlags.Presets.FixDisplayScaling.Title" xml:space="preserve">
-    <value>A megjelenítés minőségének megőrzése a kijelző méretezésével</value>
-  </data>
-  <data name="Menu.FastFlags.Title" xml:space="preserve">
-    <value>Motor beállítások</value>
-  </data>
   <data name="Menu.FontFiles" xml:space="preserve">
     <value>Betűtípus fájlok</value>
   </data>
@@ -666,58 +582,6 @@ A 'Nem' választása figyelmen kívül hagyja ezt a figyelmeztetést, és folyta
   <data name="Menu.Integrations.Title" xml:space="preserve">
     <value>Integrációk</value>
   </data>
-  <data name="Menu.Mods.Description" xml:space="preserve">
-    <value>Kezelje és alkalmazza a Roblox játékkliens fájlmodokat.</value>
-  </data>
-  <data name="Menu.Mods.Help.Description" xml:space="preserve">
-    <value>Lásd a modok kezelésével és létrehozásával kapcsolatos információkat.</value>
-    <comment>Title is Common.Help</comment>
-  </data>
-  <data name="Menu.Mods.Misc.CustomFont.Choose" xml:space="preserve">
-    <value>Betűtípus kiválasztása...</value>
-  </data>
-  <data name="Menu.Mods.Misc.CustomFont.Invalid" xml:space="preserve">
-    <value>A kiválasztott fájl nem tűnik érvényes betűtípusfájlnak.</value>
-  </data>
-  <data name="Menu.Mods.Misc.CustomFont.Remove" xml:space="preserve">
-    <value>Alkalmazott betűtípus eltávolítása</value>
-  </data>
-  <data name="Menu.Mods.Misc.CustomFont.Title" xml:space="preserve">
-    <value>Saját betűtípus használata</value>
-  </data>
-  <data name="Menu.Mods.OpenModsFolder.Description" xml:space="preserve">
-    <value>Egyéni Roblox modok kezelése itt.</value>
-  </data>
-  <data name="Menu.Mods.OpenModsFolder.Title" xml:space="preserve">
-    <value>Mods mappa megnyitása</value>
-  </data>
-  <data name="Menu.Mods.Presets.EmojiType.Description" xml:space="preserve">
-    <value>Válassza ki, hogy milyen típusú emojit használjon a Roblox.</value>
-  </data>
-  <data name="Menu.Mods.Presets.EmojiType.Title" xml:space="preserve">
-    <value>Előnyben részesített emoji típus</value>
-  </data>
-  <data name="Menu.Mods.Presets.MouseCursor.Description" xml:space="preserve">
-    <value>Válassz két klasszikus Roblox kurzorstílus használata közül.</value>
-  </data>
-  <data name="Menu.Mods.Presets.MouseCursor.Title" xml:space="preserve">
-    <value>Egér kurzor</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldAvatarEditor.Description" xml:space="preserve">
-    <value>A régi avatár szerkesztő háttér visszahozása, amelyet a Roblox alkalmazásban használtak 2020 előtt.</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldAvatarEditor.Title" xml:space="preserve">
-    <value>Régi avatár szerkesztő háttér használata</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldCharacterSounds.Description" xml:space="preserve">
-    <value>Egy kísérlet arra, hogy nagyjából visszahozzuk a 2014 előtt használt karakterhangokat.</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldCharacterSounds.Title" xml:space="preserve">
-    <value>Régi karakterhangok visszahozása</value>
-  </data>
-  <data name="Menu.Mods.Title" xml:space="preserve">
-    <value>Modok</value>
-  </data>
   <data name="Menu.MoreInfo" xml:space="preserve">
     <value>Kattintson ide további információkért erről a lehetőségről.</value>
   </data>
@@ -745,33 +609,6 @@ A 'Nem' választása figyelmen kívül hagyja ezt a figyelmeztetést, és folyta
   <data name="Menu.Appearance.Language.Description" xml:space="preserve">
     <value>Egy újraindítás szükséges a módosítások érvénybe léptetéséhez.</value>
   </data>
-  <data name="Menu.FastFlags.Presets.Categories.Rendering" xml:space="preserve">
-    <value>Renderelés és Grafika</value>
-  </data>
-  <data name="Menu.FastFlags.ManagerEnabled.Title" xml:space="preserve">
-    <value>Fast Flag kezelés engedélyezése a Corestrap-nek</value>
-  </data>
-  <data name="Menu.FastFlags.ManagerEnabled.Description" xml:space="preserve">
-    <value>Ha ezt kikapcsolja, bármi, amit itt beállít, nem fog a Roblox-ra hatni.</value>
-  </data>
-  <data name="Menu.FastFlags.Presets.MSAA.Title" xml:space="preserve">
-    <value>Élsimítás minőség (MSAA)</value>
-  </data>
-  <data name="Menu.FastFlags.Presets.TextureQuality.Title" xml:space="preserve">
-    <value>Textúra minősége</value>
-  </data>
-  <data name="Enums.FlagPresets.TextureQuality.Level0" xml:space="preserve">
-    <value>0. szint (Legalacsonyabb)</value>
-  </data>
-  <data name="Enums.FlagPresets.TextureQuality.Level1" xml:space="preserve">
-    <value>1. szint</value>
-  </data>
-  <data name="Enums.FlagPresets.TextureQuality.Level2" xml:space="preserve">
-    <value>2. szint</value>
-  </data>
-  <data name="Enums.FlagPresets.TextureQuality.Level3" xml:space="preserve">
-    <value>3. szint (Legmagasabb)</value>
-  </data>
   <data name="Dialog.Connectivity.UnableToDownload" xml:space="preserve">
     <value>A Corestrap nem tudja letölteni a Roblox-ot</value>
   </data>
@@ -786,10 +623,6 @@ A 'Nem' választása figyelmen kívül hagyja ezt a figyelmeztetést, és folyta
     <value>JSON fájlok</value>
     <comment>Shown in the open file dialog, where the file type selection dropdown is, e.g. "JSON files (*.json)"</comment>
   </data>
-  <data name="Menu.FastFlagEditor.InvalidBoolValue" xml:space="preserve">
-    <value>A(z) '{0}' nem érvényes, mivel az érték csak hamis (False) vagy igaz (True) lehet</value>
-    <comment>Do not translate 'True' and 'False', those must stay in English</comment>
-  </data>
   <data name="Logger.NoWriteMode" xml:space="preserve">
     <value>Ehhez az indításhoz nem fog naplófájl íródni, mert a Corestrap nem tud írni a '{0}' mappába</value>
   </data>
@@ -801,9 +634,6 @@ A 'Nem' választása figyelmen kívül hagyja ezt a figyelmeztetést, és folyta
   </data>
   <data name="Common.SystemDefault" xml:space="preserve">
     <value>Rendszer alapértelmezett</value>
-  </data>
-  <data name="Menu.FastFlagEditor.InvalidPlaceFilter" xml:space="preserve">
-    <value>A '{0}' sor érvénytelen, mivel a place filter nem megfelelően van formázva.</value>
   </data>
   <data name="Installer.Title" xml:space="preserve">
     <value>Corestrap telepítő</value>
@@ -919,10 +749,7 @@ Mit szeretnél tenni?</value>
   <data name="ContextMenu.ServerInformation.Notification.Title.Reserved" xml:space="preserve">
     <value>Csatlakozás zárt szerverhez</value>
   </data>
-  <data name="Menu.Mods.Presets.EmojiType.Error" xml:space="preserve">
-    <value>Az emoji mod jelenleg nem alkalmazható.</value>
-  </data>
-  <data name="Dialog.AlreadyRunning.Installer" xml:space="preserve">
+    <data name="Dialog.AlreadyRunning.Installer" xml:space="preserve">
     <value>Kérjük, várjon a telepítés befejezéséig.</value>
   </data>
   <data name="Dialog.AlreadyRunning.Uninstaller" xml:space="preserve">
@@ -967,9 +794,6 @@ Itt minden személyt a teljes felajánlásuk alapján rangsorolunk.</value>
   <data name="JsonManager.SettingsLoadFailed" xml:space="preserve">
     <value>A beállítások nem tölthetők be. Az alapértelmezett konfigurációra lettek visszaállítva.</value>
   </data>
-  <data name="JsonManager.FastFlagsLoadFailed" xml:space="preserve">
-    <value>A Fast Flageket nem lehetett betölteni. Az alapértelmezett konfigurációra lettek visszaállítva.</value>
-  </data>
   <data name="ContextMenu.GameHistory.Title" xml:space="preserve">
     <value>Játék előzmények</value>
   </data>
@@ -1001,12 +825,6 @@ Kérjük, manuálisan törölje a Corestrap.exe fájlt a telepítési helyről, 
   </data>
   <data name="Common.NotAvailable" xml:space="preserve">
     <value>Nem elérhető</value>
-  </data>
-  <data name="Menu.Mods.Misc.CompatibilitySettings.Title" xml:space="preserve">
-    <value>Kompatibilitás beállítások kezelése</value>
-  </data>
-  <data name="Menu.Mods.Misc.CompatibilitySettings.Description" xml:space="preserve">
-    <value>Az alkalmazás paramétereinek konfigurálása, például a DPI-skálázási viselkedés és a [teljes képernyős optimalizálás]({0}).</value>
   </data>
   <data name="Common.RobloxNotInstalled" xml:space="preserve">
     <value>A Roblox még nem lett telepítve. Kérjük, legalább egyszer indítsa el a Robloxot a Corestrap segítségével, mielőtt megpróbálná használni ezt az opciót.</value>
@@ -1049,9 +867,6 @@ Kérjük, manuálisan törölje a Corestrap.exe fájlt a telepítési helyről, 
   </data>
   <data name="Common.Analytics" xml:space="preserve">
     <value>Analitika</value>
-  </data>
-  <data name="Menu.FastFlags.Reset.Title" xml:space="preserve">
-    <value>Minden visszaállítása alapértelmezettbe</value>
   </data>
   <data name="Dialog.Exception.Report" xml:space="preserve">
     <value>Bejelentés</value>
@@ -1338,34 +1153,10 @@ Alapértelmezés szerint {1}.</value>
   <data name="Bootstrapper.Status.ShuttingDown" xml:space="preserve">
     <value>{product} leállítása</value>
   </data>
-  <data name="Menu.FastFlagEditor.AllowlistInformation" xml:space="preserve">
-    <value>A [Fast Flag engedélyezési lista frissítés]({0}) miatt a legtöbb saját Fast Flag nem lesz hatással a Roblox-ra.</value>
-  </data>
   <data name="LaunchMenu.LaunchRoblox" xml:space="preserve">
     <value>Roblox elindítása</value>
   </data>
   <data name="LaunchMenu.LaunchRobloxStudio" xml:space="preserve">
     <value>Roblox Studio elindítása</value>
-  </data>
-  <data name="Enums.FlagPresets.InGameMenuVersion.V1" xml:space="preserve">
-    <value>2015 (1. verzió)</value>
-  </data>
-  <data name="Enums.FlagPresets.InGameMenuVersion.V2" xml:space="preserve">
-    <value>2020 (2. verzió)</value>
-  </data>
-  <data name="Enums.FlagPresets.InGameMenuVersion.V4" xml:space="preserve">
-    <value>2023 (4. verzió)</value>
-  </data>
-  <data name="Enums.FlagPresets.RenderingMode.D3D10" xml:space="preserve">
-    <value>Direct3D 10</value>
-  </data>
-  <data name="Enums.FlagPresets.RenderingMode.D3D11" xml:space="preserve">
-    <value>Direct3D 11</value>
-  </data>
-  <data name="Menu.FastFlags.Presets.RenderingMode.Title" xml:space="preserve">
-    <value>Renderelési mód</value>
-  </data>
-  <data name="Enums.FlagPresets.InGameMenuVersion.V4Chrome" xml:space="preserve">
-    <value>2023 (4. verzió + új felület)</value>
   </data>
 </root>

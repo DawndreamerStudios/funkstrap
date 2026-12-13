@@ -269,9 +269,6 @@ Klicka för mer information</value>
   <data name="ContextMenu.ServerInformation.Type" xml:space="preserve">
     <value>Typ</value>
   </data>
-  <data name="Dialog.AddFastFlag.Title" xml:space="preserve">
-    <value>Lägg till Fast Flag</value>
-  </data>
   <data name="Dialog.Connectivity.MoreInfo" xml:space="preserve">
     <value>Mer information:</value>
   </data>
@@ -496,87 +493,6 @@ Vill du uppdatera din nuvarande installerade version?</value>
   <data name="Menu.Behaviour.Title" xml:space="preserve">
     <value>Startprogram</value>
   </data>
-  <data name="Menu.FastFlagEditor.AddNew" xml:space="preserve">
-    <value>Lägg till ny</value>
-  </data>
-  <data name="Menu.FastFlagEditor.AlreadyExists" xml:space="preserve">
-    <value>Den här flaggan har redan lagts till.</value>
-  </data>
-  <data name="Menu.FastFlagEditor.Back" xml:space="preserve">
-    <value>Tillbaka</value>
-  </data>
-  <data name="Menu.FastFlagEditor.BannerText" xml:space="preserve">
-    <value>Missbruk av detta kan leda till instabilitet eller att oväntade saker händer.</value>
-    <comment>The element that this string is rendered in *cannot be wrapped* and may be truncated when displayed if too long. If so, try and paraphrase a shortened version.</comment>
-  </data>
-  <data name="Menu.FastFlagEditor.BannerTitle" xml:space="preserve">
-    <value>Använd försiktigt.</value>
-  </data>
-  <data name="Menu.FastFlagEditor.ConflictingImport" xml:space="preserve">
-    <value>Vissa av flaggorna du försöker importera har redan inställda värden. Vill du skriva över deras nuvarande värden med de du importerar?
-
-Det finns {0} motstridiga flaggor:
-{1}</value>
-    <comment>{0} is a number, {1} is a comma-separated list</comment>
-  </data>
-  <data name="Menu.FastFlagEditor.DeleteSelected" xml:space="preserve">
-    <value>Radera valda</value>
-  </data>
-  <data name="Menu.FastFlagEditor.Description" xml:space="preserve">
-    <value>Hantera dina egna Fast Flags. Dubbelklicka på en kolumn för att redigera den.</value>
-  </data>
-  <data name="Menu.FastFlagEditor.ExportJson" xml:space="preserve">
-    <value>Exportera JSON</value>
-  </data>
-  <data name="Menu.FastFlagEditor.InvalidCharacter" xml:space="preserve">
-    <value>Flaggan '{0}' är inte giltig eftersom namnet endast kan innehålla bokstäver, siffror och understreck</value>
-  </data>
-  <data name="Menu.FastFlagEditor.InvalidJSON" xml:space="preserve">
-    <value>Den JSON du har skrivit in verkar inte vara giltig. Dubbelkolla den och försök igen.
-
-Mer information:
-{0}</value>
-    <comment>{0} is an exception message</comment>
-  </data>
-  <data name="Menu.FastFlagEditor.InvalidPrefix" xml:space="preserve">
-    <value>Flaggan '{0}' är inte giltig eftersom namnet måste börja med FFlag, DFInt, o.s.v.</value>
-  </data>
-  <data name="Menu.FastFlagEditor.JsonCopiedToClipboard" xml:space="preserve">
-    <value>Kopierat till urklipp.</value>
-  </data>
-  <data name="Menu.FastFlagEditor.LargeConfig" xml:space="preserve">
-    <value>Du verkar importera en mycket stor konfiguration. Du bör bara importera konfigurationer som du helt förstår. Klistra INTE blint in konfigurationer gjorda av andra människor. Om du fortsätter kommer du med stor sannolikhet att få stabilitetsproblem och stöta på oväntade förändringar.
-
-Är du säker på att du vill fortsätta?</value>
-  </data>
-  <data name="Menu.FastFlagEditor.Search" xml:space="preserve">
-    <value>Sök</value>
-  </data>
-  <data name="Menu.FastFlagEditor.ShowPresetFlags" xml:space="preserve">
-    <value>Visa förinställningsflaggor</value>
-  </data>
-  <data name="Menu.FastFlagEditor.Title" xml:space="preserve">
-    <value>Fast flag-redigerare</value>
-  </data>
-  <data name="Menu.FastFlags.Description" xml:space="preserve">
-    <value>Ändra hur vissa specifika Roblox parametrar och funktioner är konfigurerade.</value>
-  </data>
-  <data name="Menu.FastFlags.Editor.Description" xml:space="preserve">
-    <value>Hantera dina egna Fast Flags. Använd försiktigt.</value>
-    <comment>Title is Menu.FastFlagEditor.Title</comment>
-  </data>
-  <data name="Menu.FastFlags.Presets.D3DExclusiveFullscreenInfo" xml:space="preserve">
-    <value>Direct3D [exklusiv helskärm]({0}) med Alt+Enter är igång som standard.</value>
-  </data>
-  <data name="Menu.FastFlags.Presets.FixDisplayScaling.Description" xml:space="preserve">
-    <value>Roblox sänker din renderingskvalitet beroende på hur din skärm är skalad i Windows.</value>
-  </data>
-  <data name="Menu.FastFlags.Presets.FixDisplayScaling.Title" xml:space="preserve">
-    <value>Behåll renderingskvalitet med skärmskalning</value>
-  </data>
-  <data name="Menu.FastFlags.Title" xml:space="preserve">
-    <value>Motorinställningar</value>
-  </data>
   <data name="Menu.FontFiles" xml:space="preserve">
     <value>Typsnittsfiler</value>
   </data>
@@ -674,58 +590,6 @@ Om du väljer "Nej" ignoreras denna varning och installationen fortsätter.</val
   <data name="Menu.Integrations.Title" xml:space="preserve">
     <value>Integrationer</value>
   </data>
-  <data name="Menu.Mods.Description" xml:space="preserve">
-    <value>Hantera och tillämpa filmodifieringar på Roblox-spelklienten.</value>
-  </data>
-  <data name="Menu.Mods.Help.Description" xml:space="preserve">
-    <value>Visa information om att hantera och skapa moddar.</value>
-    <comment>Title is Common.Help</comment>
-  </data>
-  <data name="Menu.Mods.Misc.CustomFont.Choose" xml:space="preserve">
-    <value>Välj typsnitt...</value>
-  </data>
-  <data name="Menu.Mods.Misc.CustomFont.Invalid" xml:space="preserve">
-    <value>Den fil du har valt verkar inte vara en giltig typsnittsfil.</value>
-  </data>
-  <data name="Menu.Mods.Misc.CustomFont.Remove" xml:space="preserve">
-    <value>Ta bort applicerat typsnitt</value>
-  </data>
-  <data name="Menu.Mods.Misc.CustomFont.Title" xml:space="preserve">
-    <value>Använd eget typsnitt</value>
-  </data>
-  <data name="Menu.Mods.OpenModsFolder.Description" xml:space="preserve">
-    <value>Hantera egna Roblox-moddar här.</value>
-  </data>
-  <data name="Menu.Mods.OpenModsFolder.Title" xml:space="preserve">
-    <value>Öppna Moddmappen</value>
-  </data>
-  <data name="Menu.Mods.Presets.EmojiType.Description" xml:space="preserve">
-    <value>Bestäm vilken typ av emoji som Roblox ska använda.</value>
-  </data>
-  <data name="Menu.Mods.Presets.EmojiType.Title" xml:space="preserve">
-    <value>Föredragen emoji-typ</value>
-  </data>
-  <data name="Menu.Mods.Presets.MouseCursor.Description" xml:space="preserve">
-    <value>Välj mellan att använda två klassiska Roblox-markörstilar.</value>
-  </data>
-  <data name="Menu.Mods.Presets.MouseCursor.Title" xml:space="preserve">
-    <value>Muspekare</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldAvatarEditor.Description" xml:space="preserve">
-    <value>Få tillbaka den gamla avatarredigeringsbakgrunden som användes i Roblox-appen före 2020.</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldAvatarEditor.Title" xml:space="preserve">
-    <value>Använd den gamla bakgrunden för avatarredigeraren</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldCharacterSounds.Description" xml:space="preserve">
-    <value>Ett försök att i stort sett återskapa de karaktärsljud som användes före 2014.</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldCharacterSounds.Title" xml:space="preserve">
-    <value>Emulera gamla karaktärsljud</value>
-  </data>
-  <data name="Menu.Mods.Title" xml:space="preserve">
-    <value>Moddar</value>
-  </data>
   <data name="Menu.MoreInfo" xml:space="preserve">
     <value>Klicka för mer information om detta alternativ.</value>
   </data>
@@ -753,33 +617,6 @@ Om du väljer "Nej" ignoreras denna varning och installationen fortsätter.</val
   <data name="Menu.Appearance.Language.Description" xml:space="preserve">
     <value>En omstart krävs för att dina ändringar ska träda i kraft.</value>
   </data>
-  <data name="Menu.FastFlags.Presets.Categories.Rendering" xml:space="preserve">
-    <value>Rendering och Grafik</value>
-  </data>
-  <data name="Menu.FastFlags.ManagerEnabled.Title" xml:space="preserve">
-    <value>Tillåt Corestrap att hantera Fast Flags</value>
-  </data>
-  <data name="Menu.FastFlags.ManagerEnabled.Description" xml:space="preserve">
-    <value>Om du inaktiverar detta förhindras att allt som konfigureras här appliceras på Roblox.</value>
-  </data>
-  <data name="Menu.FastFlags.Presets.MSAA.Title" xml:space="preserve">
-    <value>Anti-aliasing-kvalitet (MSAA)</value>
-  </data>
-  <data name="Menu.FastFlags.Presets.TextureQuality.Title" xml:space="preserve">
-    <value>Texturkvalitet</value>
-  </data>
-  <data name="Enums.FlagPresets.TextureQuality.Level0" xml:space="preserve">
-    <value>Nivå 0 (Lägsta)</value>
-  </data>
-  <data name="Enums.FlagPresets.TextureQuality.Level1" xml:space="preserve">
-    <value>Nivå 1</value>
-  </data>
-  <data name="Enums.FlagPresets.TextureQuality.Level2" xml:space="preserve">
-    <value>Nivå 2</value>
-  </data>
-  <data name="Enums.FlagPresets.TextureQuality.Level3" xml:space="preserve">
-    <value>Nivå 3 (Högsta)</value>
-  </data>
   <data name="Dialog.Connectivity.UnableToDownload" xml:space="preserve">
     <value>Corestrap kan inte ladda ner Roblox</value>
   </data>
@@ -794,13 +631,6 @@ Om du väljer "Nej" ignoreras denna varning och installationen fortsätter.</val
     <value>JSON-filer</value>
     <comment>Shown in the open file dialog, where the file type selection dropdown is, e.g. "JSON files (*.json)"</comment>
   </data>
-  <data name="Menu.FastFlagEditor.InvalidBoolValue" xml:space="preserve">
-    <value>Flaggan '{0}' är inte giltig eftersom värdet måste vara en boolesk ('True' eller 'False')</value>
-    <comment>Do not translate 'True' and 'False', those must stay in English</comment>
-  </data>
-  <data name="Menu.FastFlagEditor.InvalidNumberValue" xml:space="preserve">
-    <value>Flaggan '{0}' är inte giltig eftersom värdet måste vara ett heltal</value>
-  </data>
   <data name="Logger.NoWriteMode" xml:space="preserve">
     <value>Ingen loggfil skapas för denna starten eftersom Corestrap inte kan skriva till mappen på '{0}'</value>
   </data>
@@ -812,9 +642,6 @@ Om du väljer "Nej" ignoreras denna varning och installationen fortsätter.</val
   </data>
   <data name="Common.SystemDefault" xml:space="preserve">
     <value>Systemstandard</value>
-  </data>
-  <data name="Menu.FastFlagEditor.InvalidPlaceFilter" xml:space="preserve">
-    <value>Flaggan '{0}' är inte giltig eftersom platsfiltret inte är formaterat korrekt.</value>
   </data>
   <data name="Installer.Title" xml:space="preserve">
     <value>Corestrap-installationsguiden</value>
@@ -943,10 +770,7 @@ Om det inte är fallet, vänligen rapportera detta fel till de ansvariga för de
   <data name="ContextMenu.ServerInformation.Notification.Title.Reserved" xml:space="preserve">
     <value>Ansluten till reserverad server</value>
   </data>
-  <data name="Menu.Mods.Presets.EmojiType.Error" xml:space="preserve">
-    <value>Emoji-moddet kan inte tillämpas just nu.</value>
-  </data>
-  <data name="Dialog.AlreadyRunning.Installer" xml:space="preserve">
+    <data name="Dialog.AlreadyRunning.Installer" xml:space="preserve">
     <value>Vänligen vänta tills installationen är slutförd.</value>
   </data>
   <data name="Dialog.AlreadyRunning.Uninstaller" xml:space="preserve">
@@ -991,9 +815,6 @@ Varje person här ordnas efter hur mycket de har donerat.</value>
   <data name="JsonManager.SettingsLoadFailed" xml:space="preserve">
     <value>Dina inställningar kunde inte laddas. De har återställts till standardkonfigurationen.</value>
   </data>
-  <data name="JsonManager.FastFlagsLoadFailed" xml:space="preserve">
-    <value>Dina Fast Flags kunde inte laddas. De har återställts till standardkonfigurationen.</value>
-  </data>
   <data name="ContextMenu.GameHistory.Title" xml:space="preserve">
     <value>Spelhistorik</value>
   </data>
@@ -1025,12 +846,6 @@ Ta manuellt bort Corestrap.exe från installationsplatsen eller försök starta 
   </data>
   <data name="Common.NotAvailable" xml:space="preserve">
     <value>Inte tillgänglig</value>
-  </data>
-  <data name="Menu.Mods.Misc.CompatibilitySettings.Title" xml:space="preserve">
-    <value>Hantera kompatibilitetsinställningar</value>
-  </data>
-  <data name="Menu.Mods.Misc.CompatibilitySettings.Description" xml:space="preserve">
-    <value>Konfigurera applikationsparametrar som DPI-skalning och [helskärmsoptimeringar]({0}).</value>
   </data>
   <data name="Common.RobloxNotInstalled" xml:space="preserve">
     <value>Roblox har ännu inte installerats. Starta Roblox med Corestrap minst en gång innan du försöker använda det här alternativet.</value>
@@ -1073,9 +888,6 @@ Ta manuellt bort Corestrap.exe från installationsplatsen eller försök starta 
   </data>
   <data name="Common.Analytics" xml:space="preserve">
     <value>Telemetri</value>
-  </data>
-  <data name="Menu.FastFlags.Reset.Title" xml:space="preserve">
-    <value>Återställ allt till standard</value>
   </data>
   <data name="Dialog.Exception.Report" xml:space="preserve">
     <value>Gör en rapport</value>
@@ -1365,34 +1177,10 @@ Använder {1} istället.</value>
   <data name="LaunchMenu.RobloxCommunity" xml:space="preserve">
     <value>Roblox-communityn</value>
   </data>
-  <data name="Menu.FastFlagEditor.AllowlistInformation" xml:space="preserve">
-    <value>Eftersom [Roblox har begränsat vilka Fast Flags som kan användas]({0}) kommer de flesta egna flaggorna inte ha någon påverkan på Roblox-klienten.</value>
-  </data>
   <data name="LaunchMenu.LaunchRoblox" xml:space="preserve">
     <value>Starta Roblox</value>
   </data>
   <data name="LaunchMenu.LaunchRobloxStudio" xml:space="preserve">
     <value>Starta Roblox Studio</value>
-  </data>
-  <data name="Enums.FlagPresets.InGameMenuVersion.V1" xml:space="preserve">
-    <value>2015 (V1)</value>
-  </data>
-  <data name="Enums.FlagPresets.InGameMenuVersion.V2" xml:space="preserve">
-    <value>2020 (V2)</value>
-  </data>
-  <data name="Enums.FlagPresets.InGameMenuVersion.V4" xml:space="preserve">
-    <value>2023 (V4)</value>
-  </data>
-  <data name="Enums.FlagPresets.RenderingMode.D3D10" xml:space="preserve">
-    <value>Direct3D 10</value>
-  </data>
-  <data name="Enums.FlagPresets.RenderingMode.D3D11" xml:space="preserve">
-    <value>Direct3D 11</value>
-  </data>
-  <data name="Menu.FastFlags.Presets.RenderingMode.Title" xml:space="preserve">
-    <value>Renderingsläge</value>
-  </data>
-  <data name="Enums.FlagPresets.InGameMenuVersion.V4Chrome" xml:space="preserve">
-    <value>2023 (V4 + Ny UI)</value>
   </data>
 </root>

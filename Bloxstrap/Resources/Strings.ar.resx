@@ -269,9 +269,6 @@
   <data name="ContextMenu.ServerInformation.Type" xml:space="preserve">
     <value>نوع</value>
   </data>
-  <data name="Dialog.AddFastFlag.Title" xml:space="preserve">
-    <value>أضف FastFlag</value>
-  </data>
   <data name="Dialog.Connectivity.MoreInfo" xml:space="preserve">
     <value>المزيد من المعلومات:</value>
   </data>
@@ -496,85 +493,6 @@
   <data name="Menu.Behaviour.Title" xml:space="preserve">
     <value>أداة تمهيد</value>
   </data>
-  <data name="Menu.FastFlagEditor.AddNew" xml:space="preserve">
-    <value>إضافة جديد</value>
-  </data>
-  <data name="Menu.FastFlagEditor.AlreadyExists" xml:space="preserve">
-    <value>يوجد فعلًا إدخال لإسم Flag هذا.</value>
-  </data>
-  <data name="Menu.FastFlagEditor.Back" xml:space="preserve">
-    <value>رجوع</value>
-  </data>
-  <data name="Menu.FastFlagEditor.BannerText" xml:space="preserve">
-    <value>يمكن أن يؤدي إساءة استخدام هذا إلى عدم الاستقرار أو حدوث أشياء غير متوقعة.</value>
-    <comment>The element that this string is rendered in *cannot be wrapped* and may be truncated when displayed if too long. If so, try and paraphrase a shortened version.</comment>
-  </data>
-  <data name="Menu.FastFlagEditor.BannerTitle" xml:space="preserve">
-    <value>استخدم بحذر.</value>
-  </data>
-  <data name="Menu.FastFlagEditor.ConflictingImport" xml:space="preserve">
-    <value>بعض العلامات (Flag) التي تحاول استيرادها لها قيم محددة بالفعل. هل ترغب في استبدال قيمها الحالية بالقيم المحددة في الاستيراد؟
-
-هناك {0} تعريفات متعارضة للعلامة:
-{1}</value>
-    <comment>{0} is a number, {1} is a comma-separated list</comment>
-  </data>
-  <data name="Menu.FastFlagEditor.DeleteSelected" xml:space="preserve">
-    <value>حذف المحدد</value>
-  </data>
-  <data name="Menu.FastFlagEditor.Description" xml:space="preserve">
-    <value>إدارة FastFlags الخاصة بك. انقر نقرًا مزدوجًا فوق عمود لتحريره.</value>
-  </data>
-  <data name="Menu.FastFlagEditor.ExportJson" xml:space="preserve">
-    <value>إصدار JSON</value>
-  </data>
-  <data name="Menu.FastFlagEditor.InvalidCharacter" xml:space="preserve">
-    <value>الإدخال ل '{0}' غير صالح لأن الأسم يمكن أن تحتوي فقط على أحرف وأرقام وشرطات سفلية</value>
-  </data>
-  <data name="Menu.FastFlagEditor.InvalidJSON" xml:space="preserve">
-    <value>يبدو أن JSON الذي أدخلته غير صالح. يرجى التحقق مرة أخرى والمحاولة مرة أخرى.
-
-معلومات اكثر:
-{0}</value>
-    <comment>{0} is an exception message</comment>
-  </data>
-  <data name="Menu.FastFlagEditor.InvalidPrefix" xml:space="preserve">
-    <value>الإدخال ل '{0}' غير صالح لأن الاسم يجب أن يبدأ بـ FFlag، DFInt، إلخ</value>
-  </data>
-  <data name="Menu.FastFlagEditor.JsonCopiedToClipboard" xml:space="preserve">
-    <value>نسخ إلى الحافظة.</value>
-  </data>
-  <data name="Menu.FastFlagEditor.LargeConfig" xml:space="preserve">
-    <value>يبدو أنك تقوم باستيراد تكوين كبير جدًا. يجب عليك فقط استيراد التكوينات التي تفهمها تمامًا. لا تقم بلصق التكوينات التي أجراها أشخاص آخرون بشكل أعمى. إذا تابعت، فمن المحتمل جدًا أن ينتهي بك الأمر إلى مشكلات تتعلق بالاستقرار وستواجه تغييرات غير متوقعة.</value>
-  </data>
-  <data name="Menu.FastFlagEditor.Search" xml:space="preserve">
-    <value>ابحث</value>
-  </data>
-  <data name="Menu.FastFlagEditor.ShowPresetFlags" xml:space="preserve">
-    <value>إظهار الأعلام الجاهزة</value>
-  </data>
-  <data name="Menu.FastFlagEditor.Title" xml:space="preserve">
-    <value>محرر Fast Flag</value>
-  </data>
-  <data name="Menu.FastFlags.Description" xml:space="preserve">
-    <value>التحكم في كيفية تعديل معلمات وميزات محرك Roblox المحددة.</value>
-  </data>
-  <data name="Menu.FastFlags.Editor.Description" xml:space="preserve">
-    <value>إدارة FastFlag الخاصة بك. استخدم بحذر.</value>
-    <comment>Title is Menu.FastFlagEditor.Title</comment>
-  </data>
-  <data name="Menu.FastFlags.Presets.D3DExclusiveFullscreenInfo" xml:space="preserve">
-    <value>Direct3D [ملء الشاشة الحصري]({0}) باستخدام Alt+Enter بشكل تلقائي.</value>
-  </data>
-  <data name="Menu.FastFlags.Presets.FixDisplayScaling.Description" xml:space="preserve">
-    <value>Roblox تقلل من جودة العرض الخاص اعتمادا على كيفية تحجيم العرض الخاص بك في Windows.</value>
-  </data>
-  <data name="Menu.FastFlags.Presets.FixDisplayScaling.Title" xml:space="preserve">
-    <value>الحفاظ على جودة العرض مع تحجيم العرض</value>
-  </data>
-  <data name="Menu.FastFlags.Title" xml:space="preserve">
-    <value>إعدادات محرك اللعبة</value>
-  </data>
   <data name="Menu.FontFiles" xml:space="preserve">
     <value>ملفات الخطوط</value>
   </data>
@@ -672,58 +590,6 @@
   <data name="Menu.Integrations.Title" xml:space="preserve">
     <value>التكاملات</value>
   </data>
-  <data name="Menu.Mods.Description" xml:space="preserve">
-    <value>إدارة وتطبيق تعديلات الملفات على عميل لعبة Roblox.</value>
-  </data>
-  <data name="Menu.Mods.Help.Description" xml:space="preserve">
-    <value>اطلع على معلومات حول إدارة وإنشاء التعديلات (المودات).</value>
-    <comment>Title is Common.Help</comment>
-  </data>
-  <data name="Menu.Mods.Misc.CustomFont.Choose" xml:space="preserve">
-    <value>اختار الخط...</value>
-  </data>
-  <data name="Menu.Mods.Misc.CustomFont.Invalid" xml:space="preserve">
-    <value>لا يبدو أن المِلَفّ الذي اخترته هو مِلَفّ خط صالح.</value>
-  </data>
-  <data name="Menu.Mods.Misc.CustomFont.Remove" xml:space="preserve">
-    <value>حذف الخط المطبق</value>
-  </data>
-  <data name="Menu.Mods.Misc.CustomFont.Title" xml:space="preserve">
-    <value>استخدام نوعية الخط المخصص</value>
-  </data>
-  <data name="Menu.Mods.OpenModsFolder.Description" xml:space="preserve">
-    <value>إدارة تعديلات Roblox المخصصة هنا.</value>
-  </data>
-  <data name="Menu.Mods.OpenModsFolder.Title" xml:space="preserve">
-    <value>افتح مجلد التعديل (المودات)</value>
-  </data>
-  <data name="Menu.Mods.Presets.EmojiType.Description" xml:space="preserve">
-    <value>اختر نوع الإيموجي الذي تريد أن تستخدمها في Roblox.</value>
-  </data>
-  <data name="Menu.Mods.Presets.EmojiType.Title" xml:space="preserve">
-    <value>نوع الإيموجي المفضل</value>
-  </data>
-  <data name="Menu.Mods.Presets.MouseCursor.Description" xml:space="preserve">
-    <value>الاختيار بين أشكال مؤشر Roblox الكلاسيكية.</value>
-  </data>
-  <data name="Menu.Mods.Presets.MouseCursor.Title" xml:space="preserve">
-    <value>مؤشر الفأرة</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldAvatarEditor.Description" xml:space="preserve">
-    <value>أعد خلفية محرر الشخصية القديمة المستخدمة في تطبيق Roblox قبل عام 2020.</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldAvatarEditor.Title" xml:space="preserve">
-    <value>استخدم خلفية محرر الشخصية القديمة</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldCharacterSounds.Description" xml:space="preserve">
-    <value>إعادة أصوات الشخصيات المستخدمة قبل عام 2014 تقريبًا.</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldCharacterSounds.Title" xml:space="preserve">
-    <value>استخدام أصوات الشخصيات القديمة</value>
-  </data>
-  <data name="Menu.Mods.Title" xml:space="preserve">
-    <value>التعديلات (المودات)</value>
-  </data>
   <data name="Menu.MoreInfo" xml:space="preserve">
     <value>انقر للحصول على المزيد من المعلومات حول هذا الخِيار.</value>
   </data>
@@ -751,33 +617,6 @@
   <data name="Menu.Appearance.Language.Description" xml:space="preserve">
     <value>مطلوب إعادة التشغيل للتأثير على المتغيرات.</value>
   </data>
-  <data name="Menu.FastFlags.Presets.Categories.Rendering" xml:space="preserve">
-    <value>التقديم و الرسومات</value>
-  </data>
-  <data name="Menu.FastFlags.ManagerEnabled.Title" xml:space="preserve">
-    <value>السماح لCorestrap لادارة FastFlags</value>
-  </data>
-  <data name="Menu.FastFlags.ManagerEnabled.Description" xml:space="preserve">
-    <value>إيقاف هذا يمنع تطبيق أي شيء تم تكوينه هنا على Roblox.</value>
-  </data>
-  <data name="Menu.FastFlags.Presets.MSAA.Title" xml:space="preserve">
-    <value>جودة مكافحة التعرجات (MSAA)</value>
-  </data>
-  <data name="Menu.FastFlags.Presets.TextureQuality.Title" xml:space="preserve">
-    <value>جودة الملمس</value>
-  </data>
-  <data name="Enums.FlagPresets.TextureQuality.Level0" xml:space="preserve">
-    <value>المستوى 0 (الأدنى)</value>
-  </data>
-  <data name="Enums.FlagPresets.TextureQuality.Level1" xml:space="preserve">
-    <value>المستوى 1</value>
-  </data>
-  <data name="Enums.FlagPresets.TextureQuality.Level2" xml:space="preserve">
-    <value>المستوى 2</value>
-  </data>
-  <data name="Enums.FlagPresets.TextureQuality.Level3" xml:space="preserve">
-    <value>المستوى 3 (الأعلى)</value>
-  </data>
   <data name="Dialog.Connectivity.UnableToDownload" xml:space="preserve">
     <value>Corestrap غير قادر على تحميل Roblox</value>
   </data>
@@ -792,13 +631,6 @@
     <value>ملفات JSON</value>
     <comment>Shown in the open file dialog, where the file type selection dropdown is, e.g. "JSON files (*.json)"</comment>
   </data>
-  <data name="Menu.FastFlagEditor.InvalidBoolValue" xml:space="preserve">
-    <value>الإدخال ل '{0}' غير صالح لأن القيمة يجب أن تكون منطقية (إما 'True' أو 'False')</value>
-    <comment>Do not translate 'True' and 'False', those must stay in English</comment>
-  </data>
-  <data name="Menu.FastFlagEditor.InvalidNumberValue" xml:space="preserve">
-    <value>الإدخال ل '{0}' غير صالح لأن القيمة يجب أن تكون عدد صحيح</value>
-  </data>
   <data name="Logger.NoWriteMode" xml:space="preserve">
     <value>لن يتم كتابة أي ملف السجل لهذا التشغيل لأن Corestrap غير قادر على الكتابة إلى المجلد الموجود في '{0}'</value>
   </data>
@@ -810,9 +642,6 @@
   </data>
   <data name="Common.SystemDefault" xml:space="preserve">
     <value>أصل النظام</value>
-  </data>
-  <data name="Menu.FastFlagEditor.InvalidPlaceFilter" xml:space="preserve">
-    <value>الإدخال لـ '{0}' غير صالح لأن فلتر المكان غير منسق بشكل صحيح.</value>
   </data>
   <data name="Installer.Title" xml:space="preserve">
     <value>مثبت Corestrap</value>
@@ -941,10 +770,7 @@
   <data name="ContextMenu.ServerInformation.Notification.Title.Reserved" xml:space="preserve">
     <value>متصل بالسيرفر الخاص</value>
   </data>
-  <data name="Menu.Mods.Presets.EmojiType.Error" xml:space="preserve">
-    <value>لا يمكن تطبيق رمز التعبيرات في هذا الوقت.</value>
-  </data>
-  <data name="Dialog.AlreadyRunning.Installer" xml:space="preserve">
+    <data name="Dialog.AlreadyRunning.Installer" xml:space="preserve">
     <value>الرجاء الانتظار حتى ينتهي التثبيت.</value>
   </data>
   <data name="Dialog.AlreadyRunning.Uninstaller" xml:space="preserve">
@@ -989,9 +815,6 @@
   <data name="JsonManager.SettingsLoadFailed" xml:space="preserve">
     <value>لا يمكن تحميل الإعدادات الخاصة بك. تم إعادة تعيينها إلى الإعدادات الأصلية.</value>
   </data>
-  <data name="JsonManager.FastFlagsLoadFailed" xml:space="preserve">
-    <value>لا يمكن تحميل FastFlags الخاصة بك. تم إعادة تعيينها إلى الإعدادات الأصلية.</value>
-  </data>
   <data name="ContextMenu.GameHistory.Title" xml:space="preserve">
     <value>تاريخ الألعاب</value>
   </data>
@@ -1023,12 +846,6 @@
   </data>
   <data name="Common.NotAvailable" xml:space="preserve">
     <value>غير متوفر</value>
-  </data>
-  <data name="Menu.Mods.Misc.CompatibilitySettings.Title" xml:space="preserve">
-    <value>إدارة إعدادات التوافق</value>
-  </data>
-  <data name="Menu.Mods.Misc.CompatibilitySettings.Description" xml:space="preserve">
-    <value>تكوين معلمات التطبيق مثل سلوك قياس إدارة شؤون الإعلام و [تحسينات ملء الشاشة]({0}).</value>
   </data>
   <data name="Common.RobloxNotInstalled" xml:space="preserve">
     <value>لم يتم تثبيت Roblox بعد. الرجاء تشغيل Roblox باستخدام Corestrap مرة واحدة في الأقل قبل محاولة استخدام هذا الاختيار.</value>
@@ -1071,9 +888,6 @@
   </data>
   <data name="Common.Analytics" xml:space="preserve">
     <value>تحليلات</value>
-  </data>
-  <data name="Menu.FastFlags.Reset.Title" xml:space="preserve">
-    <value>إعادة تعيين كل شيء إلى الإعدادات الأصلية</value>
   </data>
   <data name="Dialog.Exception.Report" xml:space="preserve">
     <value>إنشاء تقرير</value>
@@ -1362,34 +1176,10 @@
   <data name="LaunchMenu.RobloxCommunity" xml:space="preserve">
     <value>مجتمع Roblox</value>
   </data>
-  <data name="Menu.FastFlagEditor.AllowlistInformation" xml:space="preserve">
-    <value>بسبب [تحديث قائمة العلم السريع المسموح به]({0})، معظم الأعلام السريعة المخصصة لن يكون لها أي تأثير على Roblox.</value>
-  </data>
   <data name="LaunchMenu.LaunchRoblox" xml:space="preserve">
     <value>تشغيل Roblox</value>
   </data>
   <data name="LaunchMenu.LaunchRobloxStudio" xml:space="preserve">
     <value>تشغيل Roblox Studio</value>
-  </data>
-  <data name="Enums.FlagPresets.InGameMenuVersion.V1" xml:space="preserve">
-    <value>2015 (النسخة الأولى)</value>
-  </data>
-  <data name="Enums.FlagPresets.InGameMenuVersion.V2" xml:space="preserve">
-    <value>2020 (النسخة الثانية)</value>
-  </data>
-  <data name="Enums.FlagPresets.InGameMenuVersion.V4" xml:space="preserve">
-    <value>2023 (النسخة الرابعة)</value>
-  </data>
-  <data name="Enums.FlagPresets.RenderingMode.D3D10" xml:space="preserve">
-    <value>Direct3D 10</value>
-  </data>
-  <data name="Enums.FlagPresets.RenderingMode.D3D11" xml:space="preserve">
-    <value>Direct3D 11</value>
-  </data>
-  <data name="Menu.FastFlags.Presets.RenderingMode.Title" xml:space="preserve">
-    <value>وضع العرض</value>
-  </data>
-  <data name="Enums.FlagPresets.InGameMenuVersion.V4Chrome" xml:space="preserve">
-    <value>2023 (النسخة الرابعة + واجهة مستخدم جديدة)</value>
   </data>
 </root>

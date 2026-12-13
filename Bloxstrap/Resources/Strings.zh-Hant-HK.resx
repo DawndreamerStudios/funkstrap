@@ -269,9 +269,6 @@
   <data name="ContextMenu.ServerInformation.Type" xml:space="preserve">
     <value>類型</value>
   </data>
-  <data name="Dialog.AddFastFlag.Title" xml:space="preserve">
-    <value>新增 Fast Flag</value>
-  </data>
   <data name="Dialog.Connectivity.MoreInfo" xml:space="preserve">
     <value>更多資訊：</value>
   </data>
@@ -346,21 +343,6 @@
   </data>
   <data name="Enums.EmojiType.Windows8" xml:space="preserve">
     <value>Windows 8</value>
-  </data>
-  <data name="Enums.FlagPresets.InGameMenuVersion.V1" xml:space="preserve">
-    <value>2015年 (第一版本)</value>
-  </data>
-  <data name="Enums.FlagPresets.InGameMenuVersion.V2" xml:space="preserve">
-    <value>2020年 (第二版本)</value>
-  </data>
-  <data name="Enums.FlagPresets.InGameMenuVersion.V4" xml:space="preserve">
-    <value>2023年 (第四版本)</value>
-  </data>
-  <data name="Enums.FlagPresets.RenderingMode.D3D10" xml:space="preserve">
-    <value>Direct3D 10</value>
-  </data>
-  <data name="Enums.FlagPresets.RenderingMode.D3D11" xml:space="preserve">
-    <value>Direct3D 11</value>
   </data>
   <data name="Enums.ServerType.Private" xml:space="preserve">
     <value>私人伺服器</value>
@@ -511,90 +493,6 @@
   <data name="Menu.Behaviour.Title" xml:space="preserve">
     <value>啓動器</value>
   </data>
-  <data name="Menu.FastFlagEditor.AddNew" xml:space="preserve">
-    <value>新增</value>
-  </data>
-  <data name="Menu.FastFlagEditor.AlreadyExists" xml:space="preserve">
-    <value>此flag名稱的條目已存在。</value>
-  </data>
-  <data name="Menu.FastFlagEditor.Back" xml:space="preserve">
-    <value>返回</value>
-  </data>
-  <data name="Menu.FastFlagEditor.BannerText" xml:space="preserve">
-    <value>錯誤地使用此功能會導致不穩定/意料之外的事情發生。</value>
-    <comment>The element that this string is rendered in *cannot be wrapped* and may be truncated when displayed if too long. If so, try and paraphrase a shortened version.</comment>
-  </data>
-  <data name="Menu.FastFlagEditor.BannerTitle" xml:space="preserve">
-    <value>小心使用。</value>
-  </data>
-  <data name="Menu.FastFlagEditor.ConflictingImport" xml:space="preserve">
-    <value>有些你嘗試去匯入的 Flags 已經設定了值。請問你要不要用你導入的值來覆蓋目前的值？
-
-這裏有{0}個已衝突的 Flag 定義:
-{1}</value>
-    <comment>{0} is a number, {1} is a comma-separated list</comment>
-  </data>
-  <data name="Menu.FastFlagEditor.DeleteSelected" xml:space="preserve">
-    <value>刪除所選擇的内容</value>
-  </data>
-  <data name="Menu.FastFlagEditor.Description" xml:space="preserve">
-    <value>管理你的 Fast Flags，雙擊欄位來編輯。</value>
-  </data>
-  <data name="Menu.FastFlagEditor.ExportJson" xml:space="preserve">
-    <value>匯出 JSON</value>
-  </data>
-  <data name="Menu.FastFlagEditor.InvalidCharacter" xml:space="preserve">
-    <value>你所輸入'{0}'的條目無效，因為此名字中只能包含字母，數字和下劃綫。</value>
-  </data>
-  <data name="Menu.FastFlagEditor.InvalidJSON" xml:space="preserve">
-    <value>您所輸入的JSON無效，請仔細檢查它並再試一次。
-
-更多資訊:
-{0}</value>
-    <comment>{0} is an exception message</comment>
-  </data>
-  <data name="Menu.FastFlagEditor.InvalidPrefix" xml:space="preserve">
-    <value>你所輸入'{0}'的條目無效，因為此名字必須以 "FFlag"，"DFInt"，等作開頭。</value>
-  </data>
-  <data name="Menu.FastFlagEditor.JsonCopiedToClipboard" xml:space="preserve">
-    <value>已複製到剪貼板。</value>
-  </data>
-  <data name="Menu.FastFlagEditor.LargeConfig" xml:space="preserve">
-    <value>你似乎正在匯入一個大型配置。你只可以導入你完全明白的配置。不要盲目貼上別人做的配置。如果你要繼續，你最終可能會面對穩定性的問題以及你想不到的變化。
-
-你是否肯定要繼續嗎？</value>
-  </data>
-  <data name="Menu.FastFlagEditor.Search" xml:space="preserve">
-    <value>搜尋</value>
-  </data>
-  <data name="Menu.FastFlagEditor.ShowPresetFlags" xml:space="preserve">
-    <value>顯示預設的 flags</value>
-  </data>
-  <data name="Menu.FastFlagEditor.Title" xml:space="preserve">
-    <value>Fast Flag 編輯器</value>
-  </data>
-  <data name="Menu.FastFlags.Description" xml:space="preserve">
-    <value>控制如何配置 Roblox 特定引擎的引數和功能。</value>
-  </data>
-  <data name="Menu.FastFlags.Editor.Description" xml:space="preserve">
-    <value>管理你的 Fast Flags。請小心使用。</value>
-    <comment>Title is Menu.FastFlagEditor.Title</comment>
-  </data>
-  <data name="Menu.FastFlags.Presets.D3DExclusiveFullscreenInfo" xml:space="preserve">
-    <value>已預設 Alt+Enter 鍵來啓動 Direct3D [全螢幕獨佔]({0})。</value>
-  </data>
-  <data name="Menu.FastFlags.Presets.FixDisplayScaling.Description" xml:space="preserve">
-    <value>Roblox會根據Windows顯示縮放來降低渲染質量。</value>
-  </data>
-  <data name="Menu.FastFlags.Presets.FixDisplayScaling.Title" xml:space="preserve">
-    <value>透過顯示縮放來保持渲染質量</value>
-  </data>
-  <data name="Menu.FastFlags.Presets.RenderingMode.Title" xml:space="preserve">
-    <value>渲染模式</value>
-  </data>
-  <data name="Menu.FastFlags.Title" xml:space="preserve">
-    <value>引擎設定</value>
-  </data>
   <data name="Menu.FontFiles" xml:space="preserve">
     <value>字體檔案</value>
   </data>
@@ -692,58 +590,6 @@
   <data name="Menu.Integrations.Title" xml:space="preserve">
     <value>整合功能</value>
   </data>
-  <data name="Menu.Mods.Description" xml:space="preserve">
-    <value>管理和套用模組的檔案到 Roblox 遊戲客戶端。</value>
-  </data>
-  <data name="Menu.Mods.Help.Description" xml:space="preserve">
-    <value>顯示管理和創造模組的資訊。</value>
-    <comment>Title is Common.Help</comment>
-  </data>
-  <data name="Menu.Mods.Misc.CustomFont.Choose" xml:space="preserve">
-    <value>選擇字體...</value>
-  </data>
-  <data name="Menu.Mods.Misc.CustomFont.Invalid" xml:space="preserve">
-    <value>你選擇的檔案不是一個有效的字體檔案。</value>
-  </data>
-  <data name="Menu.Mods.Misc.CustomFont.Remove" xml:space="preserve">
-    <value>移除已套用的字體</value>
-  </data>
-  <data name="Menu.Mods.Misc.CustomFont.Title" xml:space="preserve">
-    <value>使用自訂字體</value>
-  </data>
-  <data name="Menu.Mods.OpenModsFolder.Description" xml:space="preserve">
-    <value>在這管理Roblox自訂模組。</value>
-  </data>
-  <data name="Menu.Mods.OpenModsFolder.Title" xml:space="preserve">
-    <value>開啓模組資料夾</value>
-  </data>
-  <data name="Menu.Mods.Presets.EmojiType.Description" xml:space="preserve">
-    <value>選擇Roblox應使用表情符號的類型。</value>
-  </data>
-  <data name="Menu.Mods.Presets.EmojiType.Title" xml:space="preserve">
-    <value>首選表情符號類型</value>
-  </data>
-  <data name="Menu.Mods.Presets.MouseCursor.Description" xml:space="preserve">
-    <value>選擇兩種不同的經典鼠標風格。</value>
-  </data>
-  <data name="Menu.Mods.Presets.MouseCursor.Title" xml:space="preserve">
-    <value>鼠標</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldAvatarEditor.Description" xml:space="preserve">
-    <value>恢復2020年之前 Roblox 應用程式中使用的舊虛擬人偶編輯器背景。</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldAvatarEditor.Title" xml:space="preserve">
-    <value>使用舊的虛擬人偶編輯器背景</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldCharacterSounds.Description" xml:space="preserve">
-    <value>嘗試去大致恢復2014年前使用過的角色音效。</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldCharacterSounds.Title" xml:space="preserve">
-    <value>模擬舊的角色音效</value>
-  </data>
-  <data name="Menu.Mods.Title" xml:space="preserve">
-    <value>模組</value>
-  </data>
   <data name="Menu.MoreInfo" xml:space="preserve">
     <value>點擊來查看更多關於這個選項的信息。</value>
   </data>
@@ -771,36 +617,6 @@
   <data name="Menu.Appearance.Language.Description" xml:space="preserve">
     <value>需要重新啓動才能讓變更生效。</value>
   </data>
-  <data name="Enums.FlagPresets.InGameMenuVersion.V4Chrome" xml:space="preserve">
-    <value>2023 (V4 + 最新UI)</value>
-  </data>
-  <data name="Menu.FastFlags.Presets.Categories.Rendering" xml:space="preserve">
-    <value>渲染和畫質</value>
-  </data>
-  <data name="Menu.FastFlags.ManagerEnabled.Title" xml:space="preserve">
-    <value>允許 Corestrap 管理 Fast Flags</value>
-  </data>
-  <data name="Menu.FastFlags.ManagerEnabled.Description" xml:space="preserve">
-    <value>停用此選項會防止任何在此設定的內容套用到 Roblox。</value>
-  </data>
-  <data name="Menu.FastFlags.Presets.MSAA.Title" xml:space="preserve">
-    <value>抗鋸齒質量 (MSAA)</value>
-  </data>
-  <data name="Menu.FastFlags.Presets.TextureQuality.Title" xml:space="preserve">
-    <value>材質質量</value>
-  </data>
-  <data name="Enums.FlagPresets.TextureQuality.Level0" xml:space="preserve">
-    <value>等級 0 (最低)</value>
-  </data>
-  <data name="Enums.FlagPresets.TextureQuality.Level1" xml:space="preserve">
-    <value>等級 1</value>
-  </data>
-  <data name="Enums.FlagPresets.TextureQuality.Level2" xml:space="preserve">
-    <value>等級 2</value>
-  </data>
-  <data name="Enums.FlagPresets.TextureQuality.Level3" xml:space="preserve">
-    <value>等級 3 (最高)</value>
-  </data>
   <data name="Dialog.Connectivity.UnableToDownload" xml:space="preserve">
     <value>Corestrap未能下載Roblox</value>
   </data>
@@ -815,13 +631,6 @@
     <value>JSON 檔案</value>
     <comment>Shown in the open file dialog, where the file type selection dropdown is, e.g. "JSON files (*.json)"</comment>
   </data>
-  <data name="Menu.FastFlagEditor.InvalidBoolValue" xml:space="preserve">
-    <value>你所輸入'{0}'的條目無效，因為它的值只能是布林值 ('True' 或 'False')</value>
-    <comment>Do not translate 'True' and 'False', those must stay in English</comment>
-  </data>
-  <data name="Menu.FastFlagEditor.InvalidNumberValue" xml:space="preserve">
-    <value>'{0}' 的輸入無效，因為其值必須是整數。</value>
-  </data>
   <data name="Logger.NoWriteMode" xml:space="preserve">
     <value>這次啓動的日誌檔案沒有被寫入因為 Corestrap 未能夠寫入至在'{0}'的資料夾</value>
   </data>
@@ -833,9 +642,6 @@
   </data>
   <data name="Common.SystemDefault" xml:space="preserve">
     <value>系統預設</value>
-  </data>
-  <data name="Menu.FastFlagEditor.InvalidPlaceFilter" xml:space="preserve">
-    <value>你所輸入 '{0}' 條目無效，因為遊戲過濾器的格式不正確。</value>
   </data>
   <data name="Installer.Title" xml:space="preserve">
     <value>Corestrap 安裝程式</value>
@@ -976,10 +782,7 @@ Corestrap 的安裝位置為「{1}」。</value>
   <data name="ContextMenu.ServerInformation.Notification.Title.Reserved" xml:space="preserve">
     <value>已連接到預留伺服器</value>
   </data>
-  <data name="Menu.Mods.Presets.EmojiType.Error" xml:space="preserve">
-    <value>目前無法套用表情符號模組。</value>
-  </data>
-  <data name="Dialog.AlreadyRunning.Installer" xml:space="preserve">
+    <data name="Dialog.AlreadyRunning.Installer" xml:space="preserve">
     <value>請等待安裝完成。</value>
   </data>
   <data name="Dialog.AlreadyRunning.Uninstaller" xml:space="preserve">
@@ -1024,9 +827,6 @@ Corestrap 的安裝位置為「{1}」。</value>
   <data name="JsonManager.SettingsLoadFailed" xml:space="preserve">
     <value>無法載入你的設定。因爲它們已重置為預設配置。</value>
   </data>
-  <data name="JsonManager.FastFlagsLoadFailed" xml:space="preserve">
-    <value>無法加載你的 Fast Flag。因爲它們已重置為預設配置。</value>
-  </data>
   <data name="ContextMenu.GameHistory.Title" xml:space="preserve">
     <value>遊戲歷史記錄</value>
   </data>
@@ -1058,12 +858,6 @@ Corestrap 的安裝位置為「{1}」。</value>
   </data>
   <data name="Common.NotAvailable" xml:space="preserve">
     <value>無法使用</value>
-  </data>
-  <data name="Menu.Mods.Misc.CompatibilitySettings.Title" xml:space="preserve">
-    <value>管理相容性設定</value>
-  </data>
-  <data name="Menu.Mods.Misc.CompatibilitySettings.Description" xml:space="preserve">
-    <value>配置應用程式參數，例如 DPI 縮放行為和[全螢幕優化]({0})。</value>
   </data>
   <data name="Common.RobloxNotInstalled" xml:space="preserve">
     <value>Roblox 尚未安裝。在嘗試使用此選項之前，請至少使用 Corestrap 以啓動一次 Roblox。</value>
@@ -1106,9 +900,6 @@ Corestrap 的安裝位置為「{1}」。</value>
   </data>
   <data name="Common.Analytics" xml:space="preserve">
     <value>分析</value>
-  </data>
-  <data name="Menu.FastFlags.Reset.Title" xml:space="preserve">
-    <value>將所有設定重設為預設值</value>
   </data>
   <data name="Dialog.Exception.Report" xml:space="preserve">
     <value>報告問題</value>
@@ -1403,8 +1194,5 @@ Corestrap 的安裝位置為「{1}」。</value>
   </data>
   <data name="LaunchMenu.RobloxCommunity" xml:space="preserve">
     <value>Roblox 社群</value>
-  </data>
-  <data name="Menu.FastFlagEditor.AllowlistInformation" xml:space="preserve">
-    <value>由於 [Fast Flag 的白名單更新]({0})，大部份的自訂 Fast Flag 將在 Roblox 客戶端上沒有效果。</value>
   </data>
 </root>

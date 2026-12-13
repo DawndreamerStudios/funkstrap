@@ -59,8 +59,6 @@ namespace Bloxstrap
 
         public static readonly LazyJsonManager<DistributionState> StudioState = new(nameof(StudioState));
 
-        public static readonly FastFlagManager FastFlags = new();
-
         public static readonly HttpClient HttpClient = new(
             new HttpClientLoggingHandler(
                 new HttpClientHandler { AutomaticDecompression = DecompressionMethods.All }
@@ -381,7 +379,6 @@ namespace Bloxstrap
 
                 Settings.Load();
                 State.Load();
-                FastFlags.Load();
 
                 if (!Locale.SupportedLocales.ContainsKey(Settings.Prop.Locale))
                 {

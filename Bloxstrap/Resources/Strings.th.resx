@@ -269,9 +269,6 @@
   <data name="ContextMenu.ServerInformation.Type" xml:space="preserve">
     <value>ชนิด</value>
   </data>
-  <data name="Dialog.AddFastFlag.Title" xml:space="preserve">
-    <value>เพิ่ม Fast Flag</value>
-  </data>
   <data name="Dialog.Connectivity.MoreInfo" xml:space="preserve">
     <value>ข้อมูลเพิ่มเติม:</value>
   </data>
@@ -496,85 +493,6 @@
   <data name="Menu.Behaviour.Title" xml:space="preserve">
     <value>บูทสแตรปเปอร์</value>
   </data>
-  <data name="Menu.FastFlagEditor.AddNew" xml:space="preserve">
-    <value>เพิ่มใหม่</value>
-  </data>
-  <data name="Menu.FastFlagEditor.AlreadyExists" xml:space="preserve">
-    <value>มีรายการสำหรับชื่อนี้อยู่แล้ว</value>
-  </data>
-  <data name="Menu.FastFlagEditor.Back" xml:space="preserve">
-    <value>กลับ</value>
-  </data>
-  <data name="Menu.FastFlagEditor.BannerText" xml:space="preserve">
-    <value>การใช้สิ่งนี้ในทางที่ผิดอาจทำให้มีสิ่งที่ไม่คาดคิดเกิดขึ้น</value>
-    <comment>The element that this string is rendered in *cannot be wrapped* and may be truncated when displayed if too long. If so, try and paraphrase a shortened version.</comment>
-  </data>
-  <data name="Menu.FastFlagEditor.BannerTitle" xml:space="preserve">
-    <value>ใช้อย่างระวัง</value>
-  </data>
-  <data name="Menu.FastFlagEditor.ConflictingImport" xml:space="preserve">
-    <value>Flag ที่คุณกำลังจะพยายามเพิ่มเข้านั้นมันมีค่าที่ตั้งไว้อยู่แล้ว คุณต้องการที่จะเขียนทับค่าเดิมที่ตั้งเอาไว้ไหม?
-
-ป้ายจำนวน {0} ป้ายกำลังมีปัญหา:
-{1}</value>
-    <comment>{0} is a number, {1} is a comma-separated list</comment>
-  </data>
-  <data name="Menu.FastFlagEditor.DeleteSelected" xml:space="preserve">
-    <value>ลบที่เลือกไว้</value>
-  </data>
-  <data name="Menu.FastFlagEditor.Description" xml:space="preserve">
-    <value>จัดการ Fast Flags ของตัวเองด้วยการกดสองครั้งไปที่ช่อง column เพื่อแก้ไข</value>
-  </data>
-  <data name="Menu.FastFlagEditor.ExportJson" xml:space="preserve">
-    <value>ส่งออก JSON</value>
-  </data>
-  <data name="Menu.FastFlagEditor.InvalidCharacter" xml:space="preserve">
-    <value>ช่องข้อมูล '{0}' ไม่ถูกต้องเนื่องจากชื่อมีได้เพียง ตัวอักษร, ตัวเลข, ขีดล่าง(_)</value>
-  </data>
-  <data name="Menu.FastFlagEditor.InvalidJSON" xml:space="preserve">
-    <value>JSON ที่คุณใส่ดูเหมือนจะใช้ไม่ได้ โปรดตรวจสอบอีกครั้งและลองอีกครั้ง
-
-ข้อมูลเพิ่มเติม:
-{0}</value>
-    <comment>{0} is an exception message</comment>
-  </data>
-  <data name="Menu.FastFlagEditor.InvalidPrefix" xml:space="preserve">
-    <value>ช่องข้อมูล '{0}' ไม่ถูกต้องเนื่องจากชื่อต้องขึ้นต้นด้วย FFlag, DFInt, และอื่นๆ</value>
-  </data>
-  <data name="Menu.FastFlagEditor.JsonCopiedToClipboard" xml:space="preserve">
-    <value>คัดลอกไปที่คลิปบอร์ดแล้ว</value>
-  </data>
-  <data name="Menu.FastFlagEditor.LargeConfig" xml:space="preserve">
-    <value>คุณกำลังนำเข้าการตั้งค่าที่มีขนาดใหญ่มาก คุณควรนำเข้าการตั้งค่าที่คุณเข้าใจเท่านั้น อย่านำการตั้งค่าที่คุณไม่เข้ามาจากคนอื่น ๆ หากคุณดำเนินการต่อ คุณอาจจะพบปัญหาด้านความเสถียรและพบกับการเปลี่ยนแปลงที่ไม่คาดคิดได้อย่างมาก</value>
-  </data>
-  <data name="Menu.FastFlagEditor.Search" xml:space="preserve">
-    <value>ค้นหา</value>
-  </data>
-  <data name="Menu.FastFlagEditor.ShowPresetFlags" xml:space="preserve">
-    <value>แสดง Flags ที่ตั้งไว้</value>
-  </data>
-  <data name="Menu.FastFlagEditor.Title" xml:space="preserve">
-    <value>ตัวแก้ไข Fast Flag</value>
-  </data>
-  <data name="Menu.FastFlags.Description" xml:space="preserve">
-    <value>ควบคุมพารามิเตอร์และฟีเจอร์ของ Roblox แบบเจาะจง</value>
-  </data>
-  <data name="Menu.FastFlags.Editor.Description" xml:space="preserve">
-    <value>จัดการ Flag ของตัวเอง โปรดระวัง</value>
-    <comment>Title is Menu.FastFlagEditor.Title</comment>
-  </data>
-  <data name="Menu.FastFlags.Presets.D3DExclusiveFullscreenInfo" xml:space="preserve">
-    <value>Direct3D [พิเศษสำหรับโหมดเต็มหน้าจอ]({0}) โดยใช้ Alt+Enter ถูกเปิดไว้เป็นค่าเริ่มต้น</value>
-  </data>
-  <data name="Menu.FastFlags.Presets.FixDisplayScaling.Description" xml:space="preserve">
-    <value>Roblox จะลดคุณภาพการเรนเดอร์ตามความละเอียดของการแสดงผลใน Windows</value>
-  </data>
-  <data name="Menu.FastFlags.Presets.FixDisplayScaling.Title" xml:space="preserve">
-    <value>คงคุณภาพของการเรนเดอร์ด้วยการปรับขนาดของการแสดงผล</value>
-  </data>
-  <data name="Menu.FastFlags.Title" xml:space="preserve">
-    <value>ตั้งค่าเกม Engine</value>
-  </data>
   <data name="Menu.FontFiles" xml:space="preserve">
     <value>Font files</value>
   </data>
@@ -673,58 +591,6 @@
   <data name="Menu.Integrations.Title" xml:space="preserve">
     <value>ส่วนเสริม</value>
   </data>
-  <data name="Menu.Mods.Description" xml:space="preserve">
-    <value>จัดการและปรับใช้ไฟล์ม็อดกับตัวเกม Roblox</value>
-  </data>
-  <data name="Menu.Mods.Help.Description" xml:space="preserve">
-    <value>ดูข้อมูลเกี่ยวกับการจัดการและการสร้างม็อด</value>
-    <comment>Title is Common.Help</comment>
-  </data>
-  <data name="Menu.Mods.Misc.CustomFont.Choose" xml:space="preserve">
-    <value>เลือกฟอนต์...</value>
-  </data>
-  <data name="Menu.Mods.Misc.CustomFont.Invalid" xml:space="preserve">
-    <value>ไฟล์ที่คุณเลือกไม่ใช่ไฟล์ฟอนต์ที่ถูกต้อง</value>
-  </data>
-  <data name="Menu.Mods.Misc.CustomFont.Remove" xml:space="preserve">
-    <value>ลบ font ที่กำลังใช้</value>
-  </data>
-  <data name="Menu.Mods.Misc.CustomFont.Title" xml:space="preserve">
-    <value>ใช้ฟ้อนต์ที่กำหนดด้วยตัวเอง</value>
-  </data>
-  <data name="Menu.Mods.OpenModsFolder.Description" xml:space="preserve">
-    <value>จัดการม็อดต่างๆ ได้ที่นี้</value>
-  </data>
-  <data name="Menu.Mods.OpenModsFolder.Title" xml:space="preserve">
-    <value>เปิดโฟลเดอร์ Mods</value>
-  </data>
-  <data name="Menu.Mods.Presets.EmojiType.Description" xml:space="preserve">
-    <value>เลือกชนิดอิโมจิที่ Roblox ควรใช้</value>
-  </data>
-  <data name="Menu.Mods.Presets.EmojiType.Title" xml:space="preserve">
-    <value>ชนิดอิโมจิที่ต้องการ</value>
-  </data>
-  <data name="Menu.Mods.Presets.MouseCursor.Description" xml:space="preserve">
-    <value>เลือกว่าจะใช้เคอร์เซอร์ของเมาส์แบบไหน</value>
-  </data>
-  <data name="Menu.Mods.Presets.MouseCursor.Title" xml:space="preserve">
-    <value>เคอเซอร์เมาส์</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldAvatarEditor.Description" xml:space="preserve">
-    <value>เอาพื้นหลังเก่าของห้องเเต่งตัวที่ใช้ในเเอป Roblox ก่อนปี 2020กลับมา</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldAvatarEditor.Title" xml:space="preserve">
-    <value>นำพื้นหลังห้องแต่งตัวเก่ากลับมา</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldCharacterSounds.Description" xml:space="preserve">
-    <value>ลองพยายามนำเสียงของตัวละครที่ถูกใช้ในปี 2014 กลับมา</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldCharacterSounds.Title" xml:space="preserve">
-    <value>จำลองเสียงตัวละครเก่า</value>
-  </data>
-  <data name="Menu.Mods.Title" xml:space="preserve">
-    <value>ม็อด</value>
-  </data>
   <data name="Menu.MoreInfo" xml:space="preserve">
     <value>คลิกสำหรับข้อมูลเพิ่มเติมเกี่ยวกับตัวเลือกนี้</value>
   </data>
@@ -752,33 +618,6 @@
   <data name="Menu.Appearance.Language.Description" xml:space="preserve">
     <value>จำเป็นต้องเปิดเกมใหม่เพื่อทำให้การเปลี่ยนแปลงมีผล</value>
   </data>
-  <data name="Menu.FastFlags.Presets.Categories.Rendering" xml:space="preserve">
-    <value>การเรนเดอร์และกราฟฟิก</value>
-  </data>
-  <data name="Menu.FastFlags.ManagerEnabled.Title" xml:space="preserve">
-    <value>อนุญาตให้ Corestrap จัดการ Fast Flags</value>
-  </data>
-  <data name="Menu.FastFlags.ManagerEnabled.Description" xml:space="preserve">
-    <value>การปิดตัวเลือกนี้จะปิดกั้นทุกอย่างที่ถูกตั้งค่าที่นี่จากการเปิดใช้กับ Roblox</value>
-  </data>
-  <data name="Menu.FastFlags.Presets.MSAA.Title" xml:space="preserve">
-    <value>Anti-aliasing quality (MSAA)</value>
-  </data>
-  <data name="Menu.FastFlags.Presets.TextureQuality.Title" xml:space="preserve">
-    <value>คุณภาพของพื้นผิว</value>
-  </data>
-  <data name="Enums.FlagPresets.TextureQuality.Level0" xml:space="preserve">
-    <value>เลเวล 0 (ต่ำที่สุด)</value>
-  </data>
-  <data name="Enums.FlagPresets.TextureQuality.Level1" xml:space="preserve">
-    <value>เลเวล 1</value>
-  </data>
-  <data name="Enums.FlagPresets.TextureQuality.Level2" xml:space="preserve">
-    <value>เลเวล 2</value>
-  </data>
-  <data name="Enums.FlagPresets.TextureQuality.Level3" xml:space="preserve">
-    <value>เลเวล 3 (สูงที่สุด)</value>
-  </data>
   <data name="Dialog.Connectivity.UnableToDownload" xml:space="preserve">
     <value>Corestrap ไม่สามารถดาวน์โหลด Roblox ได้</value>
   </data>
@@ -793,13 +632,6 @@
     <value>ไฟล์ JSON</value>
     <comment>Shown in the open file dialog, where the file type selection dropdown is, e.g. "JSON files (*.json)"</comment>
   </data>
-  <data name="Menu.FastFlagEditor.InvalidBoolValue" xml:space="preserve">
-    <value>ช่องข้อมูล '{0}' ไม่ถูกต้องเนื่องจากค่าจะต้องเป็นบูลีน ('True' หรือ 'False')</value>
-    <comment>Do not translate 'True' and 'False', those must stay in English</comment>
-  </data>
-  <data name="Menu.FastFlagEditor.InvalidNumberValue" xml:space="preserve">
-    <value>ค่าที่ป้อนสำหรับ '{0}' ไม่ถูกต้องเพราะค่าต้องเป็นจำนวนเต็ม</value>
-  </data>
   <data name="Logger.NoWriteMode" xml:space="preserve">
     <value>จะไม่มีการเก็บข้อมูลสำหรับการเปิดเกมครั้งนี้เนื่องจาก Corestrap ไม่สามารถเขียนข้อมูลไปยังโฟลเดอร์ '{0}' ได้</value>
   </data>
@@ -811,9 +643,6 @@
   </data>
   <data name="Common.SystemDefault" xml:space="preserve">
     <value>ค่าเริ่มต้นของระบบ</value>
-  </data>
-  <data name="Menu.FastFlagEditor.InvalidPlaceFilter" xml:space="preserve">
-    <value>รายการสำหรับ '{0}' ไม่ถูกต้องเนื่องจากตัวกรองสถานที่ไม่ได้จัดรูปแบบอย่างถูกต้อง</value>
   </data>
   <data name="Installer.Title" xml:space="preserve">
     <value>ติดตั้ง Corestrap</value>
@@ -940,10 +769,7 @@ Corestrap ถูกติดตั้งที่ "{1}"</value>
   <data name="ContextMenu.ServerInformation.Notification.Title.Reserved" xml:space="preserve">
     <value>เชื่อมต่อกับเซิร์ฟเวอร์ที่สงวนไว้</value>
   </data>
-  <data name="Menu.Mods.Presets.EmojiType.Error" xml:space="preserve">
-    <value>ไม่สามารถใช้ม็อดอีโมจิได้ในขณะนี้</value>
-  </data>
-  <data name="Dialog.AlreadyRunning.Installer" xml:space="preserve">
+    <data name="Dialog.AlreadyRunning.Installer" xml:space="preserve">
     <value>กรุณารอให้การติดตั้งเสร็จสิ้น</value>
   </data>
   <data name="Dialog.AlreadyRunning.Uninstaller" xml:space="preserve">
@@ -985,9 +811,6 @@ Corestrap ถูกติดตั้งที่ "{1}"</value>
   <data name="JsonManager.SettingsLoadFailed" xml:space="preserve">
     <value>ไม่สามารถโหลดการตั้งค่าของคุณได้ การตั้งค่าถูกรีเซ็ตเป็นค่าตั้งต้น</value>
   </data>
-  <data name="JsonManager.FastFlagsLoadFailed" xml:space="preserve">
-    <value>ไม่สามารถโหลด Fast Flags ของคุณได้ การตั้งค่าได้ถูกรีเซ็ตเป็นค่าตั้งต้น</value>
-  </data>
   <data name="ContextMenu.GameHistory.Title" xml:space="preserve">
     <value>ประวัติเกม</value>
   </data>
@@ -1019,12 +842,6 @@ Corestrap ถูกติดตั้งที่ "{1}"</value>
   </data>
   <data name="Common.NotAvailable" xml:space="preserve">
     <value>ไม่พร้อมใช้งาน</value>
-  </data>
-  <data name="Menu.Mods.Misc.CompatibilitySettings.Title" xml:space="preserve">
-    <value>จัดการการตั้งค่าความเข้ากันได้</value>
-  </data>
-  <data name="Menu.Mods.Misc.CompatibilitySettings.Description" xml:space="preserve">
-    <value>กำหนดค่าพารามิเตอร์ของแอปพลิเคชัน เช่น พฤติกรรมการปรับขนาด DPI และ [การเพิ่มประสิทธิภาพแบบเต็มหน้าจอ]({0})</value>
   </data>
   <data name="Common.RobloxNotInstalled" xml:space="preserve">
     <value>Roblox ยังไม่ได้ติดตั้ง กรุณาเปิด Roblox ผ่าน Corestrap อย่างน้อยหนึ่งครั้งก่อนที่จะลองใช้ตัวเลือกนี้</value>
@@ -1067,9 +884,6 @@ Corestrap ถูกติดตั้งที่ "{1}"</value>
   </data>
   <data name="Common.Analytics" xml:space="preserve">
     <value>วิเคราะห์</value>
-  </data>
-  <data name="Menu.FastFlags.Reset.Title" xml:space="preserve">
-    <value>รีเซ็ตทุกอย่างเป็นค่าเริ่มต้น</value>
   </data>
   <data name="Dialog.Exception.Report" xml:space="preserve">
     <value>สร้างรายงาน</value>
@@ -1367,26 +1181,5 @@ Corestrap ถูกติดตั้งที่ "{1}"</value>
   </data>
   <data name="LaunchMenu.LaunchRobloxStudio" xml:space="preserve">
     <value>เปิด Roblox Studio</value>
-  </data>
-  <data name="Enums.FlagPresets.InGameMenuVersion.V1" xml:space="preserve">
-    <value>2015 (V1)</value>
-  </data>
-  <data name="Enums.FlagPresets.InGameMenuVersion.V2" xml:space="preserve">
-    <value>2020 (V2)</value>
-  </data>
-  <data name="Enums.FlagPresets.InGameMenuVersion.V4" xml:space="preserve">
-    <value>2023 (V4)</value>
-  </data>
-  <data name="Enums.FlagPresets.RenderingMode.D3D10" xml:space="preserve">
-    <value>Direct3D 10</value>
-  </data>
-  <data name="Enums.FlagPresets.RenderingMode.D3D11" xml:space="preserve">
-    <value>Direct3D 11</value>
-  </data>
-  <data name="Menu.FastFlags.Presets.RenderingMode.Title" xml:space="preserve">
-    <value>โหมดการเรนเดอร์</value>
-  </data>
-  <data name="Enums.FlagPresets.InGameMenuVersion.V4Chrome" xml:space="preserve">
-    <value>2023 (V4 + UI ใหม่)</value>
   </data>
 </root>

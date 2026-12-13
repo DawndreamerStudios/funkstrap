@@ -269,9 +269,6 @@
   <data name="ContextMenu.ServerInformation.Type" xml:space="preserve">
     <value>Тип</value>
   </data>
-  <data name="Dialog.AddFastFlag.Title" xml:space="preserve">
-    <value>Добавить Fast Flag</value>
-  </data>
   <data name="Dialog.Connectivity.MoreInfo" xml:space="preserve">
     <value>Больше информации:</value>
   </data>
@@ -496,87 +493,6 @@
   <data name="Menu.Behaviour.Title" xml:space="preserve">
     <value>Лаунчер</value>
   </data>
-  <data name="Menu.FastFlagEditor.AddNew" xml:space="preserve">
-    <value>Добавить новый</value>
-  </data>
-  <data name="Menu.FastFlagEditor.AlreadyExists" xml:space="preserve">
-    <value>Запись для данного флага уже существует.</value>
-  </data>
-  <data name="Menu.FastFlagEditor.Back" xml:space="preserve">
-    <value>Назад</value>
-  </data>
-  <data name="Menu.FastFlagEditor.BannerText" xml:space="preserve">
-    <value>Использование не по назначению может привести к нестабильности игры.</value>
-    <comment>The element that this string is rendered in *cannot be wrapped* and may be truncated when displayed if too long. If so, try and paraphrase a shortened version.</comment>
-  </data>
-  <data name="Menu.FastFlagEditor.BannerTitle" xml:space="preserve">
-    <value>Внимание!</value>
-  </data>
-  <data name="Menu.FastFlagEditor.ConflictingImport" xml:space="preserve">
-    <value>Некоторые флаги, которые Вы пытаетесь импортировать, уже имеют заданные значения. Хотите перезаписать их текущие значения с указанными в импорте?
-
-Есть {0} конфликтующих значений флагов:
-{1}</value>
-    <comment>{0} is a number, {1} is a comma-separated list</comment>
-  </data>
-  <data name="Menu.FastFlagEditor.DeleteSelected" xml:space="preserve">
-    <value>Удалить выбранное</value>
-  </data>
-  <data name="Menu.FastFlagEditor.Description" xml:space="preserve">
-    <value>Управляйте вашими Fast Flags. Дважды щёлкните столбец для редактирования.</value>
-  </data>
-  <data name="Menu.FastFlagEditor.ExportJson" xml:space="preserve">
-    <value>Экспортировать JSON</value>
-  </data>
-  <data name="Menu.FastFlagEditor.InvalidCharacter" xml:space="preserve">
-    <value>Запись для '{0}' недействительна, так как название может содержать только буквы, цифры, и подчёркивания</value>
-  </data>
-  <data name="Menu.FastFlagEditor.InvalidJSON" xml:space="preserve">
-    <value>JSON, который вы ввели, является недействительным. Пожалуйста, перепроверьте и попробуйте заново.
-
-Больше информации:
-{0}</value>
-    <comment>{0} is an exception message</comment>
-  </data>
-  <data name="Menu.FastFlagEditor.InvalidPrefix" xml:space="preserve">
-    <value>Запись для '{0}' недействительна, так как название должно начинаться с FFlag, DFInt, и т.д.</value>
-  </data>
-  <data name="Menu.FastFlagEditor.JsonCopiedToClipboard" xml:space="preserve">
-    <value>Скопировано в буфер обмена.</value>
-  </data>
-  <data name="Menu.FastFlagEditor.LargeConfig" xml:space="preserve">
-    <value>Вы импортируете весьма большую конфигурацию. Вы должны импортировать только те конфигурации которые сами понимаете. НЕ вставляйте вслепую конфигурации от других людей. Если вы продолжите, можете столкнуться с непредвиденными изменениями и нестабильностью.
-
-Вы точно хотите продолжить?</value>
-  </data>
-  <data name="Menu.FastFlagEditor.Search" xml:space="preserve">
-    <value>Поиск</value>
-  </data>
-  <data name="Menu.FastFlagEditor.ShowPresetFlags" xml:space="preserve">
-    <value>Показывать предустановленные флаги</value>
-  </data>
-  <data name="Menu.FastFlagEditor.Title" xml:space="preserve">
-    <value>Редактор Fast Flag-ов</value>
-  </data>
-  <data name="Menu.FastFlags.Description" xml:space="preserve">
-    <value>Контролируйте настройку конкретных параметров и функций движка Roblox.</value>
-  </data>
-  <data name="Menu.FastFlags.Editor.Description" xml:space="preserve">
-    <value>Управляйте своими Fast Flags. Используйте с осторожностью.</value>
-    <comment>Title is Menu.FastFlagEditor.Title</comment>
-  </data>
-  <data name="Menu.FastFlags.Presets.D3DExclusiveFullscreenInfo" xml:space="preserve">
-    <value>[Полноэкранный режим]({0}) Direct3D с помощью Alt+Enter включен по умолчанию.</value>
-  </data>
-  <data name="Menu.FastFlags.Presets.FixDisplayScaling.Description" xml:space="preserve">
-    <value>Roblox снижает качество прорисовки в зависимости от настроек масштабирования экрана в Windows.</value>
-  </data>
-  <data name="Menu.FastFlags.Presets.FixDisplayScaling.Title" xml:space="preserve">
-    <value>Сохранять качество рендеринга при масштабировании дисплея</value>
-  </data>
-  <data name="Menu.FastFlags.Title" xml:space="preserve">
-    <value>Настройки движка</value>
-  </data>
   <data name="Menu.FontFiles" xml:space="preserve">
     <value>Файл шрифта</value>
   </data>
@@ -674,58 +590,6 @@
   <data name="Menu.Integrations.Title" xml:space="preserve">
     <value>Интеграции</value>
   </data>
-  <data name="Menu.Mods.Description" xml:space="preserve">
-    <value>Управляйте и применяйте файловые модификации для клиента Roblox.</value>
-  </data>
-  <data name="Menu.Mods.Help.Description" xml:space="preserve">
-    <value>См. информацию об управлении и создании модов.</value>
-    <comment>Title is Common.Help</comment>
-  </data>
-  <data name="Menu.Mods.Misc.CustomFont.Choose" xml:space="preserve">
-    <value>Выбрать шрифт...</value>
-  </data>
-  <data name="Menu.Mods.Misc.CustomFont.Invalid" xml:space="preserve">
-    <value>Выбранный вами файл, похоже, не является действительным файлом шрифта.</value>
-  </data>
-  <data name="Menu.Mods.Misc.CustomFont.Remove" xml:space="preserve">
-    <value>Удалить применённый шрифт</value>
-  </data>
-  <data name="Menu.Mods.Misc.CustomFont.Title" xml:space="preserve">
-    <value>Использовать пользовательский шрифт</value>
-  </data>
-  <data name="Menu.Mods.OpenModsFolder.Description" xml:space="preserve">
-    <value>Управляйте пользовательскими модификациями Roblox здесь.</value>
-  </data>
-  <data name="Menu.Mods.OpenModsFolder.Title" xml:space="preserve">
-    <value>Открыть папку с модификациями</value>
-  </data>
-  <data name="Menu.Mods.Presets.EmojiType.Description" xml:space="preserve">
-    <value>Выберите, какой тип эмодзи Roblox будет использовать.</value>
-  </data>
-  <data name="Menu.Mods.Presets.EmojiType.Title" xml:space="preserve">
-    <value>Предпочитаемый тип эмодзи</value>
-  </data>
-  <data name="Menu.Mods.Presets.MouseCursor.Description" xml:space="preserve">
-    <value>Выберите между двумя классическими стилями курсора Roblox.</value>
-  </data>
-  <data name="Menu.Mods.Presets.MouseCursor.Title" xml:space="preserve">
-    <value>Курсор мыши</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldAvatarEditor.Description" xml:space="preserve">
-    <value>Возвращает старый фон редактора аватаров, который использовался в приложении Roblox до 2020 года.</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldAvatarEditor.Title" xml:space="preserve">
-    <value>Использовать старый фон редактора аватара</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldCharacterSounds.Description" xml:space="preserve">
-    <value>Попытка приблизительного вернуть звуки персонажей, использовавшихся до 2014 года.</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldCharacterSounds.Title" xml:space="preserve">
-    <value>Эмулировать старые звуки персонажей</value>
-  </data>
-  <data name="Menu.Mods.Title" xml:space="preserve">
-    <value>Модификации</value>
-  </data>
   <data name="Menu.MoreInfo" xml:space="preserve">
     <value>Нажмите для большей информации об этом параметре.</value>
   </data>
@@ -753,33 +617,6 @@
   <data name="Menu.Appearance.Language.Description" xml:space="preserve">
     <value>Требуется перезапуск для применения изменений.</value>
   </data>
-  <data name="Menu.FastFlags.Presets.Categories.Rendering" xml:space="preserve">
-    <value>Прорисовка и графика</value>
-  </data>
-  <data name="Menu.FastFlags.ManagerEnabled.Title" xml:space="preserve">
-    <value>Разрешить Corestrap управлять Fast Flags</value>
-  </data>
-  <data name="Menu.FastFlags.ManagerEnabled.Description" xml:space="preserve">
-    <value>Отключение этого предотвратит применение всего настроенного здесь к Roblox.</value>
-  </data>
-  <data name="Menu.FastFlags.Presets.MSAA.Title" xml:space="preserve">
-    <value>Качество сглаживания (MSAA)</value>
-  </data>
-  <data name="Menu.FastFlags.Presets.TextureQuality.Title" xml:space="preserve">
-    <value>Качество текстур</value>
-  </data>
-  <data name="Enums.FlagPresets.TextureQuality.Level0" xml:space="preserve">
-    <value>Уровень 0 (Наименьший)</value>
-  </data>
-  <data name="Enums.FlagPresets.TextureQuality.Level1" xml:space="preserve">
-    <value>Уровень 1</value>
-  </data>
-  <data name="Enums.FlagPresets.TextureQuality.Level2" xml:space="preserve">
-    <value>Уровень 2</value>
-  </data>
-  <data name="Enums.FlagPresets.TextureQuality.Level3" xml:space="preserve">
-    <value>Уровень 3 (Наивысший)</value>
-  </data>
   <data name="Dialog.Connectivity.UnableToDownload" xml:space="preserve">
     <value>Corestrap не удаётся скачать Roblox</value>
   </data>
@@ -794,13 +631,6 @@
     <value>JSON файлы</value>
     <comment>Shown in the open file dialog, where the file type selection dropdown is, e.g. "JSON files (*.json)"</comment>
   </data>
-  <data name="Menu.FastFlagEditor.InvalidBoolValue" xml:space="preserve">
-    <value>Запись для '{0}' недействительна, так как значение должно быть булевым (либо 'True', либо 'False')</value>
-    <comment>Do not translate 'True' and 'False', those must stay in English</comment>
-  </data>
-  <data name="Menu.FastFlagEditor.InvalidNumberValue" xml:space="preserve">
-    <value>Запись для '{0}' недействительна, так как значение должно быть целым числом</value>
-  </data>
   <data name="Logger.NoWriteMode" xml:space="preserve">
     <value>Файл журнала не будет написан для этого запуска, потому что Corestrap не может записать в папку в '{0}'</value>
   </data>
@@ -812,9 +642,6 @@
   </data>
   <data name="Common.SystemDefault" xml:space="preserve">
     <value>По умолчанию системы</value>
-  </data>
-  <data name="Menu.FastFlagEditor.InvalidPlaceFilter" xml:space="preserve">
-    <value>Значение '{0}' неверно, так как place filter отформатирован неправильно.</value>
   </data>
   <data name="Installer.Title" xml:space="preserve">
     <value>Установщик Corestrap</value>
@@ -943,10 +770,7 @@ Corestrap был установлен в "{1}".</value>
   <data name="ContextMenu.ServerInformation.Notification.Title.Reserved" xml:space="preserve">
     <value>Подключён к зарезервированному серверу</value>
   </data>
-  <data name="Menu.Mods.Presets.EmojiType.Error" xml:space="preserve">
-    <value>Мод на эмодзи не может быть применен в данный момент.</value>
-  </data>
-  <data name="Dialog.AlreadyRunning.Installer" xml:space="preserve">
+    <data name="Dialog.AlreadyRunning.Installer" xml:space="preserve">
     <value>Пожалуйста, дождитесь окончания установки.</value>
   </data>
   <data name="Dialog.AlreadyRunning.Uninstaller" xml:space="preserve">
@@ -989,9 +813,6 @@ Corestrap был установлен в "{1}".</value>
   <data name="JsonManager.SettingsLoadFailed" xml:space="preserve">
     <value>Ваши настройки не могут быть загружены. Они были сброшены к конфигурации по умолчанию.</value>
   </data>
-  <data name="JsonManager.FastFlagsLoadFailed" xml:space="preserve">
-    <value>Не удалось загрузить FastFlags. Они были сброшены к конфигурации по умолчанию.</value>
-  </data>
   <data name="ContextMenu.GameHistory.Title" xml:space="preserve">
     <value>История последних игр</value>
   </data>
@@ -1023,12 +844,6 @@ Corestrap был установлен в "{1}".</value>
   </data>
   <data name="Common.NotAvailable" xml:space="preserve">
     <value>Недоступно</value>
-  </data>
-  <data name="Menu.Mods.Misc.CompatibilitySettings.Title" xml:space="preserve">
-    <value>Управление параметрами совместимости</value>
-  </data>
-  <data name="Menu.Mods.Misc.CompatibilitySettings.Description" xml:space="preserve">
-    <value>Настройте параметры приложения, такие как поведение масштабирования DPI и [полноэкранные оптимизации]({0}).</value>
   </data>
   <data name="Common.RobloxNotInstalled" xml:space="preserve">
     <value>Roblox ещё не установлен. Пожалуйста, запустите Roblox используя Corestrap хотя бы один раз перед тем, как использовать эту опцию.</value>
@@ -1071,9 +886,6 @@ Corestrap был установлен в "{1}".</value>
   </data>
   <data name="Common.Analytics" xml:space="preserve">
     <value>Аналитика</value>
-  </data>
-  <data name="Menu.FastFlags.Reset.Title" xml:space="preserve">
-    <value>Сбросить все по умолчанию</value>
   </data>
   <data name="Dialog.Exception.Report" xml:space="preserve">
     <value>Создать отчёт</value>
@@ -1363,34 +1175,10 @@ Corestrap был установлен в "{1}".</value>
   <data name="LaunchMenu.RobloxCommunity" xml:space="preserve">
     <value>Roblox Сообщество</value>
   </data>
-  <data name="Menu.FastFlagEditor.AllowlistInformation" xml:space="preserve">
-    <value>Из-за [Обновления разрешённого списка Fast Flag'ов]({0}), большинство Fast Flag'ов не повлияют на Roblox.</value>
-  </data>
   <data name="LaunchMenu.LaunchRoblox" xml:space="preserve">
     <value>Запустить Roblox</value>
   </data>
   <data name="LaunchMenu.LaunchRobloxStudio" xml:space="preserve">
     <value>Запустить Roblox Studio</value>
-  </data>
-  <data name="Enums.FlagPresets.InGameMenuVersion.V1" xml:space="preserve">
-    <value>2015 (V1)</value>
-  </data>
-  <data name="Enums.FlagPresets.InGameMenuVersion.V2" xml:space="preserve">
-    <value>2020 (V2)</value>
-  </data>
-  <data name="Enums.FlagPresets.InGameMenuVersion.V4" xml:space="preserve">
-    <value>2023 (V4)</value>
-  </data>
-  <data name="Enums.FlagPresets.RenderingMode.D3D10" xml:space="preserve">
-    <value>Direct3D 10</value>
-  </data>
-  <data name="Enums.FlagPresets.RenderingMode.D3D11" xml:space="preserve">
-    <value>Direct3D 11</value>
-  </data>
-  <data name="Menu.FastFlags.Presets.RenderingMode.Title" xml:space="preserve">
-    <value>Режим рендеринга</value>
-  </data>
-  <data name="Enums.FlagPresets.InGameMenuVersion.V4Chrome" xml:space="preserve">
-    <value>2023 (V4 + Новый интерфейс)</value>
   </data>
 </root>

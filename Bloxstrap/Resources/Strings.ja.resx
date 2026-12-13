@@ -180,9 +180,6 @@
   <data name="Bootstrapper.WMFNotFound" xml:space="preserve">
     <value>Robloxを実行するには「Windows Media Foundation」が必要です。Windows Nエディションを利用している場合はインストールされていません。インストールしてからRobloxを実行してください。</value>
   </data>
-  <data name="Common.AddSingle" xml:space="preserve">
-    <value>FastFlagを追加</value>
-  </data>
   <data name="Common.Browse" xml:space="preserve">
     <value>参照</value>
   </data>
@@ -268,9 +265,6 @@
   </data>
   <data name="ContextMenu.ServerInformation.Type" xml:space="preserve">
     <value>種類</value>
-  </data>
-  <data name="Dialog.AddFastFlag.Title" xml:space="preserve">
-    <value>FastFlagを追加</value>
   </data>
   <data name="Dialog.Connectivity.MoreInfo" xml:space="preserve">
     <value>詳細情報:</value>
@@ -496,89 +490,6 @@
   <data name="Menu.Behaviour.Title" xml:space="preserve">
     <value>カスタムランチャー</value>
   </data>
-  <data name="Menu.FastFlagEditor.AddNew" xml:space="preserve">
-    <value>追加</value>
-  </data>
-  <data name="Menu.FastFlagEditor.AlreadyExists" xml:space="preserve">
-    <value>このFlagはすでに追加されています。</value>
-  </data>
-  <data name="Menu.FastFlagEditor.Back" xml:space="preserve">
-    <value>戻る</value>
-  </data>
-  <data name="Menu.FastFlagEditor.BannerText" xml:space="preserve">
-    <value>使用方法を誤ると不安定になったり、予期せぬ事態につながることがあります。</value>
-    <comment>The element that this string is rendered in *cannot be wrapped* and may be truncated when displayed if too long. If so, try and paraphrase a shortened version.</comment>
-  </data>
-  <data name="Menu.FastFlagEditor.BannerTitle" xml:space="preserve">
-    <value>注意して使用してください。</value>
-  </data>
-  <data name="Menu.FastFlagEditor.ConflictingImport" xml:space="preserve">
-    <value>インポートしたFlagはすでに追加されています。インポートしたFlagの値で上書きしますか？
-
-重複しているFlagは以下の{0}個あります。
-{1}</value>
-    <comment>{0} is a number, {1} is a comma-separated list</comment>
-  </data>
-  <data name="Menu.FastFlagEditor.DeleteSelected" xml:space="preserve">
-    <value>選択内容を削除</value>
-  </data>
-  <data name="Menu.FastFlagEditor.Description" xml:space="preserve">
-    <value>FastFlagを管理できます。ダブルクリックで編集できます。</value>
-  </data>
-  <data name="Menu.FastFlagEditor.ExportJson" xml:space="preserve">
-    <value>JSONをエクスポート</value>
-  </data>
-  <data name="Menu.FastFlagEditor.InvalidCharacter" xml:space="preserve">
-    <value>このFlag名「{0}」は無効です。Flag名には文字や数字、アンダーバーのみが含まれます。</value>
-  </data>
-  <data name="Menu.FastFlagEditor.InvalidJSON" xml:space="preserve">
-    <value>入力したJSONは正しくありません。確認ののち、再度お試しください。
-
-詳細:
-{0}</value>
-    <comment>{0} is an exception message</comment>
-  </data>
-  <data name="Menu.FastFlagEditor.InvalidPrefix" xml:space="preserve">
-    <value>このFlag名「{0}」は無効です。Flag名は"FFlag"や"DFInt"などから始まる必要があります。</value>
-  </data>
-  <data name="Menu.FastFlagEditor.JsonCopiedToClipboard" xml:space="preserve">
-    <value>クリップボードにコピーしました。</value>
-  </data>
-  <data name="Menu.FastFlagEditor.LargeConfig" xml:space="preserve">
-    <value>大量の設定が含まれるFastFlagをインポートしようとしています。
-内容を理解している場合のみ行ってください。内容を理解せずに他人が配布したものをインポートすることは"絶対に"やめてください。
-続行すると、動作が不安定になったり、予期せぬ変更に繋がる可能性があります。
-
-本当に続行しますか？</value>
-  </data>
-  <data name="Menu.FastFlagEditor.Search" xml:space="preserve">
-    <value>検索</value>
-  </data>
-  <data name="Menu.FastFlagEditor.ShowPresetFlags" xml:space="preserve">
-    <value>プリセットを表示</value>
-  </data>
-  <data name="Menu.FastFlagEditor.Title" xml:space="preserve">
-    <value>FastFlagエディタ</value>
-  </data>
-  <data name="Menu.FastFlags.Description" xml:space="preserve">
-    <value>Robloxエンジンのパラメーターや機能を変更できます。</value>
-  </data>
-  <data name="Menu.FastFlags.Editor.Description" xml:space="preserve">
-    <value>FastFlagを管理できます。この機能の使用は危険が伴います。</value>
-    <comment>Title is Menu.FastFlagEditor.Title</comment>
-  </data>
-  <data name="Menu.FastFlags.Presets.D3DExclusiveFullscreenInfo" xml:space="preserve">
-    <value>Alt+EnterでDirect3Dの[排他的フルスクリーン]({0})に変更できるようにする設定はデフォルトで有効です。</value>
-  </data>
-  <data name="Menu.FastFlags.Presets.FixDisplayScaling.Description" xml:space="preserve">
-    <value>RobloxはWindowsのスケール設定に基づき画面解像度を下げることがあります。</value>
-  </data>
-  <data name="Menu.FastFlags.Presets.FixDisplayScaling.Title" xml:space="preserve">
-    <value>ディスプレイのスケール設定時に解像度を維持する</value>
-  </data>
-  <data name="Menu.FastFlags.Title" xml:space="preserve">
-    <value>エンジン設定</value>
-  </data>
   <data name="Menu.FontFiles" xml:space="preserve">
     <value>フォントファイル</value>
   </data>
@@ -676,58 +587,6 @@
   <data name="Menu.Integrations.Title" xml:space="preserve">
     <value>連携</value>
   </data>
-  <data name="Menu.Mods.Description" xml:space="preserve">
-    <value>RobloxクライアントのModを管理･適用することができます。</value>
-  </data>
-  <data name="Menu.Mods.Help.Description" xml:space="preserve">
-    <value>Modの管理と作成の詳細情報を確認できます。</value>
-    <comment>Title is Common.Help</comment>
-  </data>
-  <data name="Menu.Mods.Misc.CustomFont.Choose" xml:space="preserve">
-    <value>フォントを選択...</value>
-  </data>
-  <data name="Menu.Mods.Misc.CustomFont.Invalid" xml:space="preserve">
-    <value>選択したファイルは有効なフォントファイルではありません。</value>
-  </data>
-  <data name="Menu.Mods.Misc.CustomFont.Remove" xml:space="preserve">
-    <value>フォントをもとに戻す</value>
-  </data>
-  <data name="Menu.Mods.Misc.CustomFont.Title" xml:space="preserve">
-    <value>カスタムフォントを使う</value>
-  </data>
-  <data name="Menu.Mods.OpenModsFolder.Description" xml:space="preserve">
-    <value>RobloxのModを管理できます。</value>
-  </data>
-  <data name="Menu.Mods.OpenModsFolder.Title" xml:space="preserve">
-    <value>Modフォルダを開く</value>
-  </data>
-  <data name="Menu.Mods.Presets.EmojiType.Description" xml:space="preserve">
-    <value>Robloxで使用する絵文字のデザインを変更できます。</value>
-  </data>
-  <data name="Menu.Mods.Presets.EmojiType.Title" xml:space="preserve">
-    <value>絵文字のデザインの変更</value>
-  </data>
-  <data name="Menu.Mods.Presets.MouseCursor.Description" xml:space="preserve">
-    <value>2つのクラシックなRobloxカーソルから選択できます。</value>
-  </data>
-  <data name="Menu.Mods.Presets.MouseCursor.Title" xml:space="preserve">
-    <value>マウスカーソル</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldAvatarEditor.Description" xml:space="preserve">
-    <value>アバター編集画面の背景を2020年以前に使用されていたものに変更します。</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldAvatarEditor.Title" xml:space="preserve">
-    <value>アバター編集画面の旧背景の使用</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldCharacterSounds.Description" xml:space="preserve">
-    <value>2014年以前に使用されていたキャラクター効果音を再現します。</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldCharacterSounds.Title" xml:space="preserve">
-    <value>旧キャラクター効果音を再現</value>
-  </data>
-  <data name="Menu.Mods.Title" xml:space="preserve">
-    <value>Mod</value>
-  </data>
   <data name="Menu.MoreInfo" xml:space="preserve">
     <value>クリックするとこの設定の詳細情報を確認できます。</value>
   </data>
@@ -755,33 +614,6 @@
   <data name="Menu.Appearance.Language.Description" xml:space="preserve">
     <value>次回起動時に適用されます。</value>
   </data>
-  <data name="Menu.FastFlags.Presets.Categories.Rendering" xml:space="preserve">
-    <value>レンダリングとグラフィック</value>
-  </data>
-  <data name="Menu.FastFlags.ManagerEnabled.Title" xml:space="preserve">
-    <value>FastFlagの編集を有効にする</value>
-  </data>
-  <data name="Menu.FastFlags.ManagerEnabled.Description" xml:space="preserve">
-    <value>無効にするとここで行われた設定はRobloxに適用されなくなります。</value>
-  </data>
-  <data name="Menu.FastFlags.Presets.MSAA.Title" xml:space="preserve">
-    <value>アンチエイリアス品質 (MSAA)</value>
-  </data>
-  <data name="Menu.FastFlags.Presets.TextureQuality.Title" xml:space="preserve">
-    <value>テクスチャ品質</value>
-  </data>
-  <data name="Enums.FlagPresets.TextureQuality.Level0" xml:space="preserve">
-    <value>レベル0 (最低)</value>
-  </data>
-  <data name="Enums.FlagPresets.TextureQuality.Level1" xml:space="preserve">
-    <value>レベル1</value>
-  </data>
-  <data name="Enums.FlagPresets.TextureQuality.Level2" xml:space="preserve">
-    <value>レベル2</value>
-  </data>
-  <data name="Enums.FlagPresets.TextureQuality.Level3" xml:space="preserve">
-    <value>レベル3 (最高)</value>
-  </data>
   <data name="Dialog.Connectivity.UnableToDownload" xml:space="preserve">
     <value>Robloxをダウンロードできませんでした</value>
   </data>
@@ -796,13 +628,6 @@
     <value>JSONファイル</value>
     <comment>Shown in the open file dialog, where the file type selection dropdown is, e.g. "JSON files (*.json)"</comment>
   </data>
-  <data name="Menu.FastFlagEditor.InvalidBoolValue" xml:space="preserve">
-    <value>値が無効です。このFlag「{0}」の値は真偽値である必要があります。("True"または"False")</value>
-    <comment>Do not translate 'True' and 'False', those must stay in English</comment>
-  </data>
-  <data name="Menu.FastFlagEditor.InvalidNumberValue" xml:space="preserve">
-    <value>値が無効です。このFlag「{0}」の値は整数である必要があります。</value>
-  </data>
   <data name="Logger.NoWriteMode" xml:space="preserve">
     <value>現在"{0}"フォルダに書き込むことができないため、ログファイルは保存されません。</value>
   </data>
@@ -814,9 +639,6 @@
   </data>
   <data name="Common.SystemDefault" xml:space="preserve">
     <value>システム標準</value>
-  </data>
-  <data name="Menu.FastFlagEditor.InvalidPlaceFilter" xml:space="preserve">
-    <value>値が無効です。このFlag「{0}」のプレースフィルターが正しく入力されていません。</value>
   </data>
   <data name="Installer.Title" xml:space="preserve">
     <value>Corestrapインストーラー</value>
@@ -951,10 +773,7 @@ Corestrapのインストール場所: {1}</value>
   <data name="ContextMenu.ServerInformation.Notification.Title.Reserved" xml:space="preserve">
     <value>予約済みサーバーに接続しました</value>
   </data>
-  <data name="Menu.Mods.Presets.EmojiType.Error" xml:space="preserve">
-    <value>現在絵文字を設定することはできません。</value>
-  </data>
-  <data name="Dialog.AlreadyRunning.Installer" xml:space="preserve">
+    <data name="Dialog.AlreadyRunning.Installer" xml:space="preserve">
     <value>インストールが完了するまでお待ちください。</value>
   </data>
   <data name="Dialog.AlreadyRunning.Uninstaller" xml:space="preserve">
@@ -998,9 +817,6 @@ Corestrapが原因である可能性があります。詳細は[ヘルプ]({0})�
   <data name="JsonManager.SettingsLoadFailed" xml:space="preserve">
     <value>設定の読み込みに失敗しました。デフォルト設定にリセットされます。</value>
   </data>
-  <data name="JsonManager.FastFlagsLoadFailed" xml:space="preserve">
-    <value>FastFlagの読み込みに失敗しました。デフォルト設定にリセットされます。</value>
-  </data>
   <data name="ContextMenu.GameHistory.Title" xml:space="preserve">
     <value>ゲーム履歴</value>
   </data>
@@ -1032,12 +848,6 @@ Corestrapが原因である可能性があります。詳細は[ヘルプ]({0})�
   </data>
   <data name="Common.NotAvailable" xml:space="preserve">
     <value>利用不可</value>
-  </data>
-  <data name="Menu.Mods.Misc.CompatibilitySettings.Title" xml:space="preserve">
-    <value>互換性設定を変更する</value>
-  </data>
-  <data name="Menu.Mods.Misc.CompatibilitySettings.Description" xml:space="preserve">
-    <value>DPI設定の動作や[全画面表示の最適化]({0})などを設定できます。</value>
   </data>
   <data name="Common.RobloxNotInstalled" xml:space="preserve">
     <value>Robloxはまだインストールされていません。Corestrapを介してRobloxを起動してからこの設定を行ってください。</value>
@@ -1080,9 +890,6 @@ Corestrapが原因である可能性があります。詳細は[ヘルプ]({0})�
   </data>
   <data name="Common.Analytics" xml:space="preserve">
     <value>使用状況と診断情報</value>
-  </data>
-  <data name="Menu.FastFlags.Reset.Title" xml:space="preserve">
-    <value>すべてをデフォルトにリセットする</value>
   </data>
   <data name="Dialog.Exception.Report" xml:space="preserve">
     <value>エラーを報告する</value>
@@ -1373,34 +1180,10 @@ Robloxのアプリファイルを使用している可能性のあるアプリ�
   <data name="LaunchMenu.RobloxCommunity" xml:space="preserve">
     <value>Robloxコミュニティ</value>
   </data>
-  <data name="Menu.FastFlagEditor.AllowlistInformation" xml:space="preserve">
-    <value>FastFlagが[ホワイトリスト制に変更]({0})されたため、Roblox PlayerではほとんどのFastFlagが動作しません。</value>
-  </data>
   <data name="LaunchMenu.LaunchRoblox" xml:space="preserve">
     <value>Robloxを起動</value>
   </data>
   <data name="LaunchMenu.LaunchRobloxStudio" xml:space="preserve">
     <value>Roblox Studioを起動</value>
-  </data>
-  <data name="Enums.FlagPresets.InGameMenuVersion.V1" xml:space="preserve">
-    <value>2015 (Ver. 1)</value>
-  </data>
-  <data name="Enums.FlagPresets.InGameMenuVersion.V2" xml:space="preserve">
-    <value>2020 (Ver. 2)</value>
-  </data>
-  <data name="Enums.FlagPresets.InGameMenuVersion.V4" xml:space="preserve">
-    <value>2023 (Ver. 4)</value>
-  </data>
-  <data name="Enums.FlagPresets.RenderingMode.D3D10" xml:space="preserve">
-    <value>Direct3D 10</value>
-  </data>
-  <data name="Enums.FlagPresets.RenderingMode.D3D11" xml:space="preserve">
-    <value>Direct3D 11</value>
-  </data>
-  <data name="Menu.FastFlags.Presets.RenderingMode.Title" xml:space="preserve">
-    <value>レンダラーの変更</value>
-  </data>
-  <data name="Enums.FlagPresets.InGameMenuVersion.V4Chrome" xml:space="preserve">
-    <value>2023 (Ver. 4+新UI)</value>
   </data>
 </root>

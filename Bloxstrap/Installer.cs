@@ -98,7 +98,6 @@ namespace Bloxstrap
             // existing configuration persisting from an earlier install
             App.Settings.Load(false);
             App.State.Load(false);
-            App.FastFlags.Load(false);
 
             App.Settings.Prop.EnableAnalytics = EnableAnalytics;
 
@@ -305,7 +304,6 @@ namespace Bloxstrap
             {
                 cleanupSequence.AddRange(new List<Action>
                 {
-                    () => Directory.Delete(Paths.Modifications, true),
                     () => Directory.Delete(Paths.Logs, true),
 
                     () => File.Delete(App.Settings.FileLocation)

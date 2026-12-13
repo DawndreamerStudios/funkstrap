@@ -63,8 +63,7 @@ namespace Bloxstrap.UI.ViewModels.Settings
                 var files = new List<string>()
                 {
                     App.Settings.FileLocation,
-                    App.State.FileLocation,
-                    App.FastFlags.FileLocation
+                    App.State.FileLocation
                 };
 
                 AddFilesToZipStream(zipStream, files, "Config/");

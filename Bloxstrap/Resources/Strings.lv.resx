@@ -269,9 +269,6 @@ Spiedied šeit priekš vairāk informācijas</value>
   <data name="ContextMenu.ServerInformation.Type" xml:space="preserve">
     <value>Veids</value>
   </data>
-  <data name="Dialog.AddFastFlag.Title" xml:space="preserve">
-    <value>Pievienot Ātro Karogu</value>
-  </data>
   <data name="Dialog.Connectivity.MoreInfo" xml:space="preserve">
     <value>Vairāk informācija:</value>
   </data>
@@ -495,89 +492,6 @@ Ja tā nav, tad lūdzu ziņojiet par šo izņēmumu caur [GitHub issue]({1}) kop
   <data name="Menu.Behaviour.Title" xml:space="preserve">
     <value>Palaišanas ielādētājs</value>
   </data>
-  <data name="Menu.FastFlagEditor.AddNew" xml:space="preserve">
-    <value>Pievienot jaunu</value>
-  </data>
-  <data name="Menu.FastFlagEditor.AlreadyExists" xml:space="preserve">
-    <value>Ieraksts šim karoga nosaukumam jau pastāv.</value>
-  </data>
-  <data name="Menu.FastFlagEditor.Back" xml:space="preserve">
-    <value>Atpakaļ</value>
-  </data>
-  <data name="Menu.FastFlagEditor.BannerText" xml:space="preserve">
-    <value>To vieglprātīga izmantošana var izraisīt nestabilitāti vai negaidītas lietas.</value>
-    <comment>The element that this string is rendered in *cannot be wrapped* and may be truncated when displayed if too long. If so, try and paraphrase a shortened version.</comment>
-  </data>
-  <data name="Menu.FastFlagEditor.BannerTitle" xml:space="preserve">
-    <value>Izmantot ar piesardzību.</value>
-  </data>
-  <data name="Menu.FastFlagEditor.ConflictingImport" xml:space="preserve">
-    <value>Dažiem no karogiem, kurus jūs mēģinat importēt jau ir iestatītas vērtības. Vai jūs vēlaties pārrakstīt to esošās vērtības ar tām, kas ir definētas importā?
-
-Šobrīd ir {0} konfliktējošas karogu definīcijas:
-{1}</value>
-    <comment>{0} is a number, {1} is a comma-separated list</comment>
-  </data>
-  <data name="Menu.FastFlagEditor.DeleteSelected" xml:space="preserve">
-    <value>Dzēst izvēletos</value>
-  </data>
-  <data name="Menu.FastFlagEditor.Description" xml:space="preserve">
-    <value>Pārvaldīt savus Ātros Karogus. Izdarat dubultklikšķi uz kolonnas, lai to izmainītu.</value>
-  </data>
-  <data name="Menu.FastFlagEditor.ExportJson" xml:space="preserve">
-    <value>Eksportēt JSON</value>
-  </data>
-  <data name="Menu.FastFlagEditor.InvalidCharacter" xml:space="preserve">
-    <value>{0} ieraksts nav derīgs, jo nosaukums var iekļaut tikai burtus, ciparus un pasvītras</value>
-  </data>
-  <data name="Menu.FastFlagEditor.InvalidJSON" xml:space="preserve">
-    <value>JSON, ko jūs ierakstījāt, nav derīgs.
-Lūdzu pārbaudiet to un mēģiniet vēlreiz.
-
-Vairāk informācija:
-{0}</value>
-    <comment>{0} is an exception message</comment>
-  </data>
-  <data name="Menu.FastFlagEditor.InvalidPrefix" xml:space="preserve">
-    <value>{0} Ieraksts nav derīgs, jo nosaukumam vajag sākties ar FFlag, DFInt, utc</value>
-  </data>
-  <data name="Menu.FastFlagEditor.JsonCopiedToClipboard" xml:space="preserve">
-    <value>Kopēts starpliktuvē.</value>
-  </data>
-  <data name="Menu.FastFlagEditor.LargeConfig" xml:space="preserve">
-    <value>Izskatās, ka jūs importējat ļoti lielu konfigurāciju. Jums vajadzētu importēt tikai tās konfigurācijas, ko jūs pilnīgi saprotat. NEKĀDĀ gadījumā neielīmējat citu cilvēku konfigurācijas. Ja jūs turpināsiet, ir ļoti ticams, ka jums būs stabilitātes problēmas un negaidītas izmaiņas.
-
-
-Vai jūs esat pārliecināts, ka vēlaties turpināt?</value>
-  </data>
-  <data name="Menu.FastFlagEditor.Search" xml:space="preserve">
-    <value>Meklēt</value>
-  </data>
-  <data name="Menu.FastFlagEditor.ShowPresetFlags" xml:space="preserve">
-    <value>Rādit priekšiestatījuma karogus</value>
-  </data>
-  <data name="Menu.FastFlagEditor.Title" xml:space="preserve">
-    <value>Ātro Karogu Redaktors</value>
-  </data>
-  <data name="Menu.FastFlags.Description" xml:space="preserve">
-    <value>Pārvaldīt, kā specifski Roblox parametri un funkcijas ir konfigurētas.</value>
-  </data>
-  <data name="Menu.FastFlags.Editor.Description" xml:space="preserve">
-    <value>Pārvaldīt savus Ātros Karogus. Izmantot ar piesardzību.</value>
-    <comment>Title is Menu.FastFlagEditor.Title</comment>
-  </data>
-  <data name="Menu.FastFlags.Presets.D3DExclusiveFullscreenInfo" xml:space="preserve">
-    <value>Direct3D [ekskluzīvais pilnekrāns]({0}) izmantojot Alt+Enter ir iespējots pēc noklusējuma.</value>
-  </data>
-  <data name="Menu.FastFlags.Presets.FixDisplayScaling.Description" xml:space="preserve">
-    <value>Roblox samazina jūsu renderēšanas kvalitāte atkarība no tā, kā jusu Windows displejs ir mērogots.</value>
-  </data>
-  <data name="Menu.FastFlags.Presets.FixDisplayScaling.Title" xml:space="preserve">
-    <value>Saglabāt renderēšanas kvalitāte ar displeja mērogu</value>
-  </data>
-  <data name="Menu.FastFlags.Title" xml:space="preserve">
-    <value>Spēļu dzinēja Iestatījumi</value>
-  </data>
   <data name="Menu.FontFiles" xml:space="preserve">
     <value>Fonta faili</value>
   </data>
@@ -675,58 +589,6 @@ Izvēloties 'Nē' šis brīdinājums tiks ignorēts un instalēšana tiks turpin
   <data name="Menu.Integrations.Title" xml:space="preserve">
     <value>Integrācijas</value>
   </data>
-  <data name="Menu.Mods.Description" xml:space="preserve">
-    <value>Pārvaldīt un pielietot failu modifikācijas Roblox spēles klientam.</value>
-  </data>
-  <data name="Menu.Mods.Help.Description" xml:space="preserve">
-    <value>Redzēt info par modifikāciju pārvaldīšanu un veidošanu.</value>
-    <comment>Title is Common.Help</comment>
-  </data>
-  <data name="Menu.Mods.Misc.CustomFont.Choose" xml:space="preserve">
-    <value>Izvēlēties fontu...</value>
-  </data>
-  <data name="Menu.Mods.Misc.CustomFont.Invalid" xml:space="preserve">
-    <value>Fails, ko jūs esat izvēlējies nav derīgs fonta fails.</value>
-  </data>
-  <data name="Menu.Mods.Misc.CustomFont.Remove" xml:space="preserve">
-    <value>Noņemt pielietoto fontu</value>
-  </data>
-  <data name="Menu.Mods.Misc.CustomFont.Title" xml:space="preserve">
-    <value>Izmantot pielāgotu fontu</value>
-  </data>
-  <data name="Menu.Mods.OpenModsFolder.Description" xml:space="preserve">
-    <value>Pārvaldīt pielāgotas Roblox modifikācijas šeit.</value>
-  </data>
-  <data name="Menu.Mods.OpenModsFolder.Title" xml:space="preserve">
-    <value>Atvērt Modifikāciju Mapi</value>
-  </data>
-  <data name="Menu.Mods.Presets.EmojiType.Description" xml:space="preserve">
-    <value>Izvēlēties, kādu emoji veidu Roblox lietot.</value>
-  </data>
-  <data name="Menu.Mods.Presets.EmojiType.Title" xml:space="preserve">
-    <value>Vēlamais emoji veids</value>
-  </data>
-  <data name="Menu.Mods.Presets.MouseCursor.Description" xml:space="preserve">
-    <value>Izvēlēties starp divu klasisku Roblox kursora stilu izmantošanu.</value>
-  </data>
-  <data name="Menu.Mods.Presets.MouseCursor.Title" xml:space="preserve">
-    <value>Peles kursors</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldAvatarEditor.Description" xml:space="preserve">
-    <value>Ieviest veco avatāra redaktora fonu, kas tika izmantots Roblox aplikācijā pirms 2020.gada. </value>
-  </data>
-  <data name="Menu.Mods.Presets.OldAvatarEditor.Title" xml:space="preserve">
-    <value>Izmantot vecā avatāra redaktora fonu</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldCharacterSounds.Description" xml:space="preserve">
-    <value>Mēģinājums ieviest tēlu skaņas, kas tika izmantotas pirms 2014.gada.</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldCharacterSounds.Title" xml:space="preserve">
-    <value>Emulēt vecās tēlu skaņas</value>
-  </data>
-  <data name="Menu.Mods.Title" xml:space="preserve">
-    <value>Modifikācijas</value>
-  </data>
   <data name="Menu.MoreInfo" xml:space="preserve">
     <value>Klikšķiniet priekš vairāk informācijas par šo opciju.</value>
   </data>
@@ -754,33 +616,6 @@ Izvēloties 'Nē' šis brīdinājums tiks ignorēts un instalēšana tiks turpin
   <data name="Menu.Appearance.Language.Description" xml:space="preserve">
     <value>Atkārtota palaišana ir nepieciešama, lai izmaiņas stātos spēkā.</value>
   </data>
-  <data name="Menu.FastFlags.Presets.Categories.Rendering" xml:space="preserve">
-    <value>Renderēšana un Grafika</value>
-  </data>
-  <data name="Menu.FastFlags.ManagerEnabled.Title" xml:space="preserve">
-    <value>Ļaut Corestrap pārvaldīt Ātros Karogus</value>
-  </data>
-  <data name="Menu.FastFlags.ManagerEnabled.Description" xml:space="preserve">
-    <value>Ja jūs šo atspējosiet, nekas kas ir ticis šeit konfigurēts netiks pielietots Roblox.</value>
-  </data>
-  <data name="Menu.FastFlags.Presets.MSAA.Title" xml:space="preserve">
-    <value>Anti-aliasing kvalitāte (MSAA)</value>
-  </data>
-  <data name="Menu.FastFlags.Presets.TextureQuality.Title" xml:space="preserve">
-    <value>Tekstūru kvalitāte</value>
-  </data>
-  <data name="Enums.FlagPresets.TextureQuality.Level0" xml:space="preserve">
-    <value>Līmenis 0 (Zemākais)</value>
-  </data>
-  <data name="Enums.FlagPresets.TextureQuality.Level1" xml:space="preserve">
-    <value>Līmenis 1</value>
-  </data>
-  <data name="Enums.FlagPresets.TextureQuality.Level2" xml:space="preserve">
-    <value>Līmenis 2</value>
-  </data>
-  <data name="Enums.FlagPresets.TextureQuality.Level3" xml:space="preserve">
-    <value>Līmenis 3 (Augstākais)</value>
-  </data>
   <data name="Dialog.Connectivity.UnableToDownload" xml:space="preserve">
     <value>Corestrap nespēj lejupielādēt Roblox</value>
   </data>
@@ -795,13 +630,6 @@ Izvēloties 'Nē' šis brīdinājums tiks ignorēts un instalēšana tiks turpin
     <value>JSON faili</value>
     <comment>Shown in the open file dialog, where the file type selection dropdown is, e.g. "JSON files (*.json)"</comment>
   </data>
-  <data name="Menu.FastFlagEditor.InvalidBoolValue" xml:space="preserve">
-    <value>{0} Ieraksts nav derīgs, jo vērtībai vajag būt Būla operatoram (vai nu 'True' vai 'False')</value>
-    <comment>Do not translate 'True' and 'False', those must stay in English</comment>
-  </data>
-  <data name="Menu.FastFlagEditor.InvalidNumberValue" xml:space="preserve">
-    <value>Ieraksts '{0}' nav derīgs, jo vērtībai jābūt veselam skaitlim</value>
-  </data>
   <data name="Logger.NoWriteMode" xml:space="preserve">
     <value>Šai palaišanai nebūs žurnāla fails, jo Corestrap nav iespējams rakstīt mapē '{0}'</value>
   </data>
@@ -813,9 +641,6 @@ Izvēloties 'Nē' šis brīdinājums tiks ignorēts un instalēšana tiks turpin
   </data>
   <data name="Common.SystemDefault" xml:space="preserve">
     <value>Sistēmas noklusējums</value>
-  </data>
-  <data name="Menu.FastFlagEditor.InvalidPlaceFilter" xml:space="preserve">
-    <value>{0} Ieraksts nav derīgs, jo vietas filtrs nav pareizi formatēts.</value>
   </data>
   <data name="Installer.Title" xml:space="preserve">
     <value>Corestrap Instalētājs</value>
@@ -945,10 +770,7 @@ Ja nav, tad lūdzu ziņojiet par šo izņēmumu šī fork uzturētājiem. Neziņ
   <data name="ContextMenu.ServerInformation.Notification.Title.Reserved" xml:space="preserve">
     <value>Savienots ar rezervētu serveri</value>
   </data>
-  <data name="Menu.Mods.Presets.EmojiType.Error" xml:space="preserve">
-    <value>Šobrīd emoji modifikācija nevar tikt pielietota.</value>
-  </data>
-  <data name="Dialog.AlreadyRunning.Installer" xml:space="preserve">
+    <data name="Dialog.AlreadyRunning.Installer" xml:space="preserve">
     <value>Lūdzu uzgaidiet, kamēr instalācija beidzas.</value>
   </data>
   <data name="Dialog.AlreadyRunning.Uninstaller" xml:space="preserve">
@@ -993,9 +815,6 @@ Katrs cilvēks ir sarindots pēc viņu atbalsta.</value>
   <data name="JsonManager.SettingsLoadFailed" xml:space="preserve">
     <value>Jūsu Iestatījumi nevāreja tikt ielādēti. Tie ir atiestatīti uz noklusējuma konfigurāciju.</value>
   </data>
-  <data name="JsonManager.FastFlagsLoadFailed" xml:space="preserve">
-    <value>Jūsu Ātrie Karogi nevarēja tikt ielādēti. Tie ir atiestatīti uz noklusējuma konfigurāciju.</value>
-  </data>
   <data name="ContextMenu.GameHistory.Title" xml:space="preserve">
     <value>Spēķu vēsture</value>
   </data>
@@ -1027,12 +846,6 @@ Lūdzu manuāli dzēsiet Corestrap.exe no instalēšanas vietas, vai pamēģinie
   </data>
   <data name="Common.NotAvailable" xml:space="preserve">
     <value>Nav pieejams</value>
-  </data>
-  <data name="Menu.Mods.Misc.CompatibilitySettings.Title" xml:space="preserve">
-    <value>Pārvaldīt saderības iestatījumus</value>
-  </data>
-  <data name="Menu.Mods.Misc.CompatibilitySettings.Description" xml:space="preserve">
-    <value>Konfigurēt aplikācijas parametrus, kā DPI mēroga uzvedība un [pilnekrāna optimizācijas]({0}).</value>
   </data>
   <data name="Common.RobloxNotInstalled" xml:space="preserve">
     <value>Roblox vēl nav ticis instalēts. Lūdzu atveriet Roblox izmantojot Corestrap vismaz vienu reizi, pirms cenšaties izmantot šo opciju.</value>
@@ -1074,9 +887,6 @@ Lūdzu manuāli dzēsiet Corestrap.exe no instalēšanas vietas, vai pamēģinie
   </data>
   <data name="Common.Analytics" xml:space="preserve">
     <value>Analītikas</value>
-  </data>
-  <data name="Menu.FastFlags.Reset.Title" xml:space="preserve">
-    <value>Atiestatīt visu uz noklusējumu</value>
   </data>
   <data name="Dialog.Exception.Report" xml:space="preserve">
     <value>Izveidot ziņojumu</value>
@@ -1366,34 +1176,10 @@ Ir nepieciešama vismaz 5GB brīvas krātuves vietas priekš šīs iespējas.</v
   <data name="LaunchMenu.RobloxCommunity" xml:space="preserve">
     <value>Roblox kopiena</value>
   </data>
-  <data name="Menu.FastFlagEditor.AllowlistInformation" xml:space="preserve">
-    <value>Dēļ [Fast Flag allowlist atjauninājuma]({0}), lielākajai daļai no pielāgotajiem Fast Flags nebūs efekta uz Roblox spēlētāju.</value>
-  </data>
   <data name="LaunchMenu.LaunchRoblox" xml:space="preserve">
     <value>Palaist Roblox</value>
   </data>
   <data name="LaunchMenu.LaunchRobloxStudio" xml:space="preserve">
     <value>Palaist Roblox Studio</value>
-  </data>
-  <data name="Enums.FlagPresets.InGameMenuVersion.V1" xml:space="preserve">
-    <value>2015 (V1)</value>
-  </data>
-  <data name="Enums.FlagPresets.InGameMenuVersion.V2" xml:space="preserve">
-    <value>2020 (V2)</value>
-  </data>
-  <data name="Enums.FlagPresets.InGameMenuVersion.V4" xml:space="preserve">
-    <value>2023 (V4)</value>
-  </data>
-  <data name="Enums.FlagPresets.RenderingMode.D3D10" xml:space="preserve">
-    <value>Direct3D 10</value>
-  </data>
-  <data name="Enums.FlagPresets.RenderingMode.D3D11" xml:space="preserve">
-    <value>Direct3D 11</value>
-  </data>
-  <data name="Menu.FastFlags.Presets.RenderingMode.Title" xml:space="preserve">
-    <value>Renderēšanas režīms</value>
-  </data>
-  <data name="Enums.FlagPresets.InGameMenuVersion.V4Chrome" xml:space="preserve">
-    <value>2023 (V4 + Jauns UI)</value>
   </data>
 </root>

@@ -269,9 +269,6 @@
   <data name="ContextMenu.ServerInformation.Type" xml:space="preserve">
     <value>نوع</value>
   </data>
-  <data name="Dialog.AddFastFlag.Title" xml:space="preserve">
-    <value>اضافه کردن فست فلگ</value>
-  </data>
   <data name="Dialog.Connectivity.MoreInfo" xml:space="preserve">
     <value>اطلاعات بیشتر:</value>
   </data>
@@ -495,87 +492,6 @@
   <data name="Menu.Behaviour.Title" xml:space="preserve">
     <value>بوت‌سترپر</value>
   </data>
-  <data name="Menu.FastFlagEditor.AddNew" xml:space="preserve">
-    <value>افزودن جدید</value>
-  </data>
-  <data name="Menu.FastFlagEditor.AlreadyExists" xml:space="preserve">
-    <value>ورودی برای این نام فلگ از قبل وجود دارد.</value>
-  </data>
-  <data name="Menu.FastFlagEditor.Back" xml:space="preserve">
-    <value>بازگشت</value>
-  </data>
-  <data name="Menu.FastFlagEditor.BannerText" xml:space="preserve">
-    <value>استفاده نادرست از این می‌تواند منجر به ناپایداری یا اتفاقات غیرمنتظره شود.</value>
-    <comment>The element that this string is rendered in *cannot be wrapped* and may be truncated when displayed if too long. If so, try and paraphrase a shortened version.</comment>
-  </data>
-  <data name="Menu.FastFlagEditor.BannerTitle" xml:space="preserve">
-    <value>در استفاده کردن احتیاط کنید.</value>
-  </data>
-  <data name="Menu.FastFlagEditor.ConflictingImport" xml:space="preserve">
-    <value>برخی از فلگ هایی که می‌خواهید وارد کنید دارای مقادیر تنظیم شده‌اند. آیا می خواهید مقادیر فعلی آنها را با مقادیر تعریف شده بازنویسی کنید؟
-
-{0} تعاریف فلگ متناقض وجود دارد:
-{1}</value>
-    <comment>{0} is a number, {1} is a comma-separated list</comment>
-  </data>
-  <data name="Menu.FastFlagEditor.DeleteSelected" xml:space="preserve">
-    <value>حذف انتخاب شده‌‌‌‌‌‌ها</value>
-  </data>
-  <data name="Menu.FastFlagEditor.Description" xml:space="preserve">
-    <value>فست فلگس های خود را مدیریت کنید. برای ویرایش روی یک ستون دوبار کلیک کنید.</value>
-  </data>
-  <data name="Menu.FastFlagEditor.ExportJson" xml:space="preserve">
-    <value>وارد کردن فایل JSON</value>
-  </data>
-  <data name="Menu.FastFlagEditor.InvalidCharacter" xml:space="preserve">
-    <value>ورودی "{0}" معتبر نیست زیرا نام فقط می تواند شامل حروف، اعداد و زیرخط باشد</value>
-  </data>
-  <data name="Menu.FastFlagEditor.InvalidJSON" xml:space="preserve">
-    <value>به نظر می رسد JSON که وارد کرده اید درست نیست. لطفاً دوباره آن را بررسی کنید و دوباره امتحان کنید.
-
-اطلاعات بیشتر:
-{0}</value>
-    <comment>{0} is an exception message</comment>
-  </data>
-  <data name="Menu.FastFlagEditor.InvalidPrefix" xml:space="preserve">
-    <value>ورودی "{0}" معتبر نیست زیرا نام آن باید با FFlag، DFInt و غیره شروع شود</value>
-  </data>
-  <data name="Menu.FastFlagEditor.JsonCopiedToClipboard" xml:space="preserve">
-    <value>کپی شد به کلیپ بورد.</value>
-  </data>
-  <data name="Menu.FastFlagEditor.LargeConfig" xml:space="preserve">
-    <value>به نظر می‌رسد که شما در حال وارد کردن یک پیکربندی بسیار بزرگ هستید. شما باید فقط پیکربندی‌هایی را وارد کنید که به‌طور کامل آنها را درک کرده‌ اید. از کپی کردن پیکربندی‌های دیگران به‌طور کورکورانه خودداری کنید. اگر ادامه دهید، احتمالاً با مشکلات پایداری روبرو خواهید شد و تغییرات غیرمنتظره‌ای را تجربه خواهید کرد.
-
-آیا مطمئن هستید که می‌خواهید ادامه دهید؟</value>
-  </data>
-  <data name="Menu.FastFlagEditor.Search" xml:space="preserve">
-    <value>جستجو</value>
-  </data>
-  <data name="Menu.FastFlagEditor.ShowPresetFlags" xml:space="preserve">
-    <value>نمایش فلگ های پیشفرض</value>
-  </data>
-  <data name="Menu.FastFlagEditor.Title" xml:space="preserve">
-    <value>ویرایشگر فست فلگ</value>
-  </data>
-  <data name="Menu.FastFlags.Description" xml:space="preserve">
-    <value>نحوه پیکربندی پارامترها و ویژگی های موتور روبلاکس را کنترل کنید.</value>
-  </data>
-  <data name="Menu.FastFlags.Editor.Description" xml:space="preserve">
-    <value>مدیریت کردن فست فلگ های خودتان. با احتیاط استفاده کنید.</value>
-    <comment>Title is Menu.FastFlagEditor.Title</comment>
-  </data>
-  <data name="Menu.FastFlags.Presets.D3DExclusiveFullscreenInfo" xml:space="preserve">
-    <value>Direct3D [exclusive fullscreen]({0}) با استفاده از Alt+Enter به صورت پیش فرض فعال است.</value>
-  </data>
-  <data name="Menu.FastFlags.Presets.FixDisplayScaling.Description" xml:space="preserve">
-    <value>روبلاکس کیفیت رندرینگ شما را بر اساس مقیاس نمایشگر در ویندوز کاهش می‌دهد.</value>
-  </data>
-  <data name="Menu.FastFlags.Presets.FixDisplayScaling.Title" xml:space="preserve">
-    <value>حفظ کیفیت رندرینگ با مقیاس‌بندی نمایشگر</value>
-  </data>
-  <data name="Menu.FastFlags.Title" xml:space="preserve">
-    <value>تنظیمات موتور</value>
-  </data>
   <data name="Menu.FontFiles" xml:space="preserve">
     <value>فایل های فونت</value>
   </data>
@@ -673,58 +589,6 @@
   <data name="Menu.Integrations.Title" xml:space="preserve">
     <value>ادغام‌ها</value>
   </data>
-  <data name="Menu.Mods.Description" xml:space="preserve">
-    <value>مدریریت و اعمال کردن فایل های مود به کلاینت بازی روبلاکس.</value>
-  </data>
-  <data name="Menu.Mods.Help.Description" xml:space="preserve">
-    <value>اطلاعات درمورد ساخت و مدیریت کردن مودها ببینید.</value>
-    <comment>Title is Common.Help</comment>
-  </data>
-  <data name="Menu.Mods.Misc.CustomFont.Choose" xml:space="preserve">
-    <value>انتخاب فونت...</value>
-  </data>
-  <data name="Menu.Mods.Misc.CustomFont.Invalid" xml:space="preserve">
-    <value>فایلی که انتخاب کردید یک فایل درست فونت نیست.</value>
-  </data>
-  <data name="Menu.Mods.Misc.CustomFont.Remove" xml:space="preserve">
-    <value>حذف فونت اعمال‌شده</value>
-  </data>
-  <data name="Menu.Mods.Misc.CustomFont.Title" xml:space="preserve">
-    <value>استفاده از فونت دلخواه</value>
-  </data>
-  <data name="Menu.Mods.OpenModsFolder.Description" xml:space="preserve">
-    <value>مدیریت مود های دلخواه روبلاکس در اینجا.</value>
-  </data>
-  <data name="Menu.Mods.OpenModsFolder.Title" xml:space="preserve">
-    <value>باز کردن پوشۀ مود ها</value>
-  </data>
-  <data name="Menu.Mods.Presets.EmojiType.Description" xml:space="preserve">
-    <value>انتخاب کنید چه نوع ایموجی برای روبلاکس میخواهید استفاده کنید.</value>
-  </data>
-  <data name="Menu.Mods.Presets.EmojiType.Title" xml:space="preserve">
-    <value>نوع ایموجی تجریحی</value>
-  </data>
-  <data name="Menu.Mods.Presets.MouseCursor.Description" xml:space="preserve">
-    <value>بین دو سبک نشانگر کلاسیک روبلاکس یکی را انتخاب کنید.</value>
-  </data>
-  <data name="Menu.Mods.Presets.MouseCursor.Title" xml:space="preserve">
-    <value>نشانگر موس</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldAvatarEditor.Description" xml:space="preserve">
-    <value>برگرداندن پس زمینه ویرایشگر آواتار روبلاکس برای قبل از 2020.</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldAvatarEditor.Title" xml:space="preserve">
-    <value>استفاده از پس زمینه قدیمی ویرایشگر آواتار</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldCharacterSounds.Description" xml:space="preserve">
-    <value>تلاشی برای بازگرداندن تقریباً همه صداهای کارکتر که قبل از سال 2014 استفاده می‌شدند.</value>
-  </data>
-  <data name="Menu.Mods.Presets.OldCharacterSounds.Title" xml:space="preserve">
-    <value>تقلید کردن صدای کارکتر های قدیمی</value>
-  </data>
-  <data name="Menu.Mods.Title" xml:space="preserve">
-    <value>مودها</value>
-  </data>
   <data name="Menu.MoreInfo" xml:space="preserve">
     <value>کلیک برای اطلاعات بیشتر درمورد این گزینه.</value>
   </data>
@@ -752,33 +616,6 @@
   <data name="Menu.Appearance.Language.Description" xml:space="preserve">
     <value>به یک اجرای مجدد جهت نتیجه گرفتن تغییرات نیاز است.</value>
   </data>
-  <data name="Menu.FastFlags.Presets.Categories.Rendering" xml:space="preserve">
-    <value>رندر ها و گرافیک ها</value>
-  </data>
-  <data name="Menu.FastFlags.ManagerEnabled.Title" xml:space="preserve">
-    <value>اجازه بدید بلاکسترپ فست فلگس هارا مدیریت کند</value>
-  </data>
-  <data name="Menu.FastFlags.ManagerEnabled.Description" xml:space="preserve">
-    <value>غیرفعال کردن این گزینه باعث میشود هیچ کانفیگی بر روی روبلاکس انجام نگردد.</value>
-  </data>
-  <data name="Menu.FastFlags.Presets.MSAA.Title" xml:space="preserve">
-    <value>کیفیت Anti-aliasing ‏(‏MSAA‏)</value>
-  </data>
-  <data name="Menu.FastFlags.Presets.TextureQuality.Title" xml:space="preserve">
-    <value>کیفیت بافت</value>
-  </data>
-  <data name="Enums.FlagPresets.TextureQuality.Level0" xml:space="preserve">
-    <value>سطح ۰ (کمترین)</value>
-  </data>
-  <data name="Enums.FlagPresets.TextureQuality.Level1" xml:space="preserve">
-    <value>سطح ۱</value>
-  </data>
-  <data name="Enums.FlagPresets.TextureQuality.Level2" xml:space="preserve">
-    <value>سطح ۲</value>
-  </data>
-  <data name="Enums.FlagPresets.TextureQuality.Level3" xml:space="preserve">
-    <value>سطح ۳ (بالاترین)</value>
-  </data>
   <data name="Dialog.Connectivity.UnableToDownload" xml:space="preserve">
     <value>بلاکسترپ نمیتواند روبلاکس را بارگیری کند</value>
   </data>
@@ -793,13 +630,6 @@
     <value>فایل های JSON</value>
     <comment>Shown in the open file dialog, where the file type selection dropdown is, e.g. "JSON files (*.json)"</comment>
   </data>
-  <data name="Menu.FastFlagEditor.InvalidBoolValue" xml:space="preserve">
-    <value>ورودی "{0}" معتبر نیست زیرا مقدار باید منطقی باشد ("True" و یا "False")</value>
-    <comment>Do not translate 'True' and 'False', those must stay in English</comment>
-  </data>
-  <data name="Menu.FastFlagEditor.InvalidNumberValue" xml:space="preserve">
-    <value>ورودی مربوط به '{0}' معتبر نمی‌باشد زیرا مقدار آن باید یک عدد صحیح باشد</value>
-  </data>
   <data name="Logger.NoWriteMode" xml:space="preserve">
     <value>هیچ فایل لاگی برای این اجرا نوشته نخواهد شد زیرا بلاکسترپ نمیتواد در فولدر '{0}' فایل بنویسد</value>
   </data>
@@ -811,9 +641,6 @@
   </data>
   <data name="Common.SystemDefault" xml:space="preserve">
     <value>پیش فرض سیستم</value>
-  </data>
-  <data name="Menu.FastFlagEditor.InvalidPlaceFilter" xml:space="preserve">
-    <value>ورودی '{0}' معتبر نیست زیرا فیلتر مکان به درستی قالب بندی نشده است.</value>
   </data>
   <data name="Installer.Title" xml:space="preserve">
     <value>نصب کننده بلاکسترپ</value>
@@ -942,10 +769,7 @@
   <data name="ContextMenu.ServerInformation.Notification.Title.Reserved" xml:space="preserve">
     <value>به سرور رزرو شده وصل شدید </value>
   </data>
-  <data name="Menu.Mods.Presets.EmojiType.Error" xml:space="preserve">
-    <value>مود ایموجی در حال حاضر قابل اعمال نیست.</value>
-  </data>
-  <data name="Dialog.AlreadyRunning.Installer" xml:space="preserve">
+    <data name="Dialog.AlreadyRunning.Installer" xml:space="preserve">
     <value>لطفا صبر کنید تا نصب به اتمام برسد.</value>
   </data>
   <data name="Dialog.AlreadyRunning.Uninstaller" xml:space="preserve">
@@ -990,9 +814,6 @@
   <data name="JsonManager.SettingsLoadFailed" xml:space="preserve">
     <value>تنظیمات شما بارگیری نشد. آنها به تنظیمات پیش فرض بازنشانی شده اند.</value>
   </data>
-  <data name="JsonManager.FastFlagsLoadFailed" xml:space="preserve">
-    <value>فست فلگس شما بارگیری نشد. آنها به تنظیمات پیش فرض بازنشانی شده اند.</value>
-  </data>
   <data name="ContextMenu.GameHistory.Title" xml:space="preserve">
     <value>تاریخچه بازی</value>
   </data>
@@ -1024,12 +845,6 @@
   </data>
   <data name="Common.NotAvailable" xml:space="preserve">
     <value>در دسترس نیست</value>
-  </data>
-  <data name="Menu.Mods.Misc.CompatibilitySettings.Title" xml:space="preserve">
-    <value>مدیریت تنظیمات سازگاری</value>
-  </data>
-  <data name="Menu.Mods.Misc.CompatibilitySettings.Description" xml:space="preserve">
-    <value>پارامترهای برنامه مانند رفتار مقیاس DPI و [بهینه‌سازی تمام صفحه]({0}) را پیکربندی کنید.</value>
   </data>
   <data name="Common.RobloxNotInstalled" xml:space="preserve">
     <value>روبلاکس در حال حاضر نصب نشده است. لطفا قبل از استفاده کردن از این روبلاکس حداقل یک بار آن را با بلاکسترپ اجرا کنید.</value>
@@ -1063,18 +878,6 @@
   </data>
   <data name="Menu.Bloxstrap.Description" xml:space="preserve">
     <value>پیکربندی تنظیماتی که به رفتار خود بلاکسترپ مربوط است.</value>
-  </data>
-  <data name="Menu.Bloxstrap.Analytics.Title" xml:space="preserve">
-    <value>فعال سازی ارسال تجزیه و تحلیل ها</value>
-  </data>
-  <data name="Menu.Bloxstrap.Analytics.Description" xml:space="preserve">
-    <value>این کار ناشناس است و هیچ چیز بدی نیست، قول میدهیم. برای اطلاعات بیشتر در مورد آنچه که جمع‌آوری می کنیم و چرا، به [خط مشی رازداری]({0}) ما مراجعه کنید.</value>
-  </data>
-  <data name="Common.Analytics" xml:space="preserve">
-    <value>تجزیه و تحلیل ها</value>
-  </data>
-  <data name="Menu.FastFlags.Reset.Title" xml:space="preserve">
-    <value>همه چیز را به حالت پیش فرض برگردانید</value>
   </data>
   <data name="Dialog.Exception.Report" xml:space="preserve">
     <value>ایجاد گزارش</value>
@@ -1364,34 +1167,10 @@
   <data name="LaunchMenu.RobloxCommunity" xml:space="preserve">
     <value>جامعه روبلاکس</value>
   </data>
-  <data name="Menu.FastFlagEditor.AllowlistInformation" xml:space="preserve">
-    <value>به دلیل [بروزرسانی لیست سفید فست فلگ ها]({0})، بیشتر فست فلگ های سفارشی دیگر روی روبلاکس پلیر هیچ تأثیری نخواهند داشت.</value>
-  </data>
   <data name="LaunchMenu.LaunchRoblox" xml:space="preserve">
     <value>اجرای روبلاکس</value>
   </data>
   <data name="LaunchMenu.LaunchRobloxStudio" xml:space="preserve">
     <value>بازکردن روبلاکس استودیو</value>
-  </data>
-  <data name="Enums.FlagPresets.InGameMenuVersion.V1" xml:space="preserve">
-    <value>۲۰۱۵ (نسخه اول)</value>
-  </data>
-  <data name="Enums.FlagPresets.InGameMenuVersion.V2" xml:space="preserve">
-    <value>۲۰۲۰ (نسخه دوم)</value>
-  </data>
-  <data name="Enums.FlagPresets.InGameMenuVersion.V4" xml:space="preserve">
-    <value>۲۰۲۳ (نسخه چهارم)</value>
-  </data>
-  <data name="Enums.FlagPresets.RenderingMode.D3D10" xml:space="preserve">
-    <value>Direct3D 10</value>
-  </data>
-  <data name="Enums.FlagPresets.RenderingMode.D3D11" xml:space="preserve">
-    <value>Direct3D 11</value>
-  </data>
-  <data name="Menu.FastFlags.Presets.RenderingMode.Title" xml:space="preserve">
-    <value>حالت رندر کردن</value>
-  </data>
-  <data name="Enums.FlagPresets.InGameMenuVersion.V4Chrome" xml:space="preserve">
-    <value>۲۰۲۳ (ورژن چهار + رابط کاربری جدید)</value>
   </data>
 </root>
